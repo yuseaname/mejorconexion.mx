@@ -62,7 +62,16 @@ jobs:
           echo "${{ secrets.HOSTINGER_SSH_KEY }}" > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
           ssh-keygen -y -f ~/.ssh/deploy_key > /dev/null
-          ssh-keyscan -H -p 65002 "${{ secrets.HOSTINGER_SSH_HOST }}" >> ~/.ssh/known_hosts
+          # Hostinger's sshd sometimes drops the keyscan handshake (3 false "deploy failed" runs on 2027-01-01,
+          # each green on rerun). Retry the lookup only — the deploy itself is not retried, nothing is bypassed.
+          for i in 1 2 3 4 5; do
+            if ssh-keyscan -H -p 65002 "${{ secrets.HOSTINGER_SSH_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null; then
+              break
+            fi
+            echo "ssh-keyscan attempt $i failed; retrying in 15s"
+            sleep 15
+          done
+          grep -q . ~/.ssh/known_hosts
       - name: Deploy via rsync
         run: |
           rsync -avz --delete \
