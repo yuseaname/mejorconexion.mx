@@ -1,6 +1,6 @@
 ---
 title: "Velocidad de internet: cómo medirla bien y qué significan los resultados"
-description: "Cómo medir bien tu velocidad de internet en México: prueba por cable Ethernet en horario pico y reclama si recibes menos del 80% de lo contratado."
+description: "Cómo medir bien tu velocidad de internet en México: prueba por cable Ethernet en horario pico y reclama si recibes bastante menos de lo contratado de forma consistente."
 slug: "test-velocidad-internet-mexico"
 date: 2026-08-09
 author: "Edgar Rangel"
@@ -20,7 +20,7 @@ keywords:
 
 ## Respuesta Rápida
 
-Para medir bien tu velocidad de internet en México, haz el test **por cable Ethernet** desde speedtest.net o Fast.com en **horario pico (8-10 PM)**; si te da menos del 80% de lo contratado, reclama a tu proveedor con la captura — por Wi-Fi perderás 30-50% y eso no es culpa del servicio.
+Para medir bien tu velocidad de internet en México, haz el test **por cable Ethernet** desde speedtest.net o Fast.com en **horario pico (8-10 PM)**; si de forma consistente te da bastante menos de lo contratado (por ejemplo, menos del 80%), reclama a tu proveedor con la captura — por Wi-Fi perderás 30-50% y eso no es culpa del servicio.
 
 - El ping aceptable en México es **< 50 ms**; arriba de 100 ms se nota lag en videollamadas y juegos.
 - Cierra Netflix, YouTube y descargas antes de medir para que el resultado refleje la velocidad real disponible.

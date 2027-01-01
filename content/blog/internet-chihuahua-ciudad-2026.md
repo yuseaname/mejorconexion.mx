@@ -100,7 +100,7 @@ Chihuahua tiene veranos calurosos (40°C+) e inviernos fríos (bajo cero). Estos
 2. **Prefiere fibra sobre cable coaxial**: la fibra de Totalplay o Infinitum fibra es más estable que el cable de Izzi/Megacable.
 3. **Pregunta el precio regular**: las promociones de 6 meses terminan y el precio puede subir 30-50%.
 4. **Verifica si hay plazo forzoso**: algunos planes te amarran 12-24 meses con penalización por cancelación.
-5. **Mide la velocidad real después de instalar**: si no llegas al 80% de lo contratado, reporta inmediatamente.
+5. **Mide la velocidad real después de instalar**: si de forma consistente no llegas cerca de lo contratado (por ejemplo, menos del 80%), reporta.
 
 ### Atención al cliente
 

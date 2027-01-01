@@ -192,7 +192,7 @@ No técnicamente, pero usan la unidad que hace que el número se vea más grande
 {{< /faq >}}
 
 {{< faq "¿Cómo mido si realmente tengo los Mbps que contrato?" >}}
-Conecta tu computadora por cable Ethernet directo al router y corre una prueba en speedtest.net. El resultado te dará en Mbps. Si recibes menos del 80% de lo contratado (ej: menos de 80 Mbps en un plan de 100), tienes base para reclamar. Lee [por qué no me llega la velocidad](/blog/velocidad-contratada-no-me-llega-mexico.html).
+Conecta tu computadora por cable Ethernet directo al router y corre una prueba en speedtest.net. El resultado te dará en Mbps. Si recibes bastante menos de lo contratado de forma consistente (por ejemplo, menos de 80 Mbps en un plan de 100), tienes base para reclamar. Lee [por qué no me llega la velocidad](/blog/velocidad-contratada-no-me-llega-mexico.html).
 {{< /faq >}}
 
 {{< faq "¿Por qué Steam/Epic muestra descargas en MB/s?" >}}

@@ -132,13 +132,7 @@ Especialista en telecomunicaciones con más de 5 años analizando proveedores de
 
 ## Rendimiento nocturno por proveedor
 
-| Proveedor | Velocidad nocturna (20:00-23:00) | Latencia media |
-|---|---|---|
-| Izzi | 87% de lo contratado | 18-24 ms |
-| Totalplay | 82% de lo contratado | 20-26 ms |
-| Infinitum | 76% de lo contratado | 22-30 ms |
-| Megacable | 71% de lo contratado | 25-35 ms |
-| Dish | 68% de lo contratado | 28-40 ms |
+No existe un dato público de "velocidad nocturna real" por proveedor y no publicamos uno propio porque no hacemos mediciones de campo ([metodología](/metodologia.html)). Para estimarlo en tu zona, lo más fiable es preguntar a vecinos con cada proveedor cómo les va entre 20:00 y 23:00 y, si ya tienes el servicio, medir con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/).
 
 Para elegir el que mejor aguante las noches en tu zona, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 

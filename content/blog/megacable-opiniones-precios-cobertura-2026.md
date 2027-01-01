@@ -125,7 +125,7 @@ Un análisis de quejas de usuarios y mediciones de Speedtest muestra:
 1. Mide la velocidad con [speedtest.net](https://www.speedtest.net) por cable Ethernet
 2. Mide 3 veces en diferentes horas
 3. Documenta con capturas de pantalla (fecha y hora)
-4. Si recibes menos del 80% de lo contratado consistentemente, llama a soporte
+4. Si recibes bastante menos de lo contratado (por ejemplo, menos del 80%) de forma consistente, llama a soporte
 5. Si no resuelven en 72 horas, [quejate ante PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html)
 
 ## ¿Megacable es bueno para gaming?

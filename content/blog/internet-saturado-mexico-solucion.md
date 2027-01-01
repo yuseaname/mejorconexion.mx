@@ -95,13 +95,15 @@ Si vas a reclamar al proveedor o a PROFECO, documenta:
 
 La fibra óptica sufre mucho menos saturación que el cable coaxial. Si tienes Totalplay o Telmex fibra disponible en tu zona, cambia.
 
-| Proveedor | Tecnología | Saturación típica | Velocidad en horas pico |
-|-----------|-----------|-------------------|------------------------|
-| Totalplay | Fibra FTTH | Baja | 80-90% de lo contratado |
-| Telmex fibra | Fibra FTTH/FTTC | Baja-media | 75-85% |
-| Telmex cobre | Cobre VDSL | Alta | 40-70% |
-| Izzi | Coaxial DOCSIS | Alta | 40-70% |
-| Megacable | Coaxial DOCSIS | Muy alta | 30-60% |
+| Proveedor | Tecnología | Saturación en horas pico (cualitativa, no medida) |
+|---|---|---|
+| Totalplay | Fibra FTTH | Baja: la fibra directa no comparte el segmento de la colonia |
+| Telmex fibra | Fibra FTTH/FTTC | Baja-media: en FTTC el tramo final sí se comparte |
+| Telmex cobre | Cobre VDSL | Alta y sensible a la distancia a la central |
+| Izzi | Coaxial DOCSIS | Alta en zonas con muchos usuarios |
+| Megacable | Coaxial DOCSIS | Alta en zonas con muchos usuarios |
+
+Estas características vienen de cómo funciona cada tecnología, no de mediciones propias: la velocidad real se mide en tu dirección con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/).
 
 Lee [Telmex vs Totalplay](/blog/telmex-vs-totalplay-mexico-2026.html) para comparar opciones de fibra.
 

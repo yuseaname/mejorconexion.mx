@@ -20,9 +20,9 @@ keywords:
 
 ## Respuesta Rápida
 
-**Para quejarte en PROFECO por internet lento, entra a Concilianet (concilianet.profeco.gob.mx) y abre una queja en línea con tu contrato y pruebas de velocidad; el proveedor tiene 15-30 días para resolver o recibirás conciliación gratuita. Mantén tus pruebas en la app Speedtest con fecha.**
+**Para quejarte en PROFECO por internet lento, entra a Concilianet (concilianet.profeco.gob.mx) y abre una queja en línea con tu contrato y pruebas de velocidad; el proveedor está obligado a responder ante la PROFECO dentro del plazo del procedimiento de conciliación Mantén tus pruebas en la app Speedtest con fecha.**
 
-- **Requisito**: 3+ pruebas de velocidad debajo del 70% de lo contratado
+- **Requisito**: evidencia —varias pruebas de velocidad por cable, en distintos horarios y con fecha— que muestren que recibes bastante menos de lo contratado
 - **Acción**: guarda screenshots con fecha y número de ticket
 
 Para más detalle, consulta [/blog/cancelar-servicio-internet-mexico/](/blog/cancelar-servicio-internet-mexico.html).

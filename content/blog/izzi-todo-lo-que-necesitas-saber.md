@@ -117,17 +117,7 @@ Para entender por qué la tecnología importa, lee [fibra vs coaxial en México]
 
 ## Velocidad real de Izzi
 
-Basado en Speedtest y reseñas de usuarios (2024-2026):
-
-| Plan contratado | Velocidad real (día) | Velocidad real (noche) | % de lo contratado |
-|----------------|---------------------|------------------------|-------------------|
-| 100 Mbps | 80-95 Mbps | 50-70 Mbps | 80-95% / 50-70% |
-| 200 Mbps | 160-190 Mbps | 100-150 Mbps | 80-95% / 50-75% |
-| 300 Mbps | 250-280 Mbps | 150-220 Mbps | 83-93% / 50-73% |
-| 500 Mbps | 400-470 Mbps | 250-350 Mbps | 80-94% / 50-70% |
-| 1 Gbps | 700-900 Mbps | 400-600 Mbps | 70-90% / 40-60% |
-
-**Conclusión**: De día, Izzi entrega 80-95% de la velocidad contratada. De noche (horas pico), puede caer a 50-70%. Esto es inherente al cable coaxial compartido.
+No publicamos una tabla de "velocidad real" por plan: no hacemos mediciones de campo ([metodología](/metodologia.html)) y unos rangos así no se pueden sostener. Lo que sí es razonable esperar de una red híbrida de fibra y coaxial (HFC) es que, en horas pico, el segmento compartido de la colonia pueda bajar lo que recibes, sobre todo en zonas con muchos usuarios. Mide el tuyo con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/) a media mañana y a las 21:00 por cable Ethernet: la diferencia entre ambas es tu dato real.
 
 ### Qué hacer si no recibes la velocidad contratada
 

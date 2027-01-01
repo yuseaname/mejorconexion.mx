@@ -156,7 +156,7 @@ El proceso de contratación es similar en todos los operadores, pero los detalle
 3. **Pregunta por la tecnología:** fibra, coaxial o cobre.
 4. **Solicita el plan por escrito** (correo o WhatsApp) con precio, velocidad y duración de promoción.
 5. **Agenda la instalación** y prepárate para una ventana de 4–8 horas.
-6. **Al recibir el servicio, mide la velocidad** con [cómo medir la velocidad real](/guias/como-medir-velocidad-real-internet.html). Si no llega al 80 % de lo contratado, levanta un reporte.
+6. **Al recibir el servicio, mide la velocidad** con [cómo medir la velocidad real](/guias/como-medir-velocidad-real-internet.html). Si de forma consistente llega bastante menos de lo contratado (por ejemplo, menos del 80 %), levanta un reporte.
 7. **Guarda el contrato y el número de cliente.**
 
 Para el flujo completo con trampas a evitar, lee [cómo contratar internet en México](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html). Si quieres opciones sin permanencia, revisa [internet sin contrato](/blog/internet-sin-contrato-mexico-2026.html).
@@ -281,7 +281,7 @@ El rango saludable para una familia promedio (200–300 Mbps de fibra) es de **$
 {{< /faq >}}
 
 {{< faq "¿Qué hago si no me llega la velocidad contratada?" >}}
-Primero mide la velocidad conectado por **cable Ethernet** (no Wi-Fi). Si por cable tampoco llegas al 80 % de lo contratado, es problema del proveedor: levanta un reporte. Si por cable sí llegas pero por Wi-Fi no, el problema es tu router/cobertura. Guía detallada: [velocidad contratada no me llega](/blog/velocidad-contratada-no-me-llega-mexico.html).
+Primero mide la velocidad conectado por **cable Ethernet** (no Wi-Fi). Si por cable tampoco te acercas a lo contratado (por ejemplo, menos del 80 %), es problema del proveedor: levanta un reporte. Si por cable sí llegas pero por Wi-Fi no, el problema es tu router/cobertura. Guía detallada: [velocidad contratada no me llega](/blog/velocidad-contratada-no-me-llega-mexico.html).
 {{< /faq >}}
 
 {{< faq "¿Vale la pena comprar un router propio en lugar del del proveedor?" >}}

@@ -46,7 +46,7 @@ La fibra óptica transmite datos pulsos de luz a través de filamentos de vidrio
 | Característica | Fibra Óptica | Cable de Cobre |
 |---------------|-------------|----------------|
 | **Velocidad máxima** | 10 Gbps (teórica) | 300 Mbps (típica máxima) |
-| **Velocidad real contratada** | 90-95% de lo contratado | 60-80% de lo contratado |
+| **Velocidad real contratada** | Suele acercarse a lo contratado de forma consistente | Suele quedar por debajo, sobre todo lejos de la central o con cableado viejo |
 | **Subida simétrica** | Sí (misma velocidad subida y bajada) | No (subida 5-15% de bajada) |
 | **Latencia** | 1-5 ms | 15-50 ms |
 | **Degradación por distancia** | Casi nula | Significativa |
