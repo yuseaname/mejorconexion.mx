@@ -92,3 +92,37 @@
 - Local build: 317 pages, 0 lede `**`, 0 `&amp;amp;`, 0 backtick ledes
 - Live (cache-buster fetches): telcel title/lede/meta ✓, qos/control-parental ledes ✓, section cards ✓
 
+
+
+---
+
+## Entry 4 — 2027-01-01: Re-activation for AdSense (ADR-007) — drift root-caused, quality pass, repo ≈ live
+
+### Why the site sat still
+- ADR-006 (Aug 23) removed AdSense in the repo (`f9c034b`) but **never deployed**: `deploy.yml` still asserted `test -f public/ads.txt` + `grep ca-pub… public/index.html`, which that commit deleted → CI run `32679462261` **failed** → live stayed on `de34d89` (AdSense live). Repo and live disagreed for 4+ months; nobody watched the red run.
+- Owner direction 2027-01-01: the site's purpose is AdSense monetization → ADR-006 reversed for this site only (ADR-007 in `../project-atlas/DECISIONS.md`).
+
+### Live state at open (cache-busted curl)
+- AdSense loader `ca-pub-5566942094411042` on home + articles; `ads.txt` = `google.com, pub-5566942094411042, DIRECT, f08c47fec0942fa0`; footer "Usamos Google AdSense"; trust pages ad-free; 6 Amazon links plain (no `rel`).
+- Homepage `<title>` = "Mejor Conexión | Mejor Conexión", no meta description. 46 real pages without description; 48 pages printing literal `{rel=…}`/`{style=…}`/`{slot-id=…}` text; 4 titles with raw markdown links.
+- Traffic: **unreadable** — Rybbit site `095d6520421b` lives in another Rybbit account (404 under the portfolio key). Last known: Aug 18 (18–25 sessions/day, Bing/AI-led surge, 80.8% bounce).
+
+### Changes (local commits `e1abbf3`, `580659d` — push pending)
+1. Revert of `f9c034b` (partials, slots, ads.txt, loader, CSS, footer disclosure).
+2. 116 inline attribute blocks stripped (49 files) + `layouts/_default/_markup/render-link.html` (Amazon → `rel=sponsored nofollow noopener`, external → `nofollow noopener`, internal untouched).
+3. 43 meta descriptions written from each article's Respuesta Rápida; `head.html` description fallback (page → parent section → site) + `params.home_title`.
+4. 4 broken titles; 2 `</figure>`-glued markdown blocks; 20 `[✓ …]{style}` span leaks; 4 redundant hub heroes removed.
+5. `privacy.md`: "Publicidad y cookies de Google" (DART, adssettings, policies.google.com/technologies/ads).
+6. `google-adsense-account` meta; `deploy.yml` ratchets: attr-leak pages == 0, non-stub pages without description == 0.
+
+### Verified (fresh build `/tmp/mcx-fix`, 319 html / 262 sitemap URLs unchanged)
+CI artifact checks PASS · FAQPage 221 ≥ 200 · 503 JSON-LD blocks parse · 0 attr leaks · 0 no-desc · 0 trust pages with any ad code · Amazon 6 → 6, all `rel=sponsored` · 15,105 internal anchors, 0 with target.
+
+### Open items (priority order — next waves)
+1. **Push go** (owner) → deploy → live re-verify (cache-busted: homepage title, 0 `{rel=` on the 9 blog pages, privacy section, ads still on).
+2. **AdSense account state** (owner read, D1): is mejorconexion.mx listed as a site and what status? Do not submit for review until items 3–5 clear.
+3. Duplicate-topic clusters (~15, title jaccard ≥ 0.5): `guias/diferencia-mbps-vs-mb` ≡ `blog/diferencia-mbps-mbps-guia-facil-mexico`; Telmex-vs-Megacable ×2; Totalplay-Izzi-Telmex ×2; internet-barato ×4; cambiar-proveedor ×4; fibra-vs-coaxial/cable, fibra-vs-inalámbrico/satelital; clases-en-linea ×2; videollamadas ×2; `cobertura/<city>` vs `blog/internet-<city>-mejores-opciones` ×4 cities → pick canonical, 301 or differentiate intent.
+4. 36 alias refresh-stubs serve 200 (`blog/mejor-internet-2026.html`, `blog.html`, `contact.html`, `/page/1/`) — add `static/.htaccess` 301s + drop frontmatter aliases + CI stub drop.
+5. Thin/odd: `herramientas.html` 75 words; `ajustes-router` reuses one image 4×; `cobertura/puebla|queretaro` are 2026-01 placeholders vs GDL/MTY with Respuesta Rápida.
+6. Traffic access: share the other Rybbit account's key or move site `095d6520421b` into the portfolio org; then a deep-dive before any content wave.
+7. Visual ad-QA at 390/1280 once Clawbrowser proxy traffic is topped up (Discord ask).
