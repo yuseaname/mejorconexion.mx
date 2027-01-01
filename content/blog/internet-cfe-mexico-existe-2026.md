@@ -3,8 +3,8 @@ title: "¿Existe internet de CFE en México? Lo que necesitas saber (2026)"
 slug: "internet-cfe-mexico-existe-2026"
 description: "Sí existe internet de CFE en México: CFE Telecomunicaciones ofrece desde 2021 paquetes residenciales rurales con fibra y Wimax en zonas marginadas, de…"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"

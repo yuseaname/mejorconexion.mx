@@ -3,8 +3,8 @@ title: "Internet para jugar online en México: qué importa de verdad (2026)"
 description: "Internet para jugar online en México: la latencia y el cable Ethernet importan más que los Mbps; plan de fibra de 100-200 Mbps con ping bajo a 30 ms."
 slug: "internet-para-jugar-online-mexico"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"

@@ -3,9 +3,9 @@ title: "Cómo cambiar de proveedor de internet en México sin sufrir (2026)"
 description: "Cómo cambiar de proveedor de internet en México sin quedarte sin servicio: confirma cobertura, contrata con fecha de instalación y pide la carta de no adeudo."
 slug: "como-cambiar-proveedor-internet-mexico"
 date: 2026-01-01
-author: "Lic. Patricia Núñez"
-author_bio: "Abogada especializada en derechos del consumidor y telecomunicaciones (UNAM). Experta en quejas PROFECO, contratos y portabilidad."
-author_slug: "patricia-nunez"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"
 keywords:

@@ -113,7 +113,7 @@
   </div>
 
   {{/* Email capture */}}
-  {{ partial "email-capture.html" . }}
+  {{/* Newsletter capture hidden 2027-01-01 (owner): form posted to "#" — re-enable only with a real ESP endpoint. */}}
 
   {{ if eq .Section "blog" }}
   {{ partial "related-posts.html" . }}

@@ -3,9 +3,9 @@ title: "Internet sin contrato en México: qué conviene y qué revisar"
 description: "Internet sin contrato en México: hotspots 4G/5G de Telcel y AT&T o prepago de WISPs por $249 a $499 MXN; para qué conviene y qué revisar antes."
 slug: "internet-sin-contrato-mexico"
 date: 2026-01-01
-author: "Lic. Patricia Núñez"
-author_bio: "Abogada especializada en derechos del consumidor y telecomunicaciones (UNAM). Experta en quejas PROFECO, contratos y portabilidad."
-author_slug: "patricia-nunez"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
 keywords:

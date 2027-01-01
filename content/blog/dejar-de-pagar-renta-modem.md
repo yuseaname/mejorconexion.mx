@@ -3,9 +3,9 @@ title: "Cómo Dejar de Pagar la Renta del Módem en México: Guía Honesta 2026"
 slug: "dejar-de-pagar-renta-modem"
 description: "Antes de cambiar de equipo revisa tu recibo: si tu renta es de módem + extensor + decodificador ronda $180–$320 MXN/mes, y con tu propio router detrás del módem del proveedor (o módem propio en Izzi/Megacable) la inversión se recupera en 8–18 meses."
 date: 2026-08-19
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 keywords:
   - "dejar de pagar renta modem"
   - "renta de modem telmex"

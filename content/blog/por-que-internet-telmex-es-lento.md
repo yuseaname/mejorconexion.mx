@@ -2,8 +2,8 @@
 title: "Por qué Telmex/Infinitum es lento (y cómo acelerarlo) 2026"
 slug: "por-que-internet-telmex-es-lento"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Tu internet Telmex Infinitum es lento. Causas reales (cobre, saturación, DNS) y soluciones que funcionan para acelerar tu conexión."
 keywords:

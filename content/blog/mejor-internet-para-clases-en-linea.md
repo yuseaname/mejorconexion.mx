@@ -3,8 +3,8 @@ title: "Mejor internet para clases en línea (estabilidad primero)"
 slug: "mejor-internet-para-clases-en-linea"
 description: "Para clases en línea en México necesitas al menos 25-50 Mbps de bajada y 5-10 Mbps de subida, con ping menor a 50 ms. La fibra óptica (Totalplay, Telm…"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-index-html-hero-bfb68d99.webp"
@@ -157,7 +157,9 @@ Ubicación, bandas y soluciones de cobertura.
 ### [Por qué el internet se pone lento](/blog/por-que-el-internet-es-lento-a-veces.html) {#por-que-el-internet-es-lento-a-veces}
 Diagnóstico rápido y causas comunes.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 **Última actualización:** 27 de diciembre de 2025 [Metodología](/metodologia.html)
 

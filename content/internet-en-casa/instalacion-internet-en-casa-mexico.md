@@ -3,9 +3,9 @@ title: "Instalación de internet en casa en México: qué esperar (2026)"
 description: "Instalación de internet en casa en México: qué esperar, cuánto tarda (2 a 4 horas), cuándo es gratis y qué verificar antes de que se vaya el técnico."
 slug: "instalacion-internet-en-casa-mexico"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"
 keywords:

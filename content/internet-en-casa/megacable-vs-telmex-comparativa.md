@@ -2,8 +2,8 @@
 title: "Megacable vs Telmex: cómo comparar internet en tu domicilio"
 slug: "megacable-vs-telmex-comparativa"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Megacable vs Telmex sin promesas universales: compara disponibilidad por dirección, tecnología, costo total, instalación, Wi-Fi, soporte y uso real."
 draft: true

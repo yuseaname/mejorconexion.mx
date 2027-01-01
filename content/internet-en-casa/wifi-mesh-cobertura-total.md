@@ -3,9 +3,9 @@ title: "Wi-Fi Mesh en casa: cobertura total sin zonas muertas"
 description: "Wi-Fi mesh en casa: sistemas de 2 a 3 nodos como TP-Link Deco X20 o Google Nest WiFi que eliminan zonas muertas en casas de 80 a 200 m² en México."
 slug: "wifi-mesh-cobertura-total"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-guias-index-html-hero-fdd3f4cb.webp"
 keywords:
@@ -317,7 +317,9 @@ Evita que el Wi-Fi arruine un buen plan.
 Cuando un solo router no alcanza y necesitas varios nodos.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Ultima actualizacion:** 27 de diciembre de 2025 \> [Metodologia](/metodologia.html)

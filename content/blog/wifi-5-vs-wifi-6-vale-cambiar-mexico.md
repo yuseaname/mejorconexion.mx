@@ -3,9 +3,9 @@ title: "WiFi 5 vs WiFi 6: ¿vale la pena cambiar de router? (2026)"
 slug: "wifi-5-vs-wifi-6-vale-cambiar-mexico"
 description: "Wi-Fi 6 vale la pena en México 2026 si tienes más de 10 dispositivos conectados o casa grande. Rinde 30-40% más que Wi-Fi 5 con muchos usuarios simult…"
 date: 2026-08-09
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
 keywords:

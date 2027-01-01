@@ -3,8 +3,8 @@ title: "Guía completa: mejor internet rural mexico 2026 2026"
 slug: "mejor-internet-rural-mexico-2026"
 description: "Para zonas rurales en México 2026, las mejores opciones son: Starlink ($2,300 MXN/mes, 50-200 Mbps), internet satelital Hughes/VSAT, o 4G fijo con ant…"
 date: 2026-05-26
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"

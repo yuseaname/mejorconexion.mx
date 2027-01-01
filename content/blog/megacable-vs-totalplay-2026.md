@@ -2,8 +2,8 @@
 title: "Megacable vs totalplay 2026: comparativa definitiva 2026"
 slug: "megacable-vs-totalplay-2026"
 date: 2026-05-26
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Descubre cuál es el megacable vs totalplay 2026 en 2026. Comparativa con precios reales, velocidades y cobertura de Totalplay, Izzi, Infinitum y más."
 draft: true

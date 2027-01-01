@@ -3,8 +3,8 @@ title: "Internet Telmex Infinitum: planes, precios y cobertura (2026)"
 slug: "internet-telmex-infinitum-planes-precios-2026"
 aliases: ["/blog/telmex-infinitum-todo-lo-que-necesitas-saber.html"]
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Telmex Infinitum en 2026: planes disponibles, precios en MXN, fibra vs cobre, cobertura, cómo contratar y qué revisar antes de firmar. Sin humo."
 draft: false

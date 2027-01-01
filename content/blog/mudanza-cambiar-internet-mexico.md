@@ -2,8 +2,8 @@
 title: "Mudanza: cómo llevar tu internet a tu nueva casa en México"
 slug: "mudanza-cambiar-internet-mexico"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Te mudas? Guía paso a paso para llevar tu internet a tu nueva dirección en México: qué avisar, tiempos, costos y qué hacer si tu proveedor no llega."
 keywords:

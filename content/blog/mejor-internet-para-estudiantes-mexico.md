@@ -4,8 +4,8 @@ slug: "mejor-internet-para-estudiantes-méxico"
 aliases: ["/blog/mejor-internet-para-estudiantes-méxico.html"]
 description: "Guía de internet para estudiantes en México: velocidades, precios y proveedores que convienen según tu presupuesto y vivienda."
 date: 2026-05-24
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: true
 image: "/images/cat-proveedores.webp"

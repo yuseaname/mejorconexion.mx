@@ -2,8 +2,8 @@
 title: "Diferencia entre Mbps y MB: explicación fácil (México, 2026)"
 slug: "diferencia-mbps-mbps-guia-facil-mexico"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Cuál es la diferencia entre Mbps y MB explicada fácil: tabla de conversión, ejemplos reales y por qué tu internet parece más lento de lo que contrat."
 keywords:

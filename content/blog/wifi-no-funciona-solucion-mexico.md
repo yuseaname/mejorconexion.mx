@@ -2,9 +2,9 @@
 title: "El WiFi no funciona: soluciones paso a paso (México 2026)"
 slug: "wifi-no-funciona-solucion-mexico"
 date: 2026-08-10
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESIME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 description: "Tu WiFi no funciona o no tiene internet. Guía paso a paso para diagnosticar y solucionar los problemas más comunes con cualquier proveedor en México."
 keywords:
   - "wifi no funciona"

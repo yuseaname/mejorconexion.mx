@@ -8,7 +8,7 @@ draft: false
 
 ## Política editorial
 
-**Autores.** Cada guía lleva nombre de autor y biografía. Nuestro equipo cubre telecomunicaciones con experiencia técnica y de consumo en México. Las guías de glosario y conceptos básicos pueden firmarse como "Equipo Mejor Conexión"; las comparativas y guías de compra llevan autor con nombre.
+**Autoría.** Mejor Conexión es una publicación independiente escrita, editada y revisada por una sola persona. Todas las guías se firman con el nombre de la publicación; no existen perfiles de colaboradores. Hasta enero de 2027 algunas guías llevaban firmas de perfiles con credenciales que no correspondían a personas reales: fueron retiradas y el cambio está registrado en la [política de correcciones](/corrections.html). [Quién escribe este sitio](/authors/equipo.html).
 
 **Respuesta rápida primero.** Cada artículo responde a la pregunta de su título en sus primeras líneas, antes de cualquier tabla de contenidos o contexto extenso. Si buscas "qué es el ping", la respuesta está arriba, no a diez párrafos.
 

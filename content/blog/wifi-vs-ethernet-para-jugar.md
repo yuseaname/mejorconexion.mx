@@ -3,9 +3,9 @@ title: "Wi‑Fi vs Ethernet para jugar: cuál conviene en México"
 slug: "wifi-vs-ethernet-para-jugar"
 description: "Si puedes, usa Ethernet para jugar. Es la opción más estable y con menor latencia. Si no puedes cablear, un buen Wi‑Fi también funciona, pero necesitas…"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/topic-router-wifi.webp"
 keywords:

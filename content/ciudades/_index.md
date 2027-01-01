@@ -67,7 +67,9 @@ Directorio completo con todas las guías locales disponibles.
 
 Lecturas clave: [mejor internet en casa](/blog/mejor-internet-casa-mexico-2026.html) y [cuántos Mbps necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html).
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 **Última actualización:** 27 de diciembre de 2025
 

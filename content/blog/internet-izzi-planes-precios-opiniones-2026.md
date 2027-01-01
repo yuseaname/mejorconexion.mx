@@ -2,8 +2,8 @@
 title: "Internet Izzi en México: planes, precios y opiniones (2026)"
 slug: "internet-izzi-planes-precios-opiniones-2026"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Izzi en 2026: planes disponibles, precios en MXN, fibra vs cable, cobertura, opiniones reales y qué revisar antes de contratar. Guía sin humo."
 draft: false

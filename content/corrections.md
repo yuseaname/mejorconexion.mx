@@ -20,6 +20,8 @@ Los errores de precios se corrigen con prioridad porque afectan decisiones de co
 
 | Fecha | Cambio | Alcance |
 |---|---|---|
+| 2027-01-01 | Retiradas las firmas de tres perfiles de colaboradores ("Ing. Roberto Mendoza", "Mtro. Daniel Cruz", "Lic. Patricia Núñez") y sus páginas de autor: las biografías y credenciales no correspondían a personas reales. Todo el contenido pasa a firmarse como "Mejor Conexión", editado por una sola persona | 204 guías; 3 páginas de autor retiradas |
+| 2027-01-01 | Reparada la navegación principal (8 enlaces de menú llevaban a páginas de error), eliminadas 70 imágenes rotas, 144 tarjetas de lecturas relacionadas que no se podían pulsar y 49 títulos duplicados | Todo el sitio |
 | 2026-08-21 | Eliminados bloques de FAQ y tablas de "comparativa rápida de proveedores" copiados entre artículos no relacionados (contaminación de contenido) | 3 guías de comparación |
 | 2026-08-21 | Corregidos símbolos de formato huérfanos (contenedores y atributos de markdown) que aparecían como texto visible en decenas de páginas | Todo el sitio |
 | 2026-08-20 | Despublicada una guía incompleta con errores de redacción (internet para estudiantes) | 1 página |

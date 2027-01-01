@@ -3,9 +3,9 @@ title: "Telcel vs AT&T vs Movistar: ¿cuál conviene en México? (2026)"
 slug: "telcel-vs-att-vs-movistar"
 description: "Comparamos Telcel, AT&T y Movistar en 2026: cobertura real 4G/5G, precio por GB, planes destacados y cuál conviene según tu uso y presupuesto."
 date: 2026-01-01
-author: "Mtro. Daniel Cruz"
-author_bio: "Maestro en TI (Tec de Monterrey). Analista del mercado móvil mexicano: planes de datos, 5G y eSIM."
-author_slug: "daniel-cruz"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/m6-telcel-att-movistar-hero.webp"
 keywords:
@@ -329,5 +329,7 @@ Paquetes, vigencias y letras chiquitas.
 ### [Mejor eSIM en México](/esim/mejor-esim-mexico.html) {#mejor-esim-mexico}
 Compatibilidad, redes y soporte.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 **Última actualización:** 18 de abril de 2026 • [Metodología](/metodologia.html) • Fuentes: [CRT 4Q25](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documentos/quien-es-quien-en-cobertura-movil.pdf), sitios oficiales de operadores

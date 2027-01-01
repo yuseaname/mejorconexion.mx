@@ -61,7 +61,9 @@ Qué comparar: red, vigencia, datos y soporte.
 
 [Ver más en el blog](/blog/)
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 **Última actualización:** 27 de diciembre de 2025
 

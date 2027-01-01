@@ -3,8 +3,8 @@ title: "Qué significa la velocidad de internet: Mbps, subida, bajada y latencia
 slug: "que-significa-la-velocidad-de-internet"
 description: "Qué significan Mbps, velocidad de descarga, subida y latencia; aprende a interpretar una prueba de internet sin confundir Mbps con MB."
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/topic-router-wifi.webp"

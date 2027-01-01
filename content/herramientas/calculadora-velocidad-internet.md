@@ -2,8 +2,8 @@
 title: "Calculadora de Velocidad de Internet"
 slug: "calculadora-velocidad-internet"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Calcula cuántos Mbps necesitas según tu uso real: streaming, gaming, videollamadas y dispositivos. Herramienta interactiva para México."
 keywords:

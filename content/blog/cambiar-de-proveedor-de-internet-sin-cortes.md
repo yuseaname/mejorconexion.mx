@@ -3,9 +3,9 @@ title: "Guía completa: cambiar de proveedor de internet sin cortes 2026"
 slug: "cambiar-de-proveedor-de-internet-sin-cortes"
 description: "Solicita la portabilidad con 10 días hábiles de anticipación; el nuevo ISP activa tu servicio primero y luego se cancela el anterior, evitando quedart…"
 date: 2026-05-29
-author: "Lic. Patricia Núñez"
-author_bio: "Abogada especializada en derechos del consumidor y telecomunicaciones (UNAM). Experta en quejas PROFECO, contratos y portabilidad."
-author_slug: "patricia-nunez"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"
 keywords:

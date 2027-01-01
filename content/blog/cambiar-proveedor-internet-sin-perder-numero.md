@@ -4,8 +4,8 @@ slug: "cambiar-proveedor-internet-sin-perder-número"
 aliases: ["/blog/cambiar-proveedor-internet-sin-perder-número.html"]
 description: "Tu número telefónico fijo se porta en 5-10 días hábiles sin costo y sin perder llamadas; los四大 operadores (Telmex, Izzi, Totalplay, Megacable) están o…"
 date: 2026-05-30
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-index-html-hero-bfb68d99.webp"
@@ -32,7 +32,9 @@ Si alguna vez has sentido la frustración de una conexión lenta durante una vid
 
 En este artículo, te guiaremos a través de todo el proceso de portabilidad para servicios de banda ancha y telefonía fija, compararemos las opciones disponibles en el mercado mexicano y te daremos consejos prácticos para que tu único problema sea decidir qué tan rápido quieres tu nueva conexión.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 ## ¿Qué significa realmente cambiar de proveedor de internet sin perder tu número? {#que-significa-realmente-cambiar-de-proveedor-de-internet-sin-perder-tu-numero}
 

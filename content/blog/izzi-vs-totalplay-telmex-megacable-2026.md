@@ -2,8 +2,8 @@
 title: "Izzi vs Totalplay vs Telmex vs Megacable: Comparativa 2026 (Con Datos Reales)"
 slug: "izzi-vs-totalplay-telmex-megacable-2026"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Comparamos los 4 proveedores de internet más grandes de México: velocidad real, precios, atención al cliente y cuál te conviene según tu situación."
 keywords:

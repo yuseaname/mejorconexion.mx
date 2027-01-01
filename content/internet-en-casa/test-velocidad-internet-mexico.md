@@ -3,8 +3,8 @@ title: "Velocidad de internet: cómo medirla bien y qué significan los resultad
 description: "Cómo medir bien tu velocidad de internet en México: prueba por cable Ethernet en horario pico y reclama si recibes menos del 80% de lo contratado."
 slug: "test-velocidad-internet-mexico"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/hero-test-velocidad.webp"

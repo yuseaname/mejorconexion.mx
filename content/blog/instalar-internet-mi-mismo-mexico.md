@@ -2,8 +2,8 @@
 title: "Puedo instalar internet yo mismo en México? (Guía 2026)"
 slug: "instalar-internet-mi-mismo-mexico"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Se puede instalar internet sin técnico? Explicamos qué proveedores permiten auto-instalación, qué necesitas y cuándo conviene vs instalación profesional."
 keywords:

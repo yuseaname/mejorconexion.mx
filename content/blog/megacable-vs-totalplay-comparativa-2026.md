@@ -2,8 +2,8 @@
 title: "Megacable vs Totalplay: cuál conviene en 2026"
 slug: "megacable-vs-totalplay-comparativa-2026"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Megacable vs Totalplay en México 2026: comparativa de tecnología, velocidad, precios, estabilidad y cobertura. Cuál elegir según tu zona y uso real."
 draft: false

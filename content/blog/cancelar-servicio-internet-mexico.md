@@ -3,9 +3,9 @@ title: "Guía Definitiva para Cancelar Servicio de Internet en México: Evita Co
 slug: "cancelar-servicio-internet-mexico"
 description: "Puedes cancelar tu servicio de internet en México en cualquier momento, pero si firmas contrato de 12 o 24 meses tendrás penalización de 20-80% del pl…"
 date: 2026-05-30
-author: "Lic. Patricia Núñez"
-author_bio: "Abogada especializada en derechos del consumidor y telecomunicaciones (UNAM). Experta en quejas PROFECO, contratos y portabilidad."
-author_slug: "patricia-nunez"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/hero-telcel-att-movistar.webp"
 keywords:
@@ -31,7 +31,9 @@ Si estás leyendo esto, es muy probable que estés experimentando frustración c
 
 Cancelar un servicio de telecomunicaciones en nuestro país no siempre es un proceso lineal. A menudo, los usuarios se encuentran con \"laberintos\" de atención al cliente, intentos de retención agresivos y, lo más preocupante, cargos extra por equipos no devueltos o penalizaciones por contratos vigentes. En este artículo, te guiaremos paso a paso para que realices este proceso de forma limpia, legal y sin dolores de cabeza.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 ## 1. ¿Qué revisar antes de solicitar la baja de tu internet? {#1-que-revisar-antes-de-solicitar-la-baja-de-tu-internet}
 

@@ -41,7 +41,9 @@ Algunos enlaces pueden llevarte a sitios de terceros con sus propias políticas 
 Si actualizamos esta política, lo indicaremos en esta página con fecha de actualización.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 **Última actualización:** 1 de enero de 2027
 

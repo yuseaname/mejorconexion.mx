@@ -3,8 +3,8 @@ title: "Internet para cámaras de seguridad: qué necesitas en México (2026)"
 slug: "internet-camaras-seguridad-videovigilancia"
 description: "Para 2-4 cámaras de seguridad WiFi (tipo Xiaomi, Ezviz, Tapo) necesitas 20-50 Mbps simétricos y entre 100 y 500 GB/mes de datos; un plan Izzi 100 Mbps…"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"

@@ -2,8 +2,8 @@
 title: "Cuánto consume Netflix en GB: tabla real para México (2026)"
 slug: "cuanto-consume-netflix-mexico"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Cuántos GB consume Netflix por hora según calidad (SD, HD, 4K). Tabla con consumo real, costos en MXN y qué plan de internet contratar para Netflix en México."
 keywords:

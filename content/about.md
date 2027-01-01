@@ -24,6 +24,11 @@ Ayudar a personas en México a elegir la mejor conexión posible para:
 -   Y con el tiempo: todo lo relacionado con datos (Wi‑Fi, routers, apps, consumo, privacidad, cloud, productividad, herramientas de IA)
 
 
+## Quién está detrás
+
+Mejor Conexión lo escribe y edita una sola persona. No somos un proveedor ni un call center: consolidamos información pública verificable y la traducimos a decisiones concretas, con la ayuda de herramientas de IA bajo revisión editorial. [Cómo trabajamos y qué fuentes usamos](/authors/equipo.html).
+
+
 ## El tono (por si lo notaste)
 
 Hablamos en español de México, claro y directo. Como un buen asesor: cercano, experto y sin sonar "traducido del inglés".
@@ -46,7 +51,9 @@ Cómo comparamos y por qué recomendamos así.
 Cómo se financia el sitio (cuando aplique) y cómo manejamos afiliados/anuncios.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 **Última actualización:** 27 de diciembre de 2025
 

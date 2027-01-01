@@ -3,9 +3,9 @@ title: "Cómo configurar tu router paso a paso (México, 2026)"
 slug: "como-configurar-router-mexico-2026"
 description: "Los routers en México suelen configurarse desde 192.168.1.1 o tplinkwifi.net con usuario admin/admin; cambiar SSID, contraseña WPA2-AES de 12+…"
 date: 2026-08-09
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/hero-router-config.webp"
 keywords:

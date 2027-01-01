@@ -3,8 +3,8 @@ title: "Internet para home office en México: qué contratar (2026)"
 description: "Internet para home office en México: mínimo 50-100 Mbps de descarga, 20 de subida y latencia bajo 50 ms; fibra de Telmex o Totalplay de $599 a $799 MXN."
 slug: "internet-para-home-office-mexico"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/home-office-cdmx.webp"

@@ -3,9 +3,9 @@ title: "Starlink vs Fibra Óptica en México 2026: ¿Cuál Conviene Más?"
 description: "Starlink vs fibra óptica en México 2026: precios, velocidad y latencia reales; la fibra gana donde llega y Starlink es la mejor opción en zonas sin cobertura."
 slug: "starlink-vs-fibra-optica-mexico-2026"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"
 keywords:
@@ -203,7 +203,9 @@ No dejes que la falta de opciones te limite. En 2026, el internet de calidad es 
 
 *Nota: Los precios mencionados en este artículo (\$1,000 MXN para Starlink y \$389-\$999 MXN para Fibra) son estimados basados en las tarifas vigentes a marzo de 2026. Los costos pueden variar según la zona geográfica, promociones temporales y cambios en la política de los proveedores. Siempre verifica el precio final con el proveedor antes de contratar.*
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Última actualización:** 15 de marzo de 2026 • [Metodología](/metodologia.html) • [Ciudades](/ciudades.html)

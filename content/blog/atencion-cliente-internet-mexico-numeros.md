@@ -2,8 +2,8 @@
 title: "Atención al cliente de internet: números y cómo llamar (México 2026)"
 slug: "atencion-cliente-internet-mexico-numeros"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Teléfonos de atención al cliente de Telmex, Totalplay, Izzi, Megacable y Telcel. Cómo navegar los menús y llegar a un agente humano rápido."
 keywords:

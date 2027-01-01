@@ -3,9 +3,9 @@ title: "Celulares compatibles con eSIM en México: cómo comprobarlo antes de co
 description: "Cómo saber si tu celular es compatible con eSIM en México: revisa el modelo exacto, el EID, que esté desbloqueado y que tu operador lo soporte."
 slug: "celulares-compatibles-con-esim-mexico"
 date: 2026-01-01
-author: "Mtro. Daniel Cruz"
-author_bio: "Maestro en TI (Tec de Monterrey). Analista del mercado móvil mexicano: planes de datos, 5G y eSIM."
-author_slug: "daniel-cruz"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-esim-index-html-hero-d8a4b5e8.webp"
 keywords:

@@ -3,9 +3,9 @@ title: "Cómo proteger tu red de casa de hackers en México: guía 2026"
 slug: "proteger-red-casa-hackers-mexico"
 description: "Para proteger tu red de casa de hackers en México, necesitas 7 medidas clave: (1) cambiar la contraseña WiFi por una fuerte (16+ caracteres), (2) camb…"
 date: 2026-08-10
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"
 keywords:

@@ -3,9 +3,9 @@ title: "Router modem integrado en México: ¿Es suficiente para tu hogar o neces
 slug: "router-modem-integrado-mexico"
 description: "Si alguna vez has sentido la frustración de que el internet se corta justo en medio de tu serie favorita en Netflix, o cuando estás en una videollamada…"
 date: 2026-05-30
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-index-html-hero-bfb68d99.webp"
 keywords:
@@ -22,7 +22,9 @@ Si alguna vez has sentido la frustración de que el internet se corta justo en m
 
 Pero, ¿realiza este dispositivo un buen trabajo? ¿Es realmente la mejor opción para una familia moderna con múltiples celulares, laptops, Smart TVs y dispositivos inteligentes? En este artículo, analizaremos a fondo si el equipo que tienes actualmente es suficiente o si es momento de dar el salto a una solución más robusta.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 ## Entendiendo el concepto de router modem integrado en el contexto mexicano
 

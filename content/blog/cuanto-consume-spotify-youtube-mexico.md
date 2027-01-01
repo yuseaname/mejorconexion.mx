@@ -2,8 +2,8 @@
 title: "Cuánto consumen Spotify, YouTube y TikTok en GB (México 2026)"
 slug: "cuanto-consume-spotify-youtube-mexico"
 date: 2026-08-10
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Tabla real de consumo de GB de Spotify, YouTube, TikTok, Netflix y más en México. Calcula cuántos datos necesitas al mes según tus apps."
 keywords:

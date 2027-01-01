@@ -5,8 +5,8 @@ aliases: ["/blog/mejor-internet-para-gaming-en-méxico.html"]
 description: "Para gaming en México en 2026, los planes de fibra de Totalplay (500 Mbps, $699 MXN) y Telmex Infinitum (500 Mbps, $799 MXN) ofrecen los mejores pings…"
 aliases: ["/blog/mejor-internet-para-gamers-mexico-2026.html"]
 date: 2026-05-24
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"

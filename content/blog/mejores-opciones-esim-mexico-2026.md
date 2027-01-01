@@ -3,9 +3,9 @@ title: "Mejores opciones eSIM en México 2026 (cómo elegir)"
 slug: "mejores-opciones-esim-mexico-2026"
 description: "En México 2026, las mejores opciones eSIM son: planes locales Telcel/AT&T para uso nacional ($199-$399 MXN/mes), y Holafly/Airalo para viajeros intern…"
 date: 2026-01-01
-author: "Mtro. Daniel Cruz"
-author_bio: "Maestro en TI (Tec de Monterrey). Analista del mercado móvil mexicano: planes de datos, 5G y eSIM."
-author_slug: "daniel-cruz"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/esim-mexico-2026-hero.webp"
 keywords:

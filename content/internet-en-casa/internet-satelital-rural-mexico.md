@@ -2,8 +2,8 @@
 title: "Internet satelital y opciones rurales en México: guía 2026"
 slug: "internet-satelital-rural-mexico"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 description: "Internet satelital en México: Starlink, precios, cobertura rural y alternativas inalámbricas fijas; qué conviene según tu zona en 2026."
@@ -335,7 +335,9 @@ Cableado, switches y QoS para estabilidad real.
 Guia nacional para elegir con evidencia.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Ultima actualizacion:** 27 de diciembre de 2025 \> [Metodologia](/metodologia.html)

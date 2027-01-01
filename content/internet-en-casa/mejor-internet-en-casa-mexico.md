@@ -2,8 +2,8 @@
 title: "Mejor internet en casa en México (guía 2026)"
 slug: "mejor-internet-en-casa-mexico"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Esto es lo que realmente importa al contratar internet en casa en México: estabilidad, tipo de red, contrato, instalación y soporte. Comparativa clara."
 draft: true
@@ -193,7 +193,9 @@ Guía práctica según tu uso real.
 Pasos reales para mejorar señal en casa.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Última actualización:** 27 de diciembre de 2025 • [Cómo hacemos las comparativas](/metodologia.html) • [Ver ciudades](/ciudades.html)

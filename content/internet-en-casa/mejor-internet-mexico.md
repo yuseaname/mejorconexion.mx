@@ -3,8 +3,8 @@ title: "Mejor internet en México: cómo elegir el que sí te conviene (2026)"
 description: "Cuál es el mejor internet en México 2026 según tu zona: fibra de Totalplay en ciudades, Starlink o hotspot 4G/5G en zonas rurales; decide por tu código postal."
 slug: "mejor-internet-mexico"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"

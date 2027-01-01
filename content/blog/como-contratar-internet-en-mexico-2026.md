@@ -4,8 +4,8 @@ slug: "cómo-contratar-internet-en-méxico-2026"
 aliases: ["/blog/cómo-contratar-internet-en-méxico-2026.html"]
 description: "Contratar internet en México cuesta desde $299/mes por 50 Mbps Infinitum hasta $899/mes por 500 Mbps Totalplay; necesitas INE vigente, comprobante de…"
 date: 2026-05-26
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/cat-instalacion.webp"

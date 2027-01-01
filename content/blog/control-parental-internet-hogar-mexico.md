@@ -3,9 +3,9 @@ title: "Control parental en el router y dispositivos en Mexico"
 slug: "control-parental-internet-hogar-mexico"
 description: "Activa el control parental en 192.168.1.1 filtra por MAC o usa apps como Google Family Link (gratis) o Kaspersky Safe Kids ($90/año) para bloquear s…"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-blog-index-html-hero-4ae7da93.webp"
 keywords:
@@ -331,7 +331,9 @@ Recomendaciones para clases, tareas y presupuesto familiar.
 Guia practica para dimensionar velocidad por uso real.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Ultima actualizacion:** 27 de diciembre de 2025 [Metodologia](/metodologia.html)

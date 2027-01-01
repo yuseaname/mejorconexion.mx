@@ -3,9 +3,9 @@ title: "Fibra óptica vs cable en México: diferencias reales y cuál conviene (
 slug: "fibra-optica-vs-cable-mexico"
 description: "La fibra óptica en México gana en velocidad simétrica (mismo upload que download) y latencia baja (5-15 ms), ideal para videojuegos y trabajo remoto;…"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/m3-fibra-vs-coaxial-vs-inalambrico.webp"
 keywords:

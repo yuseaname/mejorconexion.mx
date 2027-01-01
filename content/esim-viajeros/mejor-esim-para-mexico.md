@@ -3,9 +3,9 @@ title: "Mejor eSIM para México: cómo elegir sin pagar de más (2026)"
 description: "Mejor eSIM para viajar a México en 2026: Airalo y Holafly para estancias cortas o plan local de Telcel y AT&T para largas, con precios en MXN."
 slug: "mejor-esim-para-mexico"
 date: 2026-01-01
-author: "Mtro. Daniel Cruz"
-author_bio: "Maestro en TI (Tec de Monterrey). Analista del mercado móvil mexicano: planes de datos, 5G y eSIM."
-author_slug: "daniel-cruz"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-esim-index-html-hero-d8a4b5e8.webp"
 keywords:

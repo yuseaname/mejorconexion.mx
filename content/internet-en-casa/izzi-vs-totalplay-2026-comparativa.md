@@ -2,9 +2,9 @@
 title: "Izzi vs Totalplay 2026: Comparativa Completa de Precios, Velocidad y Contratos"
 slug: "izzi-vs-totalplay-2026-comparativa"
 date: 2026-01-01
-author: "Lic. Patricia Núñez"
-author_bio: "Abogada especializada en derechos del consumidor y telecomunicaciones (UNAM). Experta en quejas PROFECO, contratos y portabilidad."
-author_slug: "patricia-nunez"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 description: "Compara Izzi vs Totalplay en 2026: precios actualizados, velocidad real, contratos y cobertura. Datos de PROFECO y pruebas reales para elegir tu mejor opción."
 draft: true
 image: "/images/cat-proveedores.webp"
@@ -196,7 +196,9 @@ Si vives en una zona rural o suburbana donde la fibra no llega, o si buscas alte
 
 Antes de firmar, verifica la cobertura en tu código postal exacto y habla con tus vecinos. La mejor tecnología del mundo no sirve de nada si no llega a tu puerta. ¡Esperamos que esta guía te ayude a conectar tu hogar con la mejor velocidad posible!
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Última actualización:** 15 de marzo de 2026 • [Metodología](/metodologia.html) • [Ciudades](/ciudades.html)

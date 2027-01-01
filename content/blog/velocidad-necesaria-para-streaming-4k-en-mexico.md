@@ -3,8 +3,8 @@ title: "Guía completa: velocidad necesaria para streaming 4k en mexico 2026"
 slug: "velocidad-necesaria-para-streaming-4k-en-mexico"
 aliases: ["/blog/velocidad-de-internet-necesaria-para-streaming-4k-en-méxico.html"]
 date: 2026-05-29
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Descubre cuál es el velocidad necesaria para streaming 4k en mexico en 2026. Comparativa con precios reales, velocidades y cobertura."
 draft: false

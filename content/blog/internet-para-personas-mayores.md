@@ -3,8 +3,8 @@ title: "Guía Completa: Cómo elegir el mejor internet para personas mayores en 
 slug: "internet-para-personas-mayores"
 description: "El internet ideal para adultos mayores en México es un plan simple y estable: Telmex Infinitum 100 Mbps $399/mes con instalación guiada, incluye route…"
 date: 2026-05-30
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/cat-proveedores.webp"
@@ -31,7 +31,9 @@ En la era digital actual, la conectividad ha dejado de ser un lujo para converti
 
 En este artículo, exploraremos de manera práctica y detallada cómo configurar un entorno digital que fomente la autonomía de los adultos mayores, comparando tecnologías y ofreciendo consejos útiles para que la tecnología sea una aliada y no una fuente de frustración.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 ## 1. Los beneficios de la conectividad: Más allá del entretenimiento {#1-los-beneficios-de-la-conectividad-mas-alla-del-entretenimiento}
 

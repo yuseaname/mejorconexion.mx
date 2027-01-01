@@ -2,8 +2,8 @@
 title: "¿Cuánta Velocidad de Internet Necesitas en 2026? (Guía por Uso Real)"
 slug: "cuanta-velocidad-internet-necesitas-2026"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Calcula exactamente cuántos megas necesitas según tu uso real. Streaming, gaming, home office, familia completa — todo explicado con números claros."
 keywords:

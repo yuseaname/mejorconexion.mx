@@ -3,9 +3,9 @@ title: "IP Fija en México 2026: Por Qué Casi Nadie la Necesita y Qué Usar en 
 slug: "ip-fija-en-mexico"
 description: "La IP fija residencial prácticamente desapareció en México: Telmex solo la ofrece en planes empresariales y la mayoría de los proveedores la reservan para negocios. Para 9 de cada 10 usos caseros (cámaras, NAS, escritorio remoto) NO la necesitas: un DNS dinámico gratis o una red tipo Tailscale/ZeroTier resuelven lo mismo, y a veces mejor."
 date: 2026-08-19
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 keywords:
   - "ip fija mexico"
   - "ip fija telmex"

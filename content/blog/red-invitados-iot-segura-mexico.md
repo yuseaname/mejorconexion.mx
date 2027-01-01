@@ -3,9 +3,9 @@ title: "Red de invitados e IoT seguro en casa en Mexico"
 slug: "red-invitados-iot-segura-mexico"
 description: "Para tener una red segura en México 2026, separa en 3 redes Wi-Fi: principal (celulares/laptops), invitados (visitas) e IoT (cámaras, TVs, bocinas). L…"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-blog-index-html-hero-4ae7da93.webp"
 keywords:
@@ -317,7 +317,9 @@ Mapa completo de guias y ruta de aprendizaje.
 Pasos reales para mejorar cobertura y estabilidad.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Ultima actualizacion:** 27 de diciembre de 2025 [Metodologia](/metodologia.html)

@@ -3,8 +3,8 @@ title: "Internet para casa inteligente en México: lo que necesitas (2026)"
 slug: "internet-casa-inteligente-mexico-2026"
 description: "Una casa inteligente mexicana con 15-25 dispositivos (lámparas, cámaras, asistentes, cerraduras) necesita entre 100 y 300 Mbps con WiFi 6 Mesh; planes…"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/topic-router-wifi.webp"

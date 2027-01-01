@@ -3,9 +3,9 @@ title: "Datos móviles: qué son y cuánto consumes en México (2026)"
 slug: "datos-moviles-que-son-cuanto-consumes-2026"
 description: "Los datos móviles en México cuestan $199-$799/mes por paquetes de 5-30 GB (Telcel, AT&T, Movistar, Bait); un mexicano promedio consume 8-15 GB al mes,…"
 date: 2026-08-09
-author: "Mtro. Daniel Cruz"
-author_bio: "Maestro en TI (Tec de Monterrey). Analista del mercado móvil mexicano: planes de datos, 5G y eSIM."
-author_slug: "daniel-cruz"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/hero-telcel-att-movistar.webp"
 keywords:

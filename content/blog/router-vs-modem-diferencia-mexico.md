@@ -2,9 +2,9 @@
 title: "Router vs módem: cuál es la diferencia y para qué sirve cada uno"
 slug: "router-vs-modem-diferencia"
 date: 2026-08-09
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 description: "Cuál es la diferencia entre router y módem: qué hace cada uno, por qué tu proveedor te entrega ambos (o uno combinado) y cuándo cambiarlos."
 draft: false
 image: "/images/generated/hero-router-vs-modem.webp"

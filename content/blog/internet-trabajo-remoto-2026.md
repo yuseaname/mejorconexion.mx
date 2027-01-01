@@ -3,8 +3,8 @@ title: "Internet para Trabajo Remoto en México: Lo Que Realmente Necesitas en 2
 slug: "internet-trabajo-remoto-2026"
 description: "Para trabajo remoto en México necesitas 100-300 Mbps simétricos con latencia menor a 30 ms y datos ilimitados; planes recomendados: Totalplay 200 Mbps…"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 keywords:
   - "internet trabajo remoto"

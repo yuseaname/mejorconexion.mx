@@ -3,9 +3,9 @@ title: "Mejor router WiFi para casa en México (2026): cuál comprar"
 description: "Mejor router WiFi para casa en México 2026: TP-Link Archer AX55 y ASUS RT-AX58U, con Wi-Fi 6, puertos Gigabit y soporte para fibra de hasta 1 Gbps."
 slug: "mejor-router-wifi-casa-mexico-2026"
 date: 2026-08-09
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/hero-mejor-router.webp"
 keywords:

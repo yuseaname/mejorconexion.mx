@@ -4,8 +4,8 @@ slug: "internet-con-teléfono-incluido"
 aliases: ["/blog/internet-con-teléfono-incluido.html"]
 description: "Los paquetes de internet con teléfono fijo incluido cuestan entre $599 y $1,299/mes (Telmex incluye llamadas locales gratis, Izzi/TV+Cable+Tel desde $…"
 date: 2026-05-30
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
@@ -32,7 +32,9 @@ En la era de la hiperconectividad, donde WhatsApp y las llamadas de celular domi
 
 A primera vista, parece un servicio del pasado. Sin embargo, las grandes operadoras en México (como Telmex, Totalplay e Izzi) siguen ofreciendo paquetes \"Triple Play\" (Internet + TV + Telefonía) con agresivas estrategias de marketing. En este artículo, analizaremos de forma objetandiva si este combo representa un ahorro real o si simplemente estás pagando por un servicio que terminará guardado en un cajón.
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 ### **Key Takeaways: Resumen de puntos clave**
 

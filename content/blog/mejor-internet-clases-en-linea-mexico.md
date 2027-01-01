@@ -3,8 +3,8 @@ title: "Internet para clases en línea en México: qué necesitas (2026)"
 slug: "mejor-internet-clases-en-linea-mexico"
 description: "Para clases en línea en México 2026 necesitas 25-50 Mbps de bajada y 5-10 Mbps de subida, preferentemente por fibra. Totalplay 100 Mbps ($499 MXN) o T…"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/home-office-cdmx.webp"

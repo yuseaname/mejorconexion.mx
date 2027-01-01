@@ -2,8 +2,8 @@
 title: "Megacable vs Telmex: cuál conviene de verdad (2026)"
 slug: "megacable-vs-telmex-comparativa-directa-2026"
 date: 2026-08-09
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Megacable vs Telmex en México 2026: tecnología, velocidad, estabilidad, precios en MXN, cobertura y cuál elegir según tu zona. Comparativa directa."
 draft: false

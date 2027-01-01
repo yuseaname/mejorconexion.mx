@@ -2,8 +2,8 @@
 title: "Mejor Internet para Casa 2026: Guía Completa de Proveedores y Precios en México"
 slug: "mejor-internet-para-casa-2026"
 date: 2026-05-26
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 description: "Mejor internet para casa en México 2026: guía por proveedor, tecnología, velocidad y presupuesto real. Compara fibra vs cable."
 draft: true

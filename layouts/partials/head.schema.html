@@ -43,7 +43,7 @@
   {{- end -}}
   {{- $authorName := .Params.author | default "" -}}
   {{- with $authorName -}}
-    {{- $article = dict "author" (dict "@type" "Person" "name" .) | merge $article -}}
+    {{- $article = dict "author" (dict "@type" "Organization" "name" . "url" ("/authors/equipo.html" | absURL)) | merge $article -}}
   {{- end -}}
   {{- $pub := dict
       "@type" "Organization"

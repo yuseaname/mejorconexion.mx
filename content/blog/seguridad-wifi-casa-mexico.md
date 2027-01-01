@@ -3,9 +3,9 @@ title: "Seguridad WiFi en casa en Mexico: guia completa"
 slug: "seguridad-wifi-casa-mexico"
 description: "Para proteger tu Wi-Fi en México en 2026 necesitas cifrado WPA2 o WPA3, contraseña de 12+ caracteres y firmware actualizado. Activa una red de invitad…"
 date: 2026-01-01
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-blog-index-html-hero-4ae7da93.webp"
 keywords:
@@ -315,7 +315,9 @@ Pasos simples para subir estabilidad sin gastar de mas.
 Pruebas practicas para saber si tu plan da lo que promete.
 
 
-------------------------------------------------------------------------
+---
+
+---------------------------------------------------------------------
 
 
 **Ultima actualizacion:** 27 de diciembre de 2025 [Metodologia](/metodologia.html)

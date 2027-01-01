@@ -3,9 +3,9 @@ title: "Cómo abrir puertos del router en México: guía paso a paso (2026)"
 slug: "como-abrir-puertos-router-mexico"
 description: "Abrir puertos del router (port forwarding) en México es necesario para:-hostear juegos, acceder a cámaras de seguridad desde fuera de casa, mejorar el…"
 date: 2026-08-10
-author: "Ing. Roberto Mendoza"
-author_bio: "Ingeniero en telecomunicaciones (ESME-IPN) con 15 años en redes FTTH y optimización Wi-Fi."
-author_slug: "roberto-mendoza"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

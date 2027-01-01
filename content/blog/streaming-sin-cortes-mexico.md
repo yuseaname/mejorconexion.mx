@@ -3,8 +3,8 @@ title: "Streaming sin cortes en México: guía real para evitar buffering (2026)
 slug: "streaming-sin-cortes-mexico"
 description: "El streaming se corta por tres razones principales: velocidad real insuficiente, Wi‑Fi mal distribuido o saturación en horario pico. Esta guía te ayuda…"
 date: 2026-01-01
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/generated/home-office-cdmx.webp"

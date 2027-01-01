@@ -3,8 +3,8 @@ title: "Cuál es el Mejor Internet en México 2026: Ranking de Proveedores"
 slug: "cual-es-el-mejor-internet-en-mexico-2026"
 description: "El mejor internet en México 2026 según cobertura, velocidad y precio es: Totalplay para fibra óptica ($599/mes por 300 Mbps), Telmex Infinitum para co…"
 date: 2026-05-26
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 aliases:
   - "/blog/mejor-internet-2026.html"

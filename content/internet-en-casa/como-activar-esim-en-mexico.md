@@ -3,9 +3,9 @@ title: "Cómo activar una eSIM en México: pasos seguros y qué revisar antes"
 description: "Cómo activar una eSIM en México con código QR o desde la app de Telcel, AT&T, Movistar o Bait: pasos seguros y qué revisar antes de migrar."
 slug: "como-activar-esim-en-mexico"
 date: 2026-01-01
-author: "Mtro. Daniel Cruz"
-author_bio: "Maestro en TI (Tec de Monterrey). Analista del mercado móvil mexicano: planes de datos, 5G y eSIM."
-author_slug: "daniel-cruz"
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
+author_slug: "equipo"
 draft: false
 image: "/images/generated/mejorconexion-mx-esim-index-html-hero-d8a4b5e8.webp"
 keywords:

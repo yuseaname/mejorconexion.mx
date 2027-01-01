@@ -3,8 +3,8 @@ title: "Guía completa: internet lento en la noche solución 2026"
 slug: "internet-lento-en-la-noche-solucion"
 description: "Resuelve el internet lento nocturno cambiando a banda 5 GHz, usando cable Ethernet y reiniciando el router a las 18:00; si persiste, actualiza a plan…"
 date: 2026-05-26
-author: "Equipo Mejor Conexión"
-author_bio: "Comparamos internet y datos en México con criterio real, sin promesas raras."
+author: "Mejor Conexión"
+author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
 author_slug: "equipo"
 draft: false
 image: "/images/cat-velocidad.webp"
