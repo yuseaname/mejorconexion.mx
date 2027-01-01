@@ -3,9 +3,9 @@ title: "Internet Telcel Hogar: planes, precios y cobertura (2026)"
 slug: "internet-telcel-hogar-mexico-2026"
 description: "Telcel Internet en Casa usa red 4G/5G y cuesta desde $399/mes por 30 GB hasta $899/mes por 200 GB; velocidades reales de 20 a 80 Mbps según cobertura.…"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-telcel-att-movistar.webp"
 keywords:

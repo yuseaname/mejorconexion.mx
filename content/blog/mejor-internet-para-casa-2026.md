@@ -2,9 +2,9 @@
 title: "Mejor Internet para Casa 2026: Guía Completa de Proveedores y Precios en México"
 slug: "mejor-internet-para-casa-2026"
 date: 2026-05-26
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Mejor internet para casa en México 2026: guía por proveedor, tecnología, velocidad y presupuesto real. Compara fibra vs cable."
 draft: true
 image: "/images/cat-proveedores.webp"

@@ -3,9 +3,9 @@ title: "Guía Completa: Cómo elegir el mejor internet para personas mayores en 
 slug: "internet-para-personas-mayores"
 description: "El internet ideal para adultos mayores en México es un plan simple y estable: Telmex Infinitum 100 Mbps $399/mes con instalación guiada, incluye route…"
 date: 2026-05-30
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-proveedores.webp"
 keywords:

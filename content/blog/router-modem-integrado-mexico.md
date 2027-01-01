@@ -3,9 +3,9 @@ title: "Router modem integrado en México: ¿Es suficiente para tu hogar o neces
 slug: "router-modem-integrado-mexico"
 description: "Si alguna vez has sentido la frustración de que el internet se corta justo en medio de tu serie favorita en Netflix, o cuando estás en una videollamada…"
 date: 2026-05-30
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-index-html-hero-bfb68d99.webp"
 keywords:

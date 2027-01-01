@@ -2,9 +2,9 @@
 title: "¿Qué internet falla menos en México? Lo que los datos públicos sí dicen (2026)"
 description: "¿Qué internet falla menos en México? No existe un ranking público de fallas por proveedor: esto es lo que sí publican la CRT y PROFECO, cómo leerlo sin que te engañen y cómo evaluar tu propia dirección."
 date: 2026-03-17
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 slug: "que-internet-falla-menos-en-mexico-ranking-2026"
 image: "/images/cat-proveedores.webp"
 draft: false

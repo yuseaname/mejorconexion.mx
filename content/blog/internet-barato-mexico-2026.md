@@ -3,9 +3,9 @@ title: "¿Cuál es el Internet Más Barato en México? Guía Completa (Marzo 202
 slug: "internet-barato-mexico-2026"
 description: "El internet barato en México en 2026 arranca en $199-$299/mes para 30-100 Mbps (Totalplay promo, Izzi básico, CFE); las ofertas de bienvenida aplican…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 keywords:
   - "internet barato mexico"
   - "internet 300 pesos"

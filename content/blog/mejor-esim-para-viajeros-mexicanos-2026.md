@@ -3,9 +3,9 @@ title: "Mejor eSIM para Viajeros Mexicanos: Guía Completa 2026"
 slug: "mejor-esim-para-viajeros-mexicanos-2026"
 description: "Las mejores eSIM para viajeros mexicanos 2026 son: Airalo (5 GB USD/regional ~$250 MXN), Holafly (datos ilimitados por destino ~$650 MXN) y Nomad (bue…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 keywords:
   - "mejor eSIM para viajeros mexicanos"
   - "eSIM viajar México"

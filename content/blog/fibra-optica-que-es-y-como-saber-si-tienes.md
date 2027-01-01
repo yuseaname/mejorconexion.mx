@@ -2,9 +2,9 @@
 title: "Fibra óptica: qué es, ventajas y cómo saber si la tienes en casa"
 slug: "fibra-optica-que-es-y-como-saber-si-tienes"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Qué es la fibra óptica, sus ventajas sobre cobre y coaxial, y cómo saber si tu conexión en casa es de fibra. Guía fácil para usuarios en México con fotos y checklist."
 keywords:
   - "que es fibra optica"

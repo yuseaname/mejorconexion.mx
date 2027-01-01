@@ -3,9 +3,9 @@ title: "WiFi 7 en México: disponibilidad, routers compatibles y si vale la pena
 slug: "wifi-7-mexico-disponibilidad-2026"
 description: "El WiFi 7 (802.11be) está llegando a México en 2026 pero aún no es necesario para la mayoría de usuarios. Los primeros routers WiFi 7 ya están disponi…"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

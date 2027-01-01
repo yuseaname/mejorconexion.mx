@@ -3,9 +3,9 @@ title: "Auditoría de red doméstica: detectar intrusos en México"
 slug: "auditoria-red-domestica-detectar-intrusos-mexico"
 description: "Revisa los dispositivos conectados en 192.168.1.1, desconecta los que no reconozcas y cambia la contraseña WiFi a WPA2 de 12+ caracteres; el 35% de…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-herramientas-index-html-hero-e9cc5d3d.webp"
 keywords:

@@ -25,4 +25,4 @@ Ningún proveedor paga por aparecer, ganar una comparativa o recibir una menció
 
 ### Propiedad
 
-Mejor Conexión es una publicación digital independiente escrita y editada por una sola persona, sin participación de operadoras de telecomunicaciones ni de distribuidores. Puedes escribirnos en cualquier momento desde [contacto](/contacto.html).
+Mejor Conexión es una publicación digital independiente escrita y editada por Edgar Rangel, su único autor, sin participación de operadoras de telecomunicaciones ni de distribuidores. Puedes escribirnos en cualquier momento desde [contacto](/contacto.html).

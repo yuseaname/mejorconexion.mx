@@ -3,9 +3,9 @@ title: "Mejores planes prepago en México: cómo elegir (2026)"
 description: "Mejores planes prepago en México 2026: desde $50 MXN de Telcel Amigo hasta $500 con 6 GB; compara GB por peso y valida cobertura en tu zona."
 slug: "mejores-planes-prepago-mexico"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-telcel-att-movistar.webp"
 keywords:

@@ -2,9 +2,9 @@
 title: "Internet para TikTok y redes sociales: cuántos Mbps necesitas"
 slug: "internet-para-tiktok-y-redes-sociales"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Cuántos Mbps necesitas para TikTok, Instagram, Facebook y X en México. Consumo de datos por app, mejores planes y cómo evitar que las redes te tumben el internet."
 keywords:
   - "internet para tiktok"

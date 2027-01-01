@@ -3,9 +3,9 @@ title: "Por qué se cae el WiFi en casa y cómo arreglarlo (2026)"
 slug: "por-que-se-cae-wifi-casa-mexico"
 description: "El Wi-Fi se cae en casa en México por 5 causas: router mal ubicado, demasiados dispositivos, interferencia de vecinos, firmware viejo o proveedor satu…"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-wifi-se-cae.webp"
 keywords:

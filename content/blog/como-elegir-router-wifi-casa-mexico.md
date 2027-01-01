@@ -3,9 +3,9 @@ title: "Como elegir un router WiFi para casa en Mexico (guia realista)"
 slug: "como-elegir-router-wifi-casa-mexico"
 description: "Para una casa de 1-2 recámaras en México, el router ideal es WiFi 6 de doble banda (2.4 + 5 GHz) con al menos 4 antenas; modelos como TP-Link Archer A…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-guias-index-html-hero-fdd3f4cb.webp"
 keywords:

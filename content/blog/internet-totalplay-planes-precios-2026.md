@@ -3,9 +3,9 @@ title: "Internet Totalplay: planes, precios y cobertura (2026)"
 slug: "internet-totalplay-planes-precios-2026"
 aliases: ["/blog/totalplay-todo-lo-que-necesitas-saber.html"]
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Totalplay en 2026: planes, precios en MXN, cobertura de fibra, ventajas, desventajas y qué revisar antes de contratar. Guía completa sin humo."
 draft: false
 image: "/images/generated/hero-internet-totalplay.webp"

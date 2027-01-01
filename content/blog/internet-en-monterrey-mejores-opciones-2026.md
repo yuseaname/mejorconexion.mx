@@ -3,9 +3,9 @@ title: "Internet en Monterrey: mejor proveedor por zona (2026)"
 slug: "internet-en-monterrey-mejores-opciones-2026"
 aliases: ["/blog/internet-monterrey-mejores-opciones-2026.html"]
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Mejores proveedores de internet en Monterrey por zona: San Pedro, Cumbres, Coyoacán, Apodaca, Guadalupe. Cobertura de fibra, precios en MXN y recomendaciones 2026."
 keywords:
   - "internet monterrey"

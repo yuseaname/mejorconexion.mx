@@ -2,9 +2,9 @@
 title: "Internet saturado en México: por qué pasa y cómo solucionarlo"
 slug: "internet-saturado-mexico-solucion"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Tu internet se satura en horas pico. Explicamos por qué pasa en México y cómo solucionarlo con router, QoS y horarios."
 keywords:
   - "internet saturado"

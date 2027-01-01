@@ -2,9 +2,9 @@
 title: "Internet satelital vs inalámbrico fijo: cuál conviene en México"
 slug: "internet-satelital-vs-inalambrico-mexico"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Internet satelital (Starlink) vs inalámbrico fijo en México: velocidades, precios, latencia y cobertura. Cuál elegir según tu zona y necesidades en 2026."
 keywords:
   - "internet satelital vs inalambrico"

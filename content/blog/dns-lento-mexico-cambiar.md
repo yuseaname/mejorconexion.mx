@@ -3,9 +3,9 @@ title: "DNS lento en México: cómo cambiarlo y acelerar tu internet (2026)"
 slug: "dns-lento-mexico-cambiar"
 description: "Si tu internet se siente lento al abrir páginas (aunque el speedtest marque buena velocidad), el problema suele ser el DNS del proveedor. En México, l…"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

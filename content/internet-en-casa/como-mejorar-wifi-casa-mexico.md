@@ -3,9 +3,9 @@ title: "Cómo mejorar el Wi-Fi en casa (México): pasos que sí funcionan"
 description: "Cómo mejorar el Wi-Fi de tu casa en México sin gastar: ubica el router en zona central y elevada, aléjalo del microondas y prioriza la banda 5 GHz."
 slug: "como-mejorar-wifi-casa-mexico"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/topic-router-wifi.webp"
 keywords:

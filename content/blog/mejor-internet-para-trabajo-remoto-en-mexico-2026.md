@@ -2,9 +2,9 @@
 title: "Mejor Internet para Trabajo Remoto en México 2026"
 description: "Mejor internet para trabajo remoto en México 2026: fibra vs cable, velocidad de subida y qué proveedores convienen."
 date: 2026-03-17
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 slug: mejor-internet-para-trabajo-remoto-en-mexico-2026
 image: "/images/generated/home-office-cdmx.webp"
 ---

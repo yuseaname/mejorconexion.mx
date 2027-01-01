@@ -3,9 +3,9 @@ title: "Telcel vs AT&T vs Movistar: ¿cuál conviene en México? (2026)"
 slug: "telcel-vs-att-vs-movistar"
 description: "Comparamos Telcel, AT&T y Movistar en 2026: cobertura real 4G/5G, precio por GB, planes destacados y cuál conviene según tu uso y presupuesto."
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/m6-telcel-att-movistar-hero.webp"
 keywords:
@@ -15,14 +15,14 @@ keywords:
   - "planes moviles mexico comparativa"
   - "cual operador movil conviene mexico"
 
-source_card: "agosto 2026"
+source_card: "enero de 2027 (cobertura: CRT 2T 2026; precios: agosto de 2026)"
 ---
 
 ## Respuesta Rápida
 
-**Telcel lidera cobertura nacional con 86.7% en 4G garantizado y 34.5% en 5G; Movistar da más GB por menos dinero (Plan Pro 18: 18 GB por $299 MXN/mes); AT&T equilibra con roaming en 77 países desde $1,400 MXN/mes (Lite Ilimitado).**
+**Telcel lidera cobertura nacional con 86.6% en 4G garantizado y 38.2% en 5G; Movistar da más GB por menos dinero (Plan Pro 18: 18 GB por $299 MXN/mes); AT&T equilibra con roaming en 77 países desde $1,400 MXN/mes (Lite Ilimitado).**
 
-- **Telcel para carretera y zonas rurales** (cobertura consistente incluso en Oaxaca con 57.8% 4G)
+- **Telcel para carretera y zonas rurales** (cobertura consistente incluso en Oaxaca, con 66.2% de 4G garantizado)
 - **Movistar para ahorrar** (Plan 10 anual equivale a ~$166 MXN/mes, mejor prepago y relación GB/precio)
 - **AT&T para viajes internacionales** (único con roaming masivo, 77 países incluidos)
 
@@ -31,19 +31,19 @@ Para más detalle, consulta [Telmex vs Izzi vs Totalplay](/planes-internet/telme
 
 | Operador | Cobertura 4G garantizada | Plan destacado | Precio/mes | Mejor para |
 |----------|--------------------------|----------------|------------|------------|
-| Telcel | 86.7% | Max Sin Límite 2000 (2 GB) | $329 | Carretera y zonas rurales |
-| AT&T | 69.1% | Ármalo 17 GB | $699 | Roaming en 77 países |
-| Movistar | 69.5% | Plan Pro 18 (18 GB) | $299 | Mejor precio por GB |
+| Telcel | 86.6% | Max Sin Límite 2000 (2 GB) | $329 | Carretera y zonas rurales |
+| AT&T | 69.2% | Ármalo 17 GB | $699 | Roaming en 77 países |
+| Movistar | 68.2% | Plan Pro 18 (18 GB) | $299 | Mejor precio por GB |
 
 
 ![La trampa del precio promocional: la tarifa sube cuando termina el periodo inicial](/images/generated/m4-promo-staircase.webp)
-Cobertura: informe "Quién es quién en cobertura móvil en México" (CRT, 4Q25). Precios de pospago con IVA, abril 2026.
+Cobertura: informe "Quién es quién en cobertura móvil en México" (CRT, segundo trimestre de 2026), consultado en enero de 2027. Precios de pospago con IVA leídos en agosto de 2026: verifica el precio vigente en el sitio de cada operador.
 
 
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor operador móvil en México en 2026?" >}}
-Depende de tu uso. Telcel lidera cobertura nacional (86.7% 4G garantizado) y es el más confiable fuera de las ciudades; Movistar da el mejor precio por GB (Plan Pro 18: 18 GB por $299/mes); AT&T destaca por roaming incluido en 77 países. En ciudades grandes los tres superan 99% de cobertura, así que conviene decidir por precio y datos.
+Depende de tu uso. Telcel lidera cobertura nacional (86.6% 4G garantizado) y es el más confiable fuera de las ciudades; Movistar da el mejor precio por GB (Plan Pro 18: 18 GB por $299/mes); AT&T destaca por roaming incluido en 77 países. En ciudades grandes los tres superan 99% de cobertura, así que conviene decidir por precio y datos.
 {{< /faq >}}
 
 {{< faq "¿Qué operador conviene si vivo en una ciudad grande?" >}}
@@ -51,7 +51,7 @@ En CDMX los tres superan 99% en 4G garantizado, así que la señal es casi equiv
 {{< /faq >}}
 
 {{< faq "¿Qué operador conviene para zonas rurales o carretera?" >}}
-Telcel. En Oaxaca, por ejemplo, AT&T baja a 26% y Movistar a 28% de 4G garantizado, mientras Telcel se mantiene en 57.8%. Si sales con frecuencia de las ciudades principales, Telcel es consistentemente la opción más segura.
+Telcel. En Oaxaca, por ejemplo, AT&T baja a 26.4% y Movistar a 28.0% de 4G garantizado, mientras Telcel se mantiene en 66.2%. Si sales con frecuencia de las ciudades principales, Telcel es consistentemente la opción más segura.
 {{< /faq >}}
 
 {{< faq "¿Puedo cambiar de operador sin penalización?" >}}
@@ -59,14 +59,14 @@ Sí, si estás en prepago o en un plan sin plazo forzoso: Telcel Libre no tiene 
 {{< /faq >}}
 ## ⚡ Resumen rápido
 
--   **Telcel** lidera cobertura: **86.7%** 4G garantizado, **34.5%** 5G --- el más confiable si sales de la ciudad.
+-   **Telcel** lidera cobertura: **86.6%** 4G garantizado, **38.2%** 5G --- el más confiable si sales de la ciudad.
 -   **AT&T** compite fuerte en ciudades con planes desde **\$349 MXN/mes** y roaming en **77 países**.
 -   **Movistar** ofrece el mejor precio: datos ilimitados desde **\$290 MXN/mes** (promo) y roaming incluido.
 -   La señal cambia por colonia y hasta por piso del edificio --- **prueba antes de decidir**.
 
 ## En esta guía
 
-1.  [Cobertura real (datos CRT 4Q25)](#cobertura)
+1.  [Cobertura real (datos CRT 2T 2026)](#cobertura)
 2.  [Planes pospago: comparativa de precios](#planes-pospago)
 3.  [Planes prepago: qué incluye cada uno](#planes-prepago)
 4.  [Estado del 5G en México](#5g)
@@ -75,38 +75,38 @@ Sí, si estás en prepago o en un plan sin plazo forzoso: Telcel Libre no tiene 
 7.  [¿Para quién conviene cada uno?](#para-quien)
 8.  [Lo que debes revisar antes de contratar](#antes-contratar)
 9.  [Preguntas frecuentes](#preguntas-frecuentes)
-## 1. Cobertura real en México (datos CRT, 4Q25)
+## 1. Cobertura real en México (datos CRT, 2T 2026)
 
-La **Comisión Reguladora de Telecomunicaciones (CRT)** publica trimestralmente el informe \"Quién es quién en cobertura móvil en México\". Los datos más recientes (4Q25) muestran esto:
+La **Comisión Reguladora de Telecomunicaciones (CRT)** publica trimestralmente el informe \"Quién es quién en cobertura móvil en México\". Los datos más recientes (segundo trimestre de 2026) muestran esto:
 
 ### Cobertura 4G garantizada
 
 Cobertura donde el operador compromete velocidad y confiabilidad mínimas:
 <span class="label" style="color:#e6001c">Telcel</span>
-86.7%
+86.6%
 <span class="label" style="color:#009fdb">AT&T</span>
-69.1%
+69.2%
 <span class="label" style="color:#00a84f">Movistar</span>
-69.5%
+68.2%
 
 ### Cobertura 4G diferenciada
 
 Cobertura con mejor esfuerzo (no garantizada, pero disponible):
 <span class="label" style="color:#e6001c">Telcel</span>
-94.4%
+95.0%
 <span class="label" style="color:#009fdb">AT&T</span>
-91.3%
+92.3%
 <span class="label" style="color:#00a84f">Movistar</span>
-83.4%
+83.3%
 
 <figure class="section-image">
 <img src="/images/4g-lte-vs-5g-mexico.webp" loading="lazy" width="1280" height="720" alt="Cobertura y tecnología móvil 4G y 5G en México" />
-<figcaption>La cobertura varía significativamente por estado: en CDMX todos superan 99%, pero en Oaxaca y Chiapas baja al 25-30%.</figcaption>
+<figcaption>La cobertura varía por estado: en CDMX los tres superan 99%, pero en Oaxaca AT&T y Movistar bajan a 26-28% (Telcel se mantiene en 66%).</figcaption>
 </figure>
 
-**Dato clave:** 💡 En Ciudad de México, los tres operadores superan **99%** en 4G garantizado. Pero en Oaxaca, AT&T baja a **26%** y Movistar a **28%**. Si sales de las ciudades principales, Telcel es consistentemente la opción más segura.
+**Dato clave:** 💡 En Ciudad de México, los tres operadores superan **99%** en 4G garantizado. Pero en Oaxaca, AT&T baja a **26.4%** y Movistar a **28.0%**. Si sales de las ciudades principales, Telcel es consistentemente la opción más segura.
 
-**Fuente:** Informe \"Quién es quién en cobertura móvil en México\", CRT 4Q25. Los datos consideran infraestructura propia sin incluir roaming de otros operadores.
+**Fuente:** Informe \"Quién es quién en cobertura móvil en México\", CRT, segundo trimestre de 2026. Los datos consideran infraestructura propia sin incluir roaming de otros operadores.
 ## 2. Planes pospago: comparativa de precios
 
 Planes de renta mensual con equipo propio (BYOD). Precios con IVA incluido, abril 2026.
@@ -179,7 +179,7 @@ Ideal si no quieres contrato ni plazo forzoso. Las recargas incluyen datos, llam
 
 El 5G sigue en expansión desigual. Esto es lo que tienen los tres operadores:
 📱 Telcel 5G
--   **Cobertura garantizada**34.5% de la población
+-   **Cobertura garantizada**38.2% de la población
 -   **Cobertura diferenciada**44.1% (mejor esfuerzo)
 -   **Mejores estados**Quintana Roo (79%), Chihuahua (72%), Tamaulipas (63%)
 -   **Notas**Operador con mayor cobertura 5G en México. Red propia.
@@ -211,29 +211,29 @@ Si viajas fuera de México, esto es lo que ofrece cada operador:
 Alternativa: una [eSIM de viaje](/esim-viajeros/mejor-esim-para-mexico.html) suele ser más barata que el roaming de cualquier operador si vas a usar datos al extranjero.
 ## 6. Pros y contras reales
 Telcel
--   **✅ Mayor cobertura nacional** **86.7%** 4G garantizado, líder en carreteras y zonas rurales
--   **✅ Red 5G propia** **34.5%** de cobertura 5G garantizada, la más grande del país
+-   **✅ Mayor cobertura nacional** **86.6%** 4G garantizado, líder en carreteras y zonas rurales
+-   **✅ Red 5G propia** **38.2%** de cobertura 5G garantizada, la más grande del país
 -   **✅ Más suscriptores** **81.3 millones** de accesos móviles (**63%** del mercado)
 -   **❌ Más caro** Menos GB por peso que AT&T o Movistar en rangos similares
 -   **❌ Planes básicos limitados** Amigo Sin Límite 50 solo da **400 MB**
 AT&T
--   **✅ Buen balance en ciudades** **99%+** 4G en CDMX, GDL, MTY
+-   **✅ Buen balance en ciudades** **99.9%** de 4G garantizado en CDMX (nivel estatal); 93.9% en Jalisco y 79.2% en Nuevo León
 -   **✅ Roaming global** **77 países** incluidos en plan Lite Ilimitado
 -   **✅ Planes flexibles** Ármalo con compartición hasta **10 líneas**
--   **❌ Cobertura rural limitada** **26%** en Oaxaca, baja en el sureste
+-   **❌ Cobertura rural limitada** **26.4%** de 4G garantizado en Oaxaca, la más baja del país
 -   **❌ Cargo de activación** **\$300 MXN** IVA incluido al contratar planes Lite
 Movistar
 -   **✅ Mejor precio por GB** Plan Pro 18: **18 GB** por **\$299 MXN/mes**
 -   **✅ Roaming incluido** EUA + Canadá + **13 países** en planes Pro
 -   **✅ Plan anual barato** Plan 10: **~\$166 MXN/mes** pagando por año (**\$1,990 MXN/año**)
--   **❌ Menor cobertura** **83.4%** 4G diferenciada vs **94.4%** Telcel
+-   **❌ Menor cobertura** **83.3%** 4G diferenciada vs **95.0%** Telcel
 -   **❌ Incertidumbre** Transición a OMV puede afectar servicio a mediano plazo
 ## 7. ¿Para quién conviene cada operador?
 <span class="badge badge-green">🏔️ Viajero frecuente</span>
 
 ### Telcel
 
-Si sales a carretera, visitas pueblos o te mueves entre estados, la cobertura de Telcel es la más consistente. Hasta en Oaxaca mantiene 57.8% de 4G garantizado cuando los demás bajan al 26%.
+Si sales a carretera, visitas pueblos o te mueves entre estados, la cobertura de Telcel es la más consistente. Hasta en Oaxaca mantiene 66.2% de 4G garantizado cuando AT&T y Movistar bajan al 26-28%.
 <span class="badge badge-blue">🏙️ Urbano profesional</span>
 
 ### AT&T
@@ -266,7 +266,7 @@ Si tu decisión final depende también del internet de tu casa, revisa nuestra c
 ## 9. Preguntas frecuentes
 
 **¿Cuál tiene mejor cobertura en México?**
-**Telcel** lidera en cobertura garantizada según la CRT (4Q25): 88.8% en 3G, 86.7% en 4G y 34.5% en 5G. AT&T y Movistar están cerca en zonas urbanas (98%+ en CDMX), pero bajan significativamente en zonas rurales y el sureste del país.
+**Telcel** lidera en cobertura garantizada según la CRT (segundo trimestre de 2026): 92.9% en 3G, 86.6% en 4G y 38.2% en 5G. AT&T y Movistar están cerca en zonas urbanas (98%+ en CDMX), pero bajan significativamente en zonas rurales y el sureste del país.
 
 Para decidir, lo más útil es **validar en tu ruta real** y dentro de tu casa/oficina. En ciudad, las diferencias son finas y cambian por colonia.
 
@@ -283,7 +283,7 @@ En prepago de entrada, **Telcel Amigo Sin Límite 50** (\$50/400MB) es la opció
 **Alternativa:** Los planes anuales (AT&T Simple \$2,392/año, Movistar Plan 10 \$1,990/año) son un punto intermedio: pagas una vez y tienes servicio todo el año.
 
 **¿Ya hay 5G y con qué operador?**
-Sí. **Telcel** lidera con 34.5% de cobertura 5G garantizada a nivel nacional. **AT&T** tiene 45.6% en cobertura diferenciada. **Movistar** aún no despliega 5G propio de forma significativa.
+Sí. **Telcel** lidera con 38.2% de cobertura 5G garantizada a nivel nacional. **AT&T** tiene 45.6% en cobertura diferenciada. **Movistar** aún no despliega 5G propio de forma significativa.
 
 Las mejores zonas 5G están en Quintana Roo, Chihuahua y Baja California. Verifica cobertura en tu estado antes de pagar por un plan 5G.
 
@@ -332,4 +332,4 @@ Compatibilidad, redes y soporte.
 ---
 
 ---------------------------------------------------------------------
-**Última actualización:** 18 de abril de 2026 • [Metodología](/metodologia.html) • Fuentes: [CRT 4Q25](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documentos/quien-es-quien-en-cobertura-movil.pdf), sitios oficiales de operadores
+**Última actualización:** 1 de enero de 2027 (cobertura) • [Metodología](/metodologia.html) • Fuentes: [CRT, Quién es quién en cobertura móvil, 2T 2026](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf), sitios oficiales de operadores

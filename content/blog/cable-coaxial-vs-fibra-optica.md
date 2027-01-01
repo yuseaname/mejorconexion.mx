@@ -3,9 +3,9 @@ title: "Cable coaxial vs fibra óptica: ¿Cuál es la mejor opción para tu hoga
 slug: "cable-coaxial-vs-fibra-optica"
 description: "La fibra óptica entrega velocidades simétricas de hasta 1000 Mbps por $599-$899/mes (Totalplay, Izzi); el cable coaxial se queda en 100-500 Mbps asimé…"
 date: 2026-05-30
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"
 keywords:

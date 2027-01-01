@@ -2,9 +2,9 @@
 title: "Totalplay vs Izzi vs Telmex: comparativa real 2026 (con datos)"
 slug: "comparativa-totalplay-vs-izzi-vs-telmex-2026"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Comparativa real con datos de Totalplay vs Izzi vs Telmex en 2026: velocidad, precio, tecnología, cobertura y cuál conviene según tu perfil."
 keywords:
   - "totalplay vs izzi vs telmex"

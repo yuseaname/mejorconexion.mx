@@ -2,9 +2,9 @@
 title: "Internet barato en México: opciones por menos de $300 MXN (2026)"
 slug: "internet-barato-menos-300-mxn-mexico"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Internet en México por menos de $300 MXN al mes: opciones reales de prepago, 4G fijo, WISP y planes básicos. Qué esperar de cada una y qué evitar."
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"

@@ -4,9 +4,9 @@ slug: "internet-con-teléfono-incluido"
 aliases: ["/blog/internet-con-teléfono-incluido.html"]
 description: "Los paquetes de internet con teléfono fijo incluido cuestan entre $599 y $1,299/mes (Telmex incluye llamadas locales gratis, Izzi/TV+Cable+Tel desde $…"
 date: 2026-05-30
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
 keywords:

@@ -3,9 +3,9 @@ title: "Cómo elegir router Wi-Fi para tu casa (México, 2026)"
 description: "Cómo elegir un router Wi-Fi 6 para tu casa en México: doble banda, puertos Gigabit y modelos TP-Link y ASUS de $1,200 a $2,200 MXN que rinden con fibra."
 slug: "como-elegir-router-wifi-mexico"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

@@ -1,7 +1,7 @@
 {{- /* author-box.html — byline + bio block for articles */ -}}
-{{ $author := .Params.author | default "Mejor Conexión" }}
-{{ $bio := .Params.author_bio | default "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial." }}
-{{ $authorSlug := .Params.author_slug | default "equipo" }}
+{{ $author := .Params.author | default "Edgar Rangel" }}
+{{ $bio := .Params.author_bio | default "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial." }}
+{{ $authorSlug := .Params.author_slug | default "edgar-rangel" }}
 <div class="author-box">
   <div class="author-avatar" aria-hidden="true">{{ substr $author 0 1 }}</div>
   <div>

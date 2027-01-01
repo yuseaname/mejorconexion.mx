@@ -2,9 +2,9 @@
 title: "Cuántos megas necesito para Netflix 4K y HD en México (2026)"
 slug: "cuantos-megas-necesito-para-netflix-4k"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Velocidad exacta que necesitas para Netflix en HD y 4K, cuántos GB consume, y qué plan de internet contratar en México para streaming sin buffering."
 keywords:
   - "megas para netflix"

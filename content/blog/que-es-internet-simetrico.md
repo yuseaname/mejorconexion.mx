@@ -4,9 +4,9 @@ slug: "que-es-internet-simétrico"
 aliases: ["/blog/que-es-internet-simétrico.html"]
 description: "Internet simétrico es aquel donde la velocidad de subida es igual a la de bajada (ej: 200/200 Mbps). Es ideal para videollamadas, home office, subir v…"
 date: 2026-05-30
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/speed-test-cdmx.webp"
 keywords:

@@ -2,9 +2,9 @@
 title: "El WiFi no funciona: soluciones paso a paso (México 2026)"
 slug: "wifi-no-funciona-solucion-mexico"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Tu WiFi no funciona o no tiene internet. Guía paso a paso para diagnosticar y solucionar los problemas más comunes con cualquier proveedor en México."
 keywords:
   - "wifi no funciona"

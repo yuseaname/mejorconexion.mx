@@ -3,9 +3,9 @@ title: "Cobertura móvil en México 2026: los datos oficiales de la CRT (2T 2026
 slug: "indice-calidad-internet-mexico-2026"
 date: 2026-08-10
 description: "Cobertura móvil en México según la CRT (segundo trimestre de 2026): 4G y 5G garantizada y diferenciada de Telcel, AT&T, Movistar y Altán a nivel nacional y por entidad, con la metodología del regulador."
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-moviles.webp"
 keywords:
@@ -62,21 +62,27 @@ Toda la cobertura reportada por cada operador, incluida la de mejor esfuerzo.
 
 Fíjate en el contraste: en 5G diferenciado **AT&T supera a Telcel** (52.5% vs 47.5%), pero AT&T no reporta 5G *garantizada*. Es la diferencia entre "hay señal 5G" y "hay señal 5G con calidad comprometida".
 
-## Lo que cambia por entidad: AT&T y Movistar en 4G garantizada
+## Lo que cambia por entidad: la brecha entre el centro y el sureste
 
-La cifra nacional es un promedio. La 4G garantizada por entidad federativa muestra la brecha real entre el centro del país y el sureste (2T 2026):
+La cifra nacional es un promedio. La 4G garantizada por entidad federativa (2T 2026) muestra la brecha real — y por qué el operador que "gana" a nivel nacional puede no ser el que mejor te sirve en tu estado:
 
-| Entidad | AT&T 4G garantizada | Movistar 4G garantizada |
-|---|---|---|
-| Ciudad de México | 99.20% | 99.31% |
-| Nuevo León | 93.25% | 94.18% |
-| Querétaro | 70.58% | 71.71% |
-| Puebla | 54.70% | 55.07% |
-| Veracruz | 48.92% | 50.22% |
-| Chiapas | 31.47% | 31.63% |
-| Oaxaca | 26.38% | 28.04% |
+| Entidad | Telcel 4G garantizada | AT&T 4G garantizada | Movistar 4G garantizada |
+|---|---|---|---|
+| Ciudad de México | 99.87% | 99.20% | 99.31% |
+| Querétaro | 91.54% | 70.58% | 71.71% |
+| Puebla | 87.50% | 54.70% | 55.07% |
+| Veracruz | 77.02% | 48.92% | 50.22% |
+| Oaxaca | 66.17% | 26.38% | 28.04% |
+| Chiapas | 57.81% | 31.47% | 31.63% |
 
-En 5G garantizada, Telcel (el único operador que la reporta) va del 81.40% en Quintana Roo al 2.72% en Aguascalientes, con Oaxaca en 29.59% y Chiapas en 20.90%. El reporte completo trae las 32 entidades para cada operador; enlazamos el documento oficial en las fuentes.
+Dos lecturas útiles de esta tabla:
+
+-   En CDMX los tres operadores son prácticamente equivalentes en cobertura garantizada (99%+): ahí la decisión se hace por precio y datos, no por señal.
+-   En el sureste la distancia es enorme: en Oaxaca, AT&T y Movistar caen a 26-28% mientras Telcel conserva 66%. Si sales de las ciudades principales con frecuencia, esa diferencia es la que se siente en la carretera.
+
+**Un dato que suele sorprender:** a nivel *estatal*, el 4G garantizado de Telcel en Nuevo León es de 79.16% y en Jalisco de 93.93% (la concentración urbana de Monterrey y Guadalajara no se refleja en el promedio estatal, que incluye zonas rurales). Es otra razón para validar tu dirección exacta y no guiarse por el nombre de la ciudad.
+
+En 5G garantizada, Telcel (el único operador que la reporta) va del 81.40% en Quintana Roo y el 79.98% en Tamaulipas al 2.72% en Aguascalientes, con Oaxaca en 29.59% y Chiapas en 20.90%. El reporte completo trae las 32 entidades para cada operador; enlazamos el documento oficial en las fuentes y conservamos las tablas transcritas en nuestro repositorio.
 
 ## Lo que estos datos NO miden
 
@@ -108,7 +114,7 @@ No. Este informe mide red móvil (3G, 4G, 5G). Para internet fijo, la cobertura 
 
 ## Fuentes
 
--   **Comisión Reguladora de Telecomunicaciones (CRT).** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026.* [Documento oficial (PDF)](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf). Consultado en enero de 2027.
+-   **Comisión Reguladora de Telecomunicaciones (CRT).** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026.* [Documento oficial (PDF)](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf). Consultado y verificado cifra por cifra contra el documento en enero de 2027.
 -   **El Economista** (9 de octubre de 2026). *AT&T superó a Telcel con 5G en la primavera de 2026; Altán lideró en 4G garantizado.* [Nota completa](https://www.eleconomista.com.mx/empresas/at-t-supero-telcel-5g-primavera-2026-altan-lidero-4g-garantizado-20261009-837812.html). Corrobora las cifras nacionales del reporte.
 -   **Xataka México** (octubre de 2026). *Telcel tiene millones de clientes, pero AT&T le ganó en cobertura 5G durante el segundo trimestre de 2026.* [Análisis](https://www.xataka.com.mx/telecomunicaciones/telcel-tiene-millones-clientes-at-t-le-gano-cobertura-5g-durante-segundo-trimestre-2026). Explica por qué cobertura no equivale a velocidad.
 

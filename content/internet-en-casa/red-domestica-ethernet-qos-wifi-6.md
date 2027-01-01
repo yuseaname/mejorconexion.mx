@@ -3,9 +3,9 @@ title: "Red domestica pro: cableado, switches, QoS y Wi-Fi 6"
 description: "Cómo armar una red doméstica pro en México: cable Ethernet Cat 6, switch Gigabit, router Wi-Fi 6 y QoS para priorizar videollamadas y juegos."
 slug: "red-domestica-ethernet-qos-wifi-6"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"
 keywords:

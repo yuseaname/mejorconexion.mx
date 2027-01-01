@@ -3,9 +3,9 @@ title: "Cómo cambiar de proveedor de internet en México sin sufrir (2026)"
 description: "Cómo cambiar de proveedor de internet en México sin quedarte sin servicio: confirma cobertura, contrata con fecha de instalación y pide la carta de no adeudo."
 slug: "como-cambiar-proveedor-internet-mexico"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-proveedores.webp"
 keywords:

@@ -2,9 +2,9 @@
 title: "Internet para oficina en casa: qué plan necesitas según tu trabajo (2026)"
 slug: "internet-para-oficina-en-casa-mexico"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Qué plan de internet necesitas para oficina en casa según tu tipo de trabajo: videollamadas, diseño, programación, ventas. Velocidades y proveedores en México 2026."
 keywords:
   - "internet oficina en casa"

@@ -3,9 +3,9 @@ title: "Por qué no me llega la velocidad contratada de internet en México"
 slug: "velocidad-contratada-no-me-llega-mexico"
 description: "Si pagas 200 Mbps y solo recibes 30, el problema suele ser Wi-Fi (no cable) o saturación del proveedor en horas pico. Primero prueba por cable Etherne…"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-velocidad.webp"
 keywords:

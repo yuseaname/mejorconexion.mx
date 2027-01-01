@@ -1,9 +1,9 @@
 ---
 title: "¿Cuánto Cuesta Internet en México en 2026? Precios Reales por ISP"
 date: 2026-03-15
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 visual_audit_date: 2026-03-16
 draft: false
 slug: "cuanto-cuesta-internet-en-mexico-2026"

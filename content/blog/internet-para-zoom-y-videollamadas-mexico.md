@@ -3,9 +3,9 @@ title: "Internet para Zoom y videollamadas: qué velocidad necesitas en México 
 slug: "internet-para-zoom-y-videollamadas-mexico"
 description: "Para videollamadas fluidas en Zoom y Microsoft Teams necesitas mínimo 10 Mbps de bajada y 3 Mbps de subida por persona; para llamadas grupales en HD o…"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 keywords:
   - "internet para zoom"
   - "velocidad para videollamadas"

@@ -3,9 +3,9 @@ title: "Internet inalámbrico fijo en México (4G/5G): guía 2026"
 description: "Internet inalámbrico fijo 4G/5G en México: módem de Telcel, AT&T, Movistar o Bait por $249 a $499 MXN, 20-50 Mbps y sin instalación ni contrato."
 slug: "internet-inalambrico-fijo-mexico"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"
 keywords:

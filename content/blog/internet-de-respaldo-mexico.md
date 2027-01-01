@@ -3,9 +3,9 @@ title: "Internet de Respaldo en México: Guía Honesta para WFH, Streamers y Neg
 slug: "internet-de-respaldo-mexico"
 description: "Tres opciones reales de respaldo en México: tethering del celular (gratis hoy), segundo proveedor barato por otra tecnología (~$350-500 MXN/mes) y Starlink. Incluye niveles de failover, elección de router y plan de contingencia de 15 minutos."
 date: 2026-08-19
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 keywords:
   - "internet de respaldo mexico"
   - "segundo proveedor internet mexico"

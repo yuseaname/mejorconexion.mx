@@ -3,9 +3,9 @@ title: "Cómo Mejorar la Señal Wi-Fi en Casa: Guía Completa 2026"
 slug: "como-mejorar-wifi-en-casa-guia-2026"
 description: "Mover el router al centro de la casa a 1.5 m de altura, separar redes 2.4 y 5 GHz, y actualizar a WiFi 6 mejora entre 40% y 70% la cobertura; en plane…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 keywords:
   - "mejorar señal wifi"
   - "wifi debil soluciones"

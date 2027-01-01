@@ -2,9 +2,9 @@
 title: "Telmex vs Totalplay 2026: precio real, velocidad y cuál conviene más"
 slug: "telmex-vs-totalplay-mexico-2026"
 date: 2026-03-16
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Telmex vs Totalplay en México 2026: compara precios reales, velocidades, cobertura, tecnología y descubre cuál conviene para tu hogar, trabajo o gaming."
 keywords:
   - "telmex vs totalplay mexico 2026"

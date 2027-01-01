@@ -3,9 +3,9 @@ title: "Cómo Ajustar Tu Router para Mejorar la Velocidad de Internet (Guía 202
 slug: "ajustes-router-mejorar-velocidad-internet"
 description: "Cambiar el canal WiFi a uno menos saturado (1, 6 u 11 en 2.4 GHz), activar QoS para priorizar tráfico y subir el router a 1.5 m de altura puede devolv…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 aliases:
   - "/blog/ajustes-router-mejorar-velocidad-2026.html"
 draft: false

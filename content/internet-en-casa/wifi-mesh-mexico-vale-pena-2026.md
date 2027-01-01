@@ -3,9 +3,9 @@ title: "WiFi mesh en México: ¿vale la pena? (2026)"
 description: "¿Vale la pena el WiFi mesh en México 2026? Sí si tu casa pasa de 80 m² o tiene dos pisos: Deco M4 o X20 desde $1,500 MXN eliminan zonas muertas."
 slug: "wifi-mesh-mexico-vale-pena-2026"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-wifi-mesh.webp"
 keywords:

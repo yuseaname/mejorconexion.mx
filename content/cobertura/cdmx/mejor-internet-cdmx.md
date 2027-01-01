@@ -2,9 +2,9 @@
 title: "Mejor internet en CDMX: cómo elegir por zona (2026)"
 slug: "mejor-internet-cdmx"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/mejorconexion-mx-cobertura-cdmx-mejor-internet-cdmx-index-html-hero-378e2b52.webp"
 description: "Cómo elegir internet en CDMX por colonia y edificio: compara fibra, cable e inalámbrico, prueba estabilidad y evita promociones engañosas."

@@ -2,9 +2,9 @@
 title: "Qué es una eSIM y cómo saber si te conviene en México"
 slug: "que-es-una-esim"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Qué es una eSIM, qué cambia frente a un chip físico y qué revisar en México antes de activarla: equipo, operador, desbloqueo y uso de datos."
 draft: false
 image: "/images/generated/mejorconexion-mx-esim-index-html-hero-d8a4b5e8.webp"

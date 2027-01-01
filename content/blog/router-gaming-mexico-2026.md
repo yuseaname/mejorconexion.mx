@@ -3,9 +3,9 @@ title: "Mejor router gaming en México: comparativa 2026 para latencia mínima"
 slug: "router-gaming-mexico-2026"
 description: "Los mejores routers gaming en México 2026 van desde $2,500 MXN (TP-Link Archer AX5400) hasta $9,000 MXN (ASUS ROG Rapture GT-AX11000). La diferencia c…"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

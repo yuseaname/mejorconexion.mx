@@ -3,9 +3,9 @@ title: "Starlink en México: precio, cobertura y ¿vale la pena? (2026)"
 slug: "starlink-mexico-precio-cobertura-2026"
 description: "Starlink en México 2026 cuesta $2,300 MXN al mes más $8,500 MXN del kit, con velocidades de 50-200 Mbps y latencia de 25-60 ms. Vale la pena solo en z…"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-starlink-mexico.webp"
 keywords:

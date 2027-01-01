@@ -2,9 +2,9 @@
 title: "Qué es el ancho de banda y por qué se agota tu internet"
 slug: "que-es-el-ancho-de-banda"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Qué es el ancho de banda de internet, cómo se mide, por qué se agota y cómo optimizarlo. Explicación fácil con ejemplos y tablas para usuarios en México."
 keywords:
   - "que es ancho de banda"

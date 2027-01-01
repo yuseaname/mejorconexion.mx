@@ -4,9 +4,9 @@ slug: "mejor-internet-para-estudiantes-méxico"
 aliases: ["/blog/mejor-internet-para-estudiantes-méxico.html"]
 description: "Guía de internet para estudiantes en México: velocidades, precios y proveedores que convienen según tu presupuesto y vivienda."
 date: 2026-05-24
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: true
 image: "/images/cat-proveedores.webp"
 keywords:

@@ -3,9 +3,9 @@ title: "Pérdida de paquetes (packet loss) en México: diagnóstico y solución"
 slug: "paquetes-perdidos-internet-mexico"
 description: "La pérdida de paquetes (packet loss) en México se debe principalmente a: conexión WiFi débil o con interferencia, saturación de la red local por desca…"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-proveedores.webp"
 keywords:

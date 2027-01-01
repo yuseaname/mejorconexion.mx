@@ -3,9 +3,9 @@ title: "Switch Ethernet para casa en México: cuándo necesitas uno y cuál comp
 slug: "switch-ethernet-casa-mexico"
 description: "Un switch Ethernet para casa en México es necesario cuando necesitas más puertos Ethernet de los que tiene tu router (generalmente 4). Los switch no a…"
 date: 2026-08-10
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

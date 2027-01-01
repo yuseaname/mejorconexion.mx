@@ -2,9 +2,9 @@
 title: "izzi vs Totalplay 2026: Comparativa Definitiva de Precios, Velocidad y Cobertura"
 slug: "izzi-vs-totalplay-2026"
 date: 2026-05-26
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 description: "Izzi vs Totalplay 2026: comparativa de precios, velocidad, cobertura, estabilidad y atención al cliente en México. Cuál conviene según tu uso."
 draft: true
 image: "/images/cat-proveedores.webp"

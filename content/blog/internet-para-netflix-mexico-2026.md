@@ -3,9 +3,9 @@ title: "Internet para Netflix en México: qué velocidad necesitas (2026)"
 slug: "internet-para-netflix-mexico-2026"
 description: "Para Netflix en calidad 4K necesitas 25 Mbps por pantalla; un hogar mexicano con 2 TVs requiere 50-100 Mbps mínimo. Planes recomendados: Totalplay 100…"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-internet-netflix.webp"
 keywords:

@@ -3,9 +3,9 @@ title: "Guía completa: mejores routers wifi 6 mexico 2026 2026"
 slug: "mejores-routers-wifi-6-mexico-2026"
 description: "Los mejores routers Wi-Fi 6 en México 2026 van desde $1,200 MXN (TP-Link Archer AX21) hasta $8,500 MXN (ASUS ROG Rapture GT-AX11000). Para casas con 1…"
 date: 2026-05-26
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-wifi-router.webp"
 keywords:

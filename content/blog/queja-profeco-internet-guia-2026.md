@@ -3,9 +3,9 @@ title: "Cómo levantar una queja en PROFECO por mal internet en 2026 (paso a pas
 slug: "queja-profeco-internet-guia-2026"
 description: "Cuando tu internet falla de forma recurrente y el proveedor no corrige, no necesitas “pelear”: necesitas proceso + evidencia"
 date: 2026-03-03
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-instalacion.webp"
 ---

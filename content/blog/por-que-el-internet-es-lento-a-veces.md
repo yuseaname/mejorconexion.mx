@@ -3,9 +3,9 @@ title: "Por qué el internet es lento a veces: causas y soluciones reales (2026)
 slug: "por-que-el-internet-es-lento-a-veces"
 description: "Si tu internet 'se pone lento' de repente, no siempre es culpa del plan. Puede ser Wi‑Fi, saturación en tu zona, interferencias o un router limitado. Aq…"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/cat-velocidad.webp"
 keywords:

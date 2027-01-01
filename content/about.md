@@ -26,7 +26,7 @@ Ayudar a personas en México a elegir la mejor conexión posible para:
 
 ## Quién está detrás
 
-Mejor Conexión lo escribe y edita una sola persona. No somos un proveedor ni un call center: consolidamos información pública verificable y la traducimos a decisiones concretas, con la ayuda de herramientas de IA bajo revisión editorial. [Cómo trabajamos y qué fuentes usamos](/authors/equipo.html).
+Mejor Conexión lo escribe y edita Edgar Rangel, su único autor. No somos un proveedor ni un call center: consolidamos información pública verificable y la traducimos a decisiones concretas, con la ayuda de herramientas de IA bajo revisión editorial. [Quién es Edgar y cómo trabaja](/authors/edgar-rangel.html).
 
 
 ## El tono (por si lo notaste)

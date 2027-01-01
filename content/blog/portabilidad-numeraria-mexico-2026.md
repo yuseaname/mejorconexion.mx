@@ -3,9 +3,9 @@ title: "Portabilidad numérica en México: cómo cambiar sin perder tu número"
 slug: "portabilidad-numeraria-mexico-2026"
 description: "La portabilidad numérica en México 2026 toma entre 24 horas y 5 días hábiles, sin costo. Necesitas: identificación oficial, último recibo del operador…"
 date: 2026-08-09
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 draft: false
 image: "/images/generated/hero-telcel-att-movistar.webp"
 keywords:

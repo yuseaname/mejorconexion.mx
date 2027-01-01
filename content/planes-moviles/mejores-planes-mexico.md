@@ -3,9 +3,9 @@ title: "Mejores planes móviles en México: cómo elegir (2026)"
 description: "Mejores planes móviles en México 2026: Telcel, AT&T y Movistar de $199 a $499 MXN con 15-40 GB; cuál conviene según cobertura y precio."
 slug: "mejores-planes-mexico"
 date: 2026-01-01
-author: "Mejor Conexión"
-author_bio: "Publicación independiente sobre internet en México. Una sola persona escribe y revisa cada guía, con asistencia de IA declarada en nuestra política editorial."
-author_slug: "equipo"
+author: "Edgar Rangel"
+author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
+author_slug: "edgar-rangel"
 aliases:
   - "/blog/planes-moviles-comparativa-2026.html"
 draft: false
