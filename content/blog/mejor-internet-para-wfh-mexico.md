@@ -42,6 +42,8 @@ Para más contexto, lee nuestra guía de [internet para oficina en casa](/blog/i
 | Precio | $599/mes | $399/mes | $449/mes | $299/mes |
 | Veredicto WFH | ⭐ #1 | ⭐ #2 (económico) | ⭐ #3 | ⭐ #4 |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Por qué Totalplay es el #1 para WFH
 
 ### 1. Fibra simétrica
@@ -182,3 +184,11 @@ Sí, para la mayoría de trabajos remotos (emails, documentos, videollamadas oca
 {{< faq "¿Qué hago si mi internet falla durante una reunión importante?" >}}
 Ten un plan de respaldo: 1) un hotspot móvil con al menos 10 GB de datos para emergencias, 2) la app de Zoom o Teams en tu celular para continuar la reunión desde ahí, 3) un UPS para proteger contra cortes de luz. Si los cortes son frecuentes, considera cambiar de proveedor.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Zoom.** [Requisitos de ancho de banda](https://support.zoom.com/hc/es/article?id=zm_kb&sysparm_article=KB0060748) (consultados en enero de 2027): 600 kbps subida/bajada para videollamada 1:1, 1.2 Mbps para 720p y 3 Mbps para 1080p.
+-   **Microsoft Teams.** [Preparación de la red](https://learn.microsoft.com/en-us/microsoftteams/prepare-network) (consultada en enero de 2027): alrededor de 1.2–1.5 Mbps por usuario para video en HD.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.

@@ -38,6 +38,8 @@ Tijuana tiene uno de los mercados de telecomunicaciones más competitivos del no
 | Megacable | Cable coaxial | Zona oriente, colonias populares | 50 Mbps - 300 Mbps | $299 MXN/mes |
 | Telcel Hogar | Fibra/4G fijo | Selecta, creciendo | 100 Mbps - 500 Mbps | $449 MXN/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Internet por zona de Tijuana
 
 ### Zona Río y centro financiero
@@ -120,6 +122,18 @@ Megacable 100 Mbps ($349/mes) o Infinitum 100 Mbps fibra ($389/mes). Suficiente 
 
 Para opciones de bajo presupuesto, lee [internet barato en México](/blog/internet-mas-barato-en-mexico.html).
 
+## Cobertura móvil en Baja California (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Baja California en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Baja California |
+|---|---|
+| **Telcel 4G** | 96.94% |
+| **AT&T 4G** | 87.27% |
+| **Movistar 4G** | 39.12% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor internet en Tijuana?" >}}
@@ -141,3 +155,15 @@ Totalplay 500 Mbps simétrico fibra cuesta $549 MXN/mes (con promo de 6-12 meses
 {{< faq "¿Tijuana tiene mejor ping para gaming?" >}}
 Sí. Por su cercanía con Estados Unidos, Tijuana tiene ping de 15-30 ms a servidores de Los Ángeles, mejor que el resto de México. Esto es una ventaja para juegos competitivos con servidores en NA.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)); base de la tabla de cobertura móvil de esta página.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

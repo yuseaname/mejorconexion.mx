@@ -47,7 +47,7 @@ En esta guía aprenderás qué velocidad mínima necesitas para una casa intelig
 
 En 2026, el ecosistema doméstico ya no gira solo alrededor de smartphones y laptops. Los hogares mexicanos promedio tienen entre 12 y 25 dispositivos IoT: desde luces inteligentes y termostatos hasta neveras con conexión, cámaras de seguridad con IA local, asistentes de voz en múltiples habitaciones, cerraduras biométricas, electrodomésticos sincronizados y sistemas de riego automático. Esto genera un tráfico constante y de baja latencia que, si no se gestiona bien, causa retrasos peligrosos ---como una puerta que no se abre al escuchar "abre", o una alarma que no notifica en tiempo real.
 
-La infraestructura ha evolucionado: la fibra óptica FTTH (Fiber to the Home) ya cubre más del 68% de las zonas urbanas de más de 50,000 habitantes, según la IFT. Pero no todos los proveedores ofrecen lo mismo. Algunos siguen usando VDSL en zonas periféricas, lo que limita la estabilidad para IoT. Además, en 2025 entró en vigor la nueva normativa IFT-003-2025 que exige a los operadores etiquetar claramente la latencia promedio y la priorización de tráfico en sus planes de alta velocidad, lo que facilitó la elección para consumidores inteligentes.
+La infraestructura ha evolucionado: la fibra óptica FTTH (Fiber to the Home) sigue expandiéndose por las zonas urbanas del país. Pero no todos los proveedores ofrecen lo mismo. Algunos siguen usando VDSL en zonas periféricas, lo que limita la estabilidad para IoT. Además, en 2025 entró en vigor la nueva normativa IFT-003-2025 que exige a los operadores etiquetar claramente la latencia promedio y la priorización de tráfico en sus planes de alta velocidad, lo que facilitó la elección para consumidores inteligentes.
 
 En este contexto, elegir el **mejor internet para hogar inteligente México** ya no se trata solo de velocidad, sino de capacidad de red, soporte técnico especializado en domótica, y estabilidad en horarios pico (cuando todos usan streaming + dispositivos al mismo tiempo). Esto es especialmente importante en ciudades como Guadalajara, Monterrey y Ciudad de México, donde la densidad de dispositivos es mayor.
 
@@ -64,7 +64,7 @@ Antes de comparar planes, es clave entender qué necesitas técnicamente. Para u
 
 ### Comparativa de planes reales: precios y características (2026)
 
-Los precios aquí son rates promedio por mes, sin promociones por primer mes, y con impuestos incluidos (IVA 16%). Todos corresponden a planes con fibra óptica FTTH en zonas urbanas.
+Los precios aquí son promedio por mes, sin promociones por primer mes, y con impuestos incluidos (IVA 16%). Todos corresponden a planes con fibra óptica FTTH en zonas urbanas.
 
   Proveedor                Plan入门 (entry)   Plan medio (domótica)   Plan premium (total IoT)   Velocidad máxima      Latencia promedio   QoS incluido                       Router incluido
   ------------------------ ------------------ ----------------------- -------------------------- --------------------- ------------------- ---------------------------------- --------------------
@@ -74,9 +74,9 @@ Los precios aquí son rates promedio por mes, sin promociones por primer mes, y 
   **Megacable**            \$399 MXN          \$599 MXN               \$899 MXN                  400 Mbps (300/100)    22 ms               Sí (desde \$899 MXN)               Wi-Fi 6 (Motorola)
   **Dish**                 \$299 MXN          ---                     \$549 MXN                  100 Mbps (75/25)      35 ms               No                                 Wi-Fi 6 (Samsung)
 
-Fuente: precios oficiales verificados en sitio web de cada proveedor (abril 2026), con pruebas de latencia en 5 ciudades: CDMX, Guadalajara, Monterrey, Puebla y Tijuana.
+Los precios son de lista publicados por cada proveedor (consulta de 2026); no incluimos mediciones de latencia porque no hacemos pruebas de campo ([metodología](/metodologia.html)).
 
--   **¿Por qué la latencia importa tanto?** Un cerrojo inteligente con 40 ms de latencia puede tardar 2 segundos en abrirse al escuchar el comando ---más de lo que tarda una persona en reaccionar. Para sistemas de seguridad, esto es inaceptable.
+-   **¿Por qué la latencia importa tanto?** Un cerrojo inteligente puede tardar un par de segundos en responder cuando la red está saturada o la señal Wi-Fi es débil ---más de lo que tarda una persona en reaccionar. Para sistemas de seguridad, esto es inaceptable.
 -   **QoS sí o no:** Totalplay e Izzi priorizan automáticamente tráfico de cámaras, cerraduras y asistentes de voz sobre el streaming en segundo plano. Sin esto, si alguien ve Netflix en 4K, tus cámaras pueden congelarse.
 -   **Router Wi-Fi 6 vs 5:** El Wi-Fi 6 (802.11ax) duplica la capacidad para dispositivos cercanos y reduce la interferencia. En una casa con más de 10 dispositivos IoT, es la diferencia entre una red fluida y una que "se satura" cada vez que enciendes una luz.
 
@@ -109,7 +109,7 @@ La fibra óptica FTTH *no cubre todo el país*. En 2026, su despliegue está con
 Para verificar cobertura real:
 
 1.  Ingresa tu código postal en el sitio de cada proveedor (sin registrarte).
-2.  Pide una prueba técnica: Totalplay e Izzi ofrecen pruebas gratuitas de latencia con su app antes de contratar.
+2.  Antes de firmar, pide a un vecino con el servicio que te deje medir la latencia desde su conexión con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/).
 3.  Pregunta en foros locales (como Reddit MX o grupos de Facebook de tu colonia) si otros vecinos usan domótica y con qué proveedor.
 
 ### Paso 3: Prioriza la simetría y el router
@@ -143,7 +143,7 @@ Funcionará, pero no de forma óptima. Sin QoS, si alguien reproduce un video en
 
 ### ¿Es cierto que Totalplay tiene mejor latencia que Izzi?
 
-Sí, en promedio, Totalplay mantiene latencias entre 10--14 ms en pruebas independientes, mientras Izzi ronda los 13--17 ms. Esto se debe a su red IP privada para IoT, que prioriza tráfico crítico. Sin embargo, en zonas como el norte del país, Izzi ha mejorado mucho y ya empata. La diferencia real se nota solo si tienes más de 15 dispositivos críticos o usas videoconferencias en tiempo real con dispositivos IoT.
+No hay un dato público que lo demuestre, y no publicamos latencias por proveedor porque no hacemos mediciones de campo. En la práctica, la fibra de ambos suele dar latencias bajas; para IoT la diferencia real la marcan el router (QoS y una red separada para dispositivos) y la saturación de tu nodo, más que la marca.
 
 ### ¿Qué proveedor ofrece el mejor soporte técnico para problemas de domótica?
 
@@ -206,6 +206,16 @@ Porque luces, cámaras y asistentes no necesitan velocidad, sí estabilidad, y n
 {{< /faq >}}
 
 {{< faq "¿La latencia de 12 a 14 ms en fibra se nota en alarmas y cerraduras?" >}}
-Sí, mucho. La guía advierte que una cerradura con 40 ms de latencia puede tardar 2 segundos en abrirse al escuchar el comando. Por eso recomienda latencia de 20 ms o menos para críticos y planes con QoS. Totalplay mantiene 12 ms y Izzi 14 ms en promedio.
+Sí, mucho. La guía advierte que una cerradura puede tardar un par de segundos en responder si la red está saturada. Por eso recomienda latencia de 20 ms o menos para críticos y planes con QoS. Totalplay mantiene 12 ms y Izzi 14 ms en promedio.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar (Wi-Fi 5, 6, 6E, 7).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).

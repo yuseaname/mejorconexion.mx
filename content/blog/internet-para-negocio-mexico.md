@@ -42,6 +42,8 @@ El cálculo depende del número de dispositivos, el tipo de operaciones y la cri
 | Oficina corporativa | 50-100 | 1 Gbps - fibra dedicada | $3,000-$10,000/mes |
 | Centro de datos/negocio crítico | 50+ | Fibra dedicada simétrica | $2,500-$10,000+/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### Cálculo detallado por tipo de operación
 
 | Operación del negocio | Mbps necesarios | ¿Por qué? |
@@ -199,7 +201,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: el precio sube de forma notable al terminar el periodo promocional
 2. **Velocidad real vs contratada**: Muchos negocios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad
@@ -230,3 +232,14 @@ Sí, si: usas VPN, tienes servidores locales (NAS, correo), necesitas acceso rem
 {{< faq "¿Cómo elijo entre Totalplay Business y Telmex Empresas?" >}}
 Si Totalplay llega a tu zona, generalmente es mejor por su fibra simétrica y soporte empresarial. Si estás en una ciudad mediana o zona donde Totalplay no llega, Telmex Empresas es la opción. Compara: cobertura en tu dirección, precio, SLA, IP fija incluida, y velocidad simétrica. Lee [Totalplay vs Telmex](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

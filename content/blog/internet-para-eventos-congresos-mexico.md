@@ -50,6 +50,8 @@ Un internet lento o caído genera frustración masiva, malas experiencias y dañ
 | Congreso | 500-1500 | WiFi masivo + multi-streaming | Fibra temporal + 4G backup | $10,000-$25,000/evento |
 | Festival/concierto | 1500+ | WiFi + streaming + TPV móvil | Multi-enlace + torres COW | $20,000-$50,000+/evento |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### Consumo por actividad
 
 | Actividad | Consumo | Notas |
@@ -207,3 +209,14 @@ Usa access points profesionales (Ubiquiti, Aruba) distribuidos por el recinto, n
 {{< faq "¿Qué proveedores ofrecen enlaces móviles dedicados en México?" >}}
 Marcatel, Axtel, Bestel y algunos WISP locales ofrecen enlaces móviles dedicados con SLA para eventos. Para fibra temporal, Telmex y Totalplay pueden instalar conexiones temporales con 2-4 semanas de anticipación. Para festivales masivos, coordina con Telcel/AT&T para torres COW.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Zoom.** [Requisitos de ancho de banda](https://support.zoom.com/hc/es/article?id=zm_kb&sysparm_article=KB0060748) (consultados en enero de 2027): 600 kbps subida/bajada para videollamada 1:1, 1.2 Mbps para 720p y 3 Mbps para 1080p.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).

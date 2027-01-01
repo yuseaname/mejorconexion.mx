@@ -15,7 +15,7 @@ Comparamos planes, precios y cobertura de internet en México usando fuentes pú
 
 **Fechas de consulta.** Los datos de precios y planes cambian con frecuencia. Cada guía indica cuándo se verificaron sus datos por última vez ("Datos verificados al…"). Un precio sin fecha de verificación no debe considerarse vigente.
 
-**Precios con vigencia.** Las tarifas publicadas suelen ser promociones de 6 a 12 meses que después suben entre 30% y 50%. Nuestro estándar es mostrar el precio promocional y el precio regular cuando el proveedor lo hace público. Cuando un precio proviene de una fuente no oficial o podría haber cambiado, lo marcamos como "precio aproximado" en lugar de presentarlo como dato verificado.
+**Precios con vigencia.** Las tarifas publicadas suelen ser promociones de 6 a 12 meses que después suben de forma significativa. Nuestro estándar es mostrar el precio promocional y el precio regular cuando el proveedor lo hace público. Cuando un precio proviene de una fuente no oficial o podría haber cambiado, lo marcamos como "precio aproximado" en lugar de presentarlo como dato verificado.
 
 **Verificación por código postal.** La disponibilidad cambia por colonia. En nuestras guías por ciudad describimos patrones generales por zona, pero siempre recomendamos confirmar directamente con el proveedor antes de contratar.
 

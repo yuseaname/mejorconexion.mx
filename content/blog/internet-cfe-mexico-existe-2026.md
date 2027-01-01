@@ -129,7 +129,7 @@ Más allá de CFE Telecomunicaciones, el gobierno mexicano tiene programas para 
 
 El **IFT** supervisa que los operadores con concesión cumplan con sus obligaciones de cobertura en zonas de interés social. Esto ha llevado a que Telcel, AT&T y Movistar amplíen su cobertura 4G a más localidades rurales.
 
-Estos programas son importantes porque, según datos del INEGI, aproximadamente el 50% de los hogares mexicanos aún no tienen acceso a internet de banda ancha fija. La CFE y el gobierno federal buscan reducir esta brecha digital.
+Estos programas son importantes porque, según la ENDUTIH del [INEGI](https://www.inegi.org.mx/programas/endutih/2024/), una parte importante de los hogares mexicanos sigue sin acceso a internet de banda ancha fija. La CFE y el gobierno federal buscan reducir esta brecha digital.
 
 
 ## CFE Internet vs otros proveedores: comparación rápida

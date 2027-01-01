@@ -38,7 +38,7 @@ Para más detalle, consulta [/blog/internet-lento-en-la-noche-2026/](/blog/inter
 
 ## ¿Por qué el internet se pone lento en la noche en México? El contexto de 2026
 
-En 2026, el patrón de uso de internet en México ha cambiado: ya no es solo el teletrabajo lo que genera tráfico nocturno, sino la convergencia de múltiples dispositivos por persona (móvil, tablet, smart TV, gaming, wearables), plus el auge de plataformas de streaming 4K/8K, videoconferencias en HD y descargas constantes. Según datos de la Cofece y la IFT, el tráfico nocturno (20:00--01:00) creció un 37% desde 2022, y en zonas densamente pobladas como CDMX, Guadalajara y Monterrey, las redes de fibra óptica sufren congestión natural por la saturación de nodos compartidos.
+En 2026, el patrón de uso de internet en México ha cambiado: ya no es solo el teletrabajo lo que genera tráfico nocturno, sino la convergencia de múltiples dispositivos por persona (móvil, tablet, smart TV, gaming, wearables), plus el auge de plataformas de streaming 4K/8K, videoconferencias en HD y descargas constantes. Por eso el tráfico nocturno (20:00--01:00) es el más intenso del día y el que más satura las redes compartidas.
 
 Esto no es un \"problema de tu casa\" per se: es un fenómeno de red llamado *congestión de hour pico*. Durante este periodo, cientos de familias usan simultáneamente Netflix, YouTube, Zoom, juegos online y descargas de actualizaciones. Si tu proveedor no tiene suficiente ancho de banda dedicado (backbone) o usa infraestructura compartida con otros operadores (como en algunos planes de Megacable o Virgin Mobile en zonas rurales), la velocidad se desploma.
 

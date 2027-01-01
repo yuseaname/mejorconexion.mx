@@ -38,6 +38,8 @@ Culiacán es la capital de Sinaloa y concentra la actividad económica del estad
 | Megacable | Cable coaxial | Colonias populares, sur, oriente | 50 Mbps - 300 Mbps | $299 MXN/mes |
 | Telcel Hogar | Fibra/4G fijo | Selecta, creciente en periferia | 100 Mbps - 500 Mbps | $449 MXN/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Internet por zona de Culiacán
 
 ### Humaya y Las Quintas (zona residencial norte)
@@ -114,6 +116,18 @@ Si quieres cambiar de proveedor para mejorar tu servicio:
 
 Para más detalles, lee [cómo cambiar de proveedor de internet](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
+## Cobertura móvil en Sinaloa (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Sinaloa en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Sinaloa |
+|---|---|
+| **Telcel 4G** | 92.87% |
+| **AT&T 4G** | 67.29% |
+| **Movistar 4G** | 66.99% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor internet en Culiacán?" >}}
@@ -135,3 +149,15 @@ De manera limitada. Totalplay cubre la zona urbana principal pero su cobertura e
 {{< faq "¿Culiacán tiene buen internet para gaming?" >}}
 Sí en zonas con fibra de Totalplay (25-40 ms a servidores mexicanos). Por la distancia al centro de México, el ping será más alto que en CDMX o Monterrey. Evita cable coaxial y cobre para juegos competitivos.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)); base de la tabla de cobertura móvil de esta página.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

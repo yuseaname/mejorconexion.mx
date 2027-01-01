@@ -167,7 +167,7 @@ Depende de tu contrato. Si terminó el periodo de permanencia (típicamente 12-2
 {{< /faq >}}
 
 {{< faq "¿Cuál es el proveedor más rápido de México?" >}}
-Según Speedtest (Ookla), Totalplay consistentemente lidera en velocidad mediana de bajada y subida durante 2024-2026. Su red 100% fibra óptica le da ventaja técnica. Sin embargo, la velocidad que recibes depende de tu zona específica: un Telmex con fibra en CDMX puede dar la misma velocidad que Totalplay. La diferencia es la consistencia: Totalplay entrega su velocidad en más ubicaciones.
+En los [Speedtest Awards de Ookla para México](https://www.speedtest.net/awards/mexico/), Totalplay ha aparecido de forma repetida como la red fija más rápida del país (consulta ahí los ganadores vigentes). Su red 100% fibra óptica le da ventaja técnica. Sin embargo, la velocidad que recibes depende de tu zona específica: un Telmex con fibra en CDMX puede dar la misma velocidad que Totalplay. La diferencia es la consistencia: Totalplay entrega su velocidad en más ubicaciones.
 {{< /faq >}}
 
 {{< faq "¿Vale la pena pagar más por fibra óptica?" >}}

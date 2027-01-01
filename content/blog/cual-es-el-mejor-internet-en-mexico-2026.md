@@ -146,7 +146,7 @@ Netflix recomienda **25 Mbps** por dispositivo 4K. Para una familia con 2 TVs 4K
 
 ### ¿Cuál proveedor tiene menos fallas?
 
-Según datos de 2026, **Telmex Infinitum** tiene el menor número de reportes de fallas per cápita, seguido por **Totalplay**. izzi y Megacable reciben más quejas por congestión en horas pico.
+No existe un dato público de fallas por proveedor ajustado por número de clientes, así que no publicamos un "ranking de fallas": la experiencia depende de tu nodo y de la tecnología que llegue a tu casa (lo explicamos en [¿qué internet falla menos?](/blog/que-internet-falla-menos-en-mexico-ranking-2026.html)). Como guía general, la fibra directa de Infinitum y Totalplay suele ser la opción más estable donde llega; en zonas de cable compartido, izzi y Megacable pueden sufrir congestión en horas pico.
 
 ### ¿Qué pasa si me cambio de proveedor?
 

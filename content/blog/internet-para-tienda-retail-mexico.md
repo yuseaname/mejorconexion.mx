@@ -77,6 +77,8 @@ Para entender el consumo, lee [cuánta velocidad de internet necesitas](/blog/cu
 | 1 Gbps simétrico | 1000/1000 Mbps | $899/mes | Superete, comercio grande |
 | Totalplay Empresas | 500 Mbps-1 Gbps con SLA | $1,200-$2,500/mes | Cadena o tienda crítica |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Telmex Negocios (planes empresariales)
 
 **Por qué:** Enlaces con SLA, soporte prioritario.
@@ -163,3 +165,14 @@ Por seguridad y rendimiento. Si un cliente satura el WiFi compartido, tu TPV pue
 {{< faq "¿Qué velocidad necesita el WiFi para clientes?" >}}
 3-5 Mbps por dispositivo activo es suficiente para uso básico (WhatsApp, browse, redes sociales). Configura un límite de ancho de banda en tu router para evitar que unos pocos clientes consuman todo el ancho de banda.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

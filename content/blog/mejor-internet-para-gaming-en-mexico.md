@@ -192,6 +192,8 @@ Para jugar en serio, lo que define tu KD ratio es la latencia estable, no los Mb
 | Infinitum      | 50/50 Mbps - 1,000/1,000 Mbps                     | 10-18 ms               | $389 - $999          | Gamers + teletrabajo, zonas amplias |
 | Megacable      | 100/50 Mbps - 500/250 Mbps                        | 15-25 ms               | $399 - $899          | Paquetes familiares, occidente    |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para profundizar en planes gamer por zona, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
 
@@ -213,3 +215,8 @@ El ping: una latencia baja y estable define tu experiencia en partida mucho más
 La guía separa perfiles: el jugador casual se conforma con planes básicos estables, el competitivo exige ping bajo y el streamer necesita buena velocidad de subida para transmitir en vivo.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.

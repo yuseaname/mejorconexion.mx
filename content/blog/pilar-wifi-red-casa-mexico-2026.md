@@ -20,10 +20,10 @@ type: "pillar"
 
 ## Respuesta Rápida
 
-**La red Wi-Fi de tu casa en México 2026 depende más del router y de su configuración que del proveedor de internet. El 70 % de los problemas de "internet lento" son en realidad de cobertura Wi-Fi, no de la conexión. Un buen router Wi-Fi 6 ($1,200–$3,500 MXN) o un sistema mesh ($2,500–$6,000 MXN) resuelve la mayoría de los puntos muertos. La seguridad básica (cambiar contraseñas, WPA3, red de invitados) cierra el 90 % de las vulnerabilidades.**
+**La red Wi-Fi de tu casa en México 2026 depende más del router y de su configuración que del proveedor de internet. Muchos de los problemas de "internet lento" son en realidad de cobertura Wi-Fi, no de la conexión. Un buen router Wi-Fi 6 ($1,200–$3,500 MXN) o un sistema mesh ($2,500–$6,000 MXN) resuelve la mayoría de los puntos muertos. La seguridad básica (cambiar contraseñas, WPA3, red de invitados) cierra las vulnerabilidades más comunes.**
 
 - **El router que entrega el operador está pensado para funcionar, no para optimizar.**
-- **Wi-Fi 6 supera por 40 % a Wi-Fi 5 en hogares con más de 10 dispositivos.**
+- **Wi-Fi 6 rinde bastante mejor que Wi-Fi 5 en hogares con muchos dispositivos conectados.**
 - **En casas de más de 100 m² o dos pisos, el mesh es la solución definitiva.**
 
 Para empezar, revisa cómo [mejorar el Wi-Fi en casa](/blog/como-mejorar-wifi-en-casa-guia-2026.html). Para elegir hardware nuevo, abre la guía de [mejores routers 2026](/blog/mejores-routers-2026-mexico-guia.html).
@@ -43,7 +43,7 @@ Esta guía pilar es el centro del cluster de Wi-Fi y red. Cubre configuración, 
 
 ## Los conceptos básicos que debes dominar
 
-Antes de comprar o cambiar nada, entiende estos cinco conceptos. Resuelven el 80 % de las dudas.
+Antes de comprar o cambiar nada, entiende estos cinco conceptos. Resuelven la mayoría de las dudas.
 
 ### Router vs módem vs access point
 
@@ -89,6 +89,8 @@ Esta tabla resume las tres soluciones para casas con problemas de señal.
 | Mesh 3 nodos Wi-Fi 6 | $4,000–$6,000 | +120–150 m² | -5 % | Casa de 150–250 m² |
 | Mesh Wi-Fi 6E/7 premium | $6,000–$12,000 | +150–200 m² | -0 % | Casa grande + muchos dispositivos |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para una recomendación específica según tu casa, revisa [cómo elegir router](/blog/como-elegir-router-wifi-casa-mexico.html) y [mejores routers 2026](/blog/mejores-routers-2026-mexico-guia.html).
 
 ## Cómo configurar bien tu router desde cero
@@ -107,7 +109,7 @@ Para el paso a paso con capturas y detalles por modelo, abre [cómo configurar t
 
 ## Cómo mejorar la cobertura Wi-Fi sin comprar nada
 
-Antes de gastar, prueba estos cambios gratuitos que resuelven el 50 % de los problemas:
+Antes de gastar, prueba estos cambios gratuitos que resuelven muchos problemas:
 
 - **Mueve el router al centro** de la casa, no en una esquina ni dentro de un mueble.
 - **Súbelo a 1.5 m** de altura y aléjalo del piso.
@@ -151,7 +153,7 @@ Sigue siendo común en routers viejos del operador. Suficiente para uso básico,
 
 ### Wi-Fi 6 (802.11ax)
 
-El estándar recomendado en 2026. Hasta 40 % más rendimiento real con múltiples dispositivos, mejor manejo de interferencia y mayor eficiencia energética. El punto dulce de precio.
+El estándar recomendado en 2026. Mejor rendimiento real con múltiples dispositivos, mejor manejo de interferencia y mayor eficiencia energética. El punto dulce de precio.
 
 ### Wi-Fi 6E
 
@@ -184,7 +186,7 @@ Para profundizar, lee [Wi-Fi mesh para casas grandes](/blog/wifi-mesh-para-casas
 
 ## Seguridad Wi-Fi: cierra la puerta a intrusos
 
-La seguridad Wi-Fi es el tema más descuidado en los hogares mexicanos. El [60 % nunca cambia la contraseña de fábrica](/blog/seguridad-wifi-casa-mexico.html), y esa es la vulnerabilidad #1. Esta es la checklist esencial:
+La seguridad Wi-Fi es el tema más descuidado en los hogares mexicanos. [Dejar la contraseña de fábrica](/blog/seguridad-wifi-casa-mexico.html) es la vulnerabilidad más común. Esta es la checklist esencial:
 
 - **Cambia la contraseña del Wi-Fi** (no la de fábrica).
 - **Cambia la contraseña de administración** del router (suele ser admin/admin).
@@ -333,7 +335,7 @@ Mesh es mejor para casas grandes (>120 m²) o de dos pisos porque crea una sola 
 {{< /faq >}}
 
 {{< faq "¿Wi-Fi 5 o Wi-Fi 6?" >}}
-Wi-Fi 6 ofrece hasta 40 % más rendimiento real con muchos dispositivos conectados. Si tienes más de 10 dispositivos o un plan de 300+ Mbps, el cambio a Wi-Fi 6 vale la pena. Para casos de uso básico con pocos dispositivos, Wi-Fi 5 aún sirve. Detalle en [Wi-Fi 5 vs Wi-Fi 6](/blog/wifi-5-vs-wifi-6-vale-cambiar-mexico.html).
+Wi-Fi 6 ofrece mejor rendimiento real con muchos dispositivos conectados. Si tienes más de 10 dispositivos o un plan de 300+ Mbps, el cambio a Wi-Fi 6 vale la pena. Para casos de uso básico con pocos dispositivos, Wi-Fi 5 aún sirve. Detalle en [Wi-Fi 5 vs Wi-Fi 6](/blog/wifi-5-vs-wifi-6-vale-cambiar-mexico.html).
 {{< /faq >}}
 
 {{< faq "¿Cómo protejo mi Wi-Fi de intrusos?" >}}
@@ -343,3 +345,10 @@ Cambia la contraseña de fábrica del Wi-Fi y del panel de administración, acti
 {{< faq "¿Por qué se me cae el Wi-Fi de vez en cuando?" >}}
 Causas comunes: firmware desactualizado, sobrecalentamiento del router, interferencia de redes vecinales o saturación del router del operador con muchos dispositivos. Soluciones: actualiza firmware, mejora ventilación, cambia de canal o migra a un router propio/mesh. Guía: [por qué se cae el Wi-Fi](/blog/por-que-se-cae-wifi-casa-mexico.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar (Wi-Fi 5, 6, 6E, 7).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado. Los rangos de precio de routers son orientativos de mercado, no cotizaciones.

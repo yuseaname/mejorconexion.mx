@@ -79,10 +79,7 @@ Si vives en una colonia reciente o fraccionamiento privado, **Totalplay fibra ó
 
 ### Velocidad real y rendimiento
 
-Las velocidades anunciadas (hasta 1 Gbps) nunca se alcanzan en la práctica. Según pruebas independientes de *VelocidadMex* en 2026:
-
--   **Megacable** ofrece en promedio 85-90% de la velocidad contratada (ej. 850 Mbps en plan 1 Gbps), con baja latencia para videoconferencias.
--   **Totalplay** supera el 95% en horas valle, pero baja a 80-85% en horario pico (8-11 PM), especialmente en redes compartidas.
+Las velocidades anunciadas (hasta 1 Gbps) rara vez se alcanzan en la práctica: el overhead de red y la saturación del nodo bajan lo que recibes. No publicamos porcentajes de "velocidad real" por proveedor porque no hacemos mediciones de campo ([metodología](/metodologia.html)); mide el tuyo con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/) en horas valle y en horas pico antes de decidir.
 
 Si trabajas desde casa o haces streaming en 4K constantemente, el rendimiento estable de Megacable puede ser más útil. Pero si juegas online (valoras latencia \< 20 ms), Totalplay gana por su red más optimizada para tráfico de datos.
 
@@ -90,9 +87,9 @@ Si trabajas desde casa o haces streaming en 4K constantemente, el rendimiento es
 
 1.  **Verifica cobertura real**: Usa el buscador de su página web (Megacable.com o totalplay.com.mx) con tu código postal. No confíes solo en mapas generales.
 2.  **Calcula el costo real mensual**: Suma el precio del plan + instalación (si no es gratis) + impuestos (16% IVA). Ejemplo: plan de \$599 MXN = \$695 MXN con IVA.
-3.  **Pregunta por el router**: ¿Incluye Wi-Fi 6? ¿Puedes usar tu propio router? Megacable cobra \$50 MXN/mes si no usas su equipo.
-4.  **Revisa las condiciones de TV**: ¿Incluye canales HD? ¿Cuántos decodificadores? Totalplay cobran \$120 MXN/mes por cada decodificador adicional.
-5.  **Exige una prueba gratuita**: Ambas ofrecen 7 días de internet de prueba sin cargo en algunos planes. Úsalos para probar velocidad con *Speedtest* y estabilidad.
+3.  **Pregunta por el router**: ¿Incluye Wi-Fi 6? ¿Puedes usar tu propio router? Algunos proveedores cobran una renta mensual si no usas su equipo: confirma la condición vigente en su sitio.
+4.  **Revisa las condiciones de TV**: ¿Incluye canales HD? ¿Cuántos decodificadores? Los decodificadores adicionales suelen tener costo mensual: confírmalo en el sitio oficial.
+5.  **Pregunta por el periodo de prueba**: algunos planes incluyen días de prueba sin cargo; confírmalo al contratar y úsalo para medir velocidad y estabilidad con [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/).
 
 ## Preguntas frecuentes
 

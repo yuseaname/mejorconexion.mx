@@ -138,13 +138,13 @@ Para medir tu velocidad real y comparar con lo contratado:
 | 200 Mbps | 160 Mbps | 190+ Mbps | Reclamar |
 | 500 Mbps | 400 Mbps | 480+ Mbps | Reclamar |
 
-**Importante**: La velocidad real SIEMPRE será algo menor por overhead de red. Un 10-20% menos es normal. Más de 20% menos es motivo de queja.
+**Importante**: La velocidad real SIEMPRE será algo menor por overhead de red. Perder un poco es normal; una caída grande y constante es motivo de queja.
 
 Lee nuestra guía de [cómo medir velocidad correctamente](/guias/como-medir-velocidad-real-internet.html).
 
 ### Errores comunes al medir velocidad
 
-1. **Medir por WiFi**: El WiFi pierde 30-70% de velocidad vs cable. Mide siempre por Ethernet.
+1. **Medir por WiFi**: el WiFi pierde velocidad frente al cable, sobre todo lejos del router. Mide siempre por Ethernet.
 2. **Medir con dispositivos consumiendo datos**: Si Netflix está reproduciendo mientras mides, el resultado será menor.
 3. **Medir en horas pico**: La saturación del nodo reduce velocidad entre 19-23h. Mide a las 10 AM para referencia real.
 4. **Confiar en una sola medición**: Mide 3 veces en días diferentes y promedia.
@@ -162,6 +162,8 @@ Según tus actividades y número de dispositivos:
 | Familia (3-4), + Netflix 4K, gaming | 200-300 Mbps | Totalplay/Izzi | $499-$699/mes |
 | Familia grande + smart home | 500+ Mbps | Totalplay avanzado | $699-$899/mes |
 | Trabajo remoto + streaming Twitch | 300+ Mbps simétrico | Totalplay | $699-$899/mes |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Para calcular exactamente cuántos Mbps necesitas, usa nuestra [calculadora de velocidad](/herramientas/calculadora-velocidad-internet.html).
 
@@ -200,3 +202,9 @@ Porque las plataformas de juegos miden la descarga en MB/s (megabytes por segund
 {{< faq "¿1 Gbps es lo mismo que 1000 Mbps?" >}}
 Sí, exactamente. 1 Gbps (gigabit por segundo) = 1,000 Mbps (megabits por segundo) = 125 MB/s (megabytes por segundo). Los planes de "1 Gbps" ofrecen 1,000 Mbps de velocidad teórica máxima, lo que permite descargar un archivo de 1 GB en aproximadamente 8 segundos.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.

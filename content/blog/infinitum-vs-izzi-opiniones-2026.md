@@ -22,15 +22,15 @@ keywords:
 
 **Telmex Infinitum lidera en cobertura nacional y estabilidad (3.7/5), pero Izzi gana en velocidad por precio en zonas urbanas (3.9/5); Infinitum 100 Mbps cuesta $399/mes mientras Izzi 200 Mbps cuesta $449/mes. Para hogar urbano, Izzi; para cobertura amplia, Infinitum.**
 
-- **Infinitum**: 80% cobertura nacional, 100 Mbps desde $399/mes
-- **Izzi**: 35% cobertura urbana, 200 Mbps desde $449/mes
+- **Infinitum**: la red fija más extensa del país; planes desde alrededor de $399/mes (precio de lista, verifica el vigente)
+- **Izzi**: cobertura concentrada en las ciudades grandes; planes desde alrededor de $449/mes (precio de lista, verifica el vigente)
 - **Acción**: compara ambas redes en tu código postal antes de firmar 12 meses
 
 Para más detalle, consulta [/blog/izzi-vs-totalplay-telmex-megacable-2026/](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
 
 [Inicio](/) / [Blog](/blog/)
 
-**¿Infinitum o izzi: cuál es mejor en 2026?** La respuesta corta: **Infinitum gana en cobertura y estabilidad**, mientras que **izzi es más barato y tiene mejor TV**. Pero la elección depende de tu zona, uso y presupuesto. Esta comparativa está basada en **opiniones reales de usuarios**, datos de velocidad y análisis de precios actualizados a 2026.
+**¿Infinitum o izzi: cuál es mejor en 2026?** La respuesta corta: **Infinitum gana en cobertura y estabilidad**, mientras que **izzi es más barato y tiene mejor TV**. Pero la elección depende de tu zona, uso y presupuesto. Esta comparativa se basa en la información pública de ambos proveedores (cobertura declarada, planes y precios de lista) y en lo que se lee en foros y redes; no tenemos mediciones propias.
 
 ## Tabla Comparativa: Infinitum vs izzi
 
@@ -81,11 +81,7 @@ Para más detalle, consulta [/blog/izzi-vs-totalplay-telmex-megacable-2026/](/bl
 
 ### Velocidad Real vs Prometida
 
-Según pruebas de velocidad realizadas por usuarios en 2026:
-
--   **Infinitum fibra:** Entrega 85-95% de la velocidad prometida. Si pagas por 200 Mbps, obtienes 170-190 Mbps real.
--   **Infinitum cobre:** Entrega 40-60% de la velocidad prometida. Si pagas por 50 Mbps, obtienes 20-30 Mbps real.
--   **izzi:** Entrega 60-80% de la velocidad prometida en horas valle, pero 30-50% en horas pico (8pm-11pm).
+No publicamos porcentajes de "velocidad real entregada" por proveedor: no tenemos cómo sostenerlos. Lo que sí puedes hacer es medirlo en tu propia dirección con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/), en horario valle y en horas pico, antes y después de contratar.
 
 ### Precios Reales 2026 (Con Promociones)
 
@@ -125,6 +121,8 @@ Según pruebas de velocidad realizadas por usuarios en 2026:
 | 300 Mbps | $699/mes | $599/mes |
 | 500 Mbps | $899/mes | $799/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para ver cómo encajan frente a otras opciones, revisa nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
 ## Preguntas Frecuentes
@@ -139,7 +137,7 @@ Para ver cómo encajan frente a otras opciones, revisa nuestro [ranking de prove
 
 ### ¿Cuál tiene mejor soporte técnico?
 
-Según opiniones de usuarios 2026, **izzi tiene mejor soporte telefónico y chat**, pero **Infinitum tiene mejor estabilidad de red** (menos necesidad de llamar al soporte).
+En foros y redes se lee con frecuencia que **izzi tiene mejor soporte telefónico y chat**, mientras que **Infinitum suele destacar por estabilidad de red**; es percepción de usuarios, no un dato medido.
 
 ### ¿Puedo cambiar de izzi a Infinitum sin penalización?
 
@@ -168,3 +166,12 @@ izzi debe cancelar tu contrato **sin penalización** si no pueden ofrecer servic
 -   No te importa la velocidad de subida
 
 **Veredicto final:** Para el usuario promedio en 2026, **Infinitum fibra óptica es la mejor opción** por estabilidad y velocidad simétrica. izzi es una alternativa sólida si tu uso es básico y buscas ahorrar.
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

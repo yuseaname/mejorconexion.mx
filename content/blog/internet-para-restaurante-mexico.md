@@ -80,6 +80,8 @@ Para entender cuánta velocidad necesitas, lee [cuánta velocidad de internet ne
 | 1 Gbps simétrico | 1000/1000 Mbps | $899/mes | Restaurante grande (150-300 lugares) |
 | Totalplay Empresas | Hasta 1 Gbps con SLA | $1,500-$3,000/mes | Franquicias y cadenas |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Telmex Negocios (planes empresariales)
 
 **Por qué:** Enlaces con SLA, soporte prioritario, ideal para restaurantes que no pueden tolerar caídas.
@@ -164,3 +166,14 @@ Sí, para restaurantes pequeños y medianos. Los planes residenciales de fibra d
 {{< faq "¿Qué pasa si se cae el internet en mi restaurante?" >}}
 No podrás procesar pagos con tarjeta (solo efectivo), las órdenes en tablets no llegarán, las delivery apps dejarán de funcionar, y los clientes no tendrán WiFi. Ten un plan B con un hotspot celular (Telcel/AT&T) para mantener el TPV operativo durante cortes.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

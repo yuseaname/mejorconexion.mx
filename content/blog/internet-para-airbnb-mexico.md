@@ -16,7 +16,7 @@ image: "/images/internet-airbnb-mexico.webp"
 
 ## Respuesta Rápida
 
-**Para un Airbnb en México necesitas mínimo 100 Mbps si alojas a 2-4 personas, 300 Mbps para grupos de 4-6, y 500 Mbps simétrico si quieres reseñas de 5 estrellas consistentes. El mejor proveedor para Airbnbs es Totalplay fibra por su estabilidad y ausencia de saturación en horario pico, desde $399 MXN/mes por 200 Mbps. La inversión se recupera: un WiFi lento genera malas reseñas que pueden bajar tus ingresos 20-40% y afectar tu posición en la plataforma.**
+**Para un Airbnb en México necesitas mínimo 100 Mbps si alojas a 2-4 personas, 300 Mbps para grupos de 4-6, y 500 Mbps simétrico si quieres reseñas de 5 estrellas consistentes. El mejor proveedor para Airbnbs es Totalplay fibra por su estabilidad y ausencia de saturación en horario pico, desde $399 MXN/mes por 200 Mbps. La inversión se recupera: un WiFi lento genera malas reseñas que pueden bajar tus ingresos de forma significativa y afectar tu posición en la plataforma.**
 
 - **Mínimo viable**: 100 Mbps fibra para 2 huéspedes (streaming + WhatsApp) = $399 MXN/mes
 - **Recomendado**: 300-500 Mbps fibra simétrica para 4-6 huéspedes = $449-$549 MXN/mes
@@ -28,11 +28,11 @@ Para comparar proveedores, lee [Telmex vs Izzi vs Totalplay](/blog/comparativa-t
 
 ## Por qué el internet es crítico para tu Airbnb
 
-Un estudio de Airbnb indica que el WiFi es uno de los 3 factores que más mencionan los huéspedes en sus reseñas. Un WiFi lento o inestable genera:
+El WiFi es uno de los factores que más mencionan los huéspedes en sus reseñas. Un WiFi lento o inestable genera:
 
 - **Reseñas de 1-3 estrellas** que bajan tu posición en los resultados de búsqueda
 - **Quejas en mensajes** que pueden derivar en cancelaciones o reembolsos
-- **Reducción de reservas** hasta 20-40% si tu calificación baja de 4.8 a 4.5
+- **Menos reservas** si tu calificación baja por reseñas negativas
 - **Pérdida del Superhost**, que requiere promedio de 4.8+ y cancellation rate bajo
 
 El internet es uno de los pocos factores que como anfitrión controlas 100%. Una inversión de $399-$549 MXN/mes protege un ingreso de $15,000-$40,000 MXN/mes.
@@ -76,6 +76,8 @@ Para más detalle, lee [cuánta velocidad de internet necesitas](/blog/cuanta-ve
 | 200 Mbps simétrico | 200/200 Mbps | $399/mes | Airbnb pequeño (2-4 huéspedes) |
 | 500 Mbps simétrico | 500/500 Mbps | $549/mes | Airbnb mediano (4-6 huéspedes) |
 | 1 Gbps simétrico | 1000/1000 Mbps | $899/mes | Airbnb grande (6-10 huéspedes), duplex |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 **Contras:** Cobertura limitada a zonas urbanas y residenciales.
 
@@ -183,3 +185,14 @@ Las causas más comunes: plan de cable coaxial que satura en horario pico, route
 {{< faq "¿Necesito internet dedicado para Airbnb?" >}}
 No para la mayoría de propiedades. Un plan residencial de fibra de 200-500 Mbps es suficiente. Solo considera enlaces empresariales dedicados si manejas un Airbnb de lujo con 8+ huéspedes simultáneos o múltiples propiedades en una sola ubicación.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Zoom.** [Requisitos de ancho de banda](https://support.zoom.com/hc/es/article?id=zm_kb&sysparm_article=KB0060748) (consultados en enero de 2027): 600 kbps subida/bajada para videollamada 1:1, 1.2 Mbps para 720p y 3 Mbps para 1080p.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).

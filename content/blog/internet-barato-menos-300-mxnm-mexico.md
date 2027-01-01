@@ -68,6 +68,8 @@ Sí se puede tener internet en casa en México por menos de $300 MXN al mes. Per
 | WISP local | $250-$300 MXN | 5-20 Mbps | Zona semiurbana | Estabilidad variable |
 | Plan móvil con hotspot | $150-$300 MXN | Variable | Uso muy ligero | Datos limitados |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Los precios cambian constantemente — consulta la tarifa vigente directamente en los sitios oficiales de los proveedores.
 
 **Notas importantes:**
@@ -172,7 +174,7 @@ Lee más sobre [internet inalámbrico fijo](/internet-en-casa/internet-inalambri
 - Sin límite de datos en algunos planes.
 
 **Contras:**
-- Cobertura muy limitada (5-15% del país).
+- Cobertura muy limitada.
 - Velocidad modesta (20-100 Mbps).
 - Tecnología Wimax en algunas zonas.
 
@@ -258,4 +260,13 @@ Sí, pero con limitaciones. El hotspot consume los datos de tu plan móvil y la 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y presentación de quejas.

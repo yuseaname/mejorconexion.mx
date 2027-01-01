@@ -23,7 +23,7 @@ El mito más común es que solo importa la velocidad de descarga. Para el trabaj
 
 Para un profesional individual en 2026, se recomienda un mínimo de **50 Mbps de subida**. Si trabajas en diseño gráfico, programación o envías archivos pesados, deberías buscar planes de **100 Mbps a 300 Mbps simétricos**. Esto significa que la velocidad de subida es igual a la de bajada, algo que la fibra óptica moderna ofrece.
 
-Los planes antiguos o ADSL/VDSL ya no son viables. Según datos de la IFT y análisis de mercado de 2026, los planes de fibra óptica han democratizado estas velocidades. Un plan básico de 100 Mbps suele costar entre $600 y $800 MXN mensuales, lo cual es un estándar aceptable para la clase media profesional. Si tienes una familia compartiendo la red, deberías escalar a **500 Mbps o 1 Giga** para evitar la congestión de red cuando alguien más esté viendo Netflix mientras tú tienes una reunión crítica.
+Los planes antiguos o ADSL/VDSL ya no son viables. En 2026, los planes de fibra óptica han democratizado estas velocidades. Un plan básico de 100 Mbps suele costar entre $600 y $800 MXN mensuales (precio de lista orientativo; verifica el vigente), lo cual es un estándar aceptable para la clase media profesional. Si tienes una familia compartiendo la red, deberías escalar a **500 Mbps o 1 Giga** para evitar la congestión de red cuando alguien más esté viendo Netflix mientras tú tienes una reunión crítica.
 
 ### Latencia y estabilidad para videollamadas
 

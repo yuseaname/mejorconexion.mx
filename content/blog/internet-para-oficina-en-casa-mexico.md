@@ -94,6 +94,8 @@ Si usas softphone (VoIP) o sistemas de atención al cliente:
 | Diseño/video/producción | 500 Mbps simétrico | Totalplay | $899/mes | Fibra FTTH | 500 Mbps |
 | Múltiples trabajadores en casa | 500+ Mbps | Totalplay | $899/mes | Fibra FTTH | 500+ Mbps |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### Por qué la velocidad de subida es crítica
 
 La mayoría de planes de internet en México son **asimétricos**: ofrecen mucha velocidad de bajada pero poca de subida. Por ejemplo, un plan de "200 Mbps" puede tener solo 20 Mbps de subida.
@@ -185,3 +187,11 @@ Solo si trabajas con archivos grandes (video 4K, diseño pesado, deployment de c
 {{< faq "¿Puedo usar internet móvil para home office?" >}}
 Sí, pero con limitaciones. El 4G LTE funciona para videollamadas y trabajo ligero, pero tiene más latencia que la fibra. El 5G (donde hay cobertura) es comparable a fibra en velocidad. Para trabajo remoto permanente, fibra en casa es la mejor opción; el móvil sirve como respaldo.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Zoom.** [Requisitos de ancho de banda](https://support.zoom.com/hc/es/article?id=zm_kb&sysparm_article=KB0060748) (consultados en enero de 2027): 600 kbps subida/bajada para videollamada 1:1, 1.2 Mbps para 720p y 3 Mbps para 1080p.
+-   **Microsoft Teams.** [Preparación de la red](https://learn.microsoft.com/en-us/microsoftteams/prepare-network) (consultada en enero de 2027): alrededor de 1.2–1.5 Mbps por usuario para video en HD.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; útil para comprobar lo que recibes frente a lo contratado.
