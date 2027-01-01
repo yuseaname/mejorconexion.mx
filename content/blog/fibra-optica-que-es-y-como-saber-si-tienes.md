@@ -38,7 +38,7 @@ La fibra óptica es un tipo de cable que transmite datos usando **pulsos de luz*
 |---|---|---|---|
 | Medio de transmisión | Luz (láser) | Electricidad | Radiofrecuencia |
 | Velocidad máxima | 1,000+ Mbps | 50-100 Mbps | 100-300 Mbps |
-| Latencia | 5-20 ms | 30-80 ms | 20-60 ms |
+| Latencia | La más baja y estable | Más alta, crece con la distancia a la central | Variable, según la congestión del nodo |
 | Degradación con distancia | Mínima | Alta | Moderada |
 | Interferencia electromagnética | Ninguna | Alta | Moderada |
 | Vida útil | 25+ años | 10-15 años | 15-20 años |
@@ -139,12 +139,14 @@ El cable de fibra es más frágil que el cobre. Si se dobla demasiado o se corta
 | Megacable | Cable/fibra | 200+ Mbps | Mixto | $299/mes |
 | Axtel | Fibra empresarial | 1,000+ Mbps | FTTH | Variable |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para más detalles, lee [planes de Totalplay](/blog/internet-totalplay-planes-precios-2026.html) y [planes de Telmex](/blog/internet-telmex-infinitum-planes-precios-2026.html).
 
 
 ## Futuro de la fibra óptica en México
 
-La fibra óptica seguirá expandiéndose en México. El IFT (Instituto Federal de Telecomunicaciones) tiene objetivos de cobertura que impulsan a los proveedores a llevar fibra a más zonas cada año. Se espera que para 2027-2028, la cobertura de fibra FTTH alcance al 60-70% de los hogares mexicanos, frente al 40-50% actual.
+La fibra óptica seguirá expandiéndose en México. El IFT (Instituto Federal de Telecomunicaciones) tiene objetivos de cobertura que impulsan a los proveedores a llevar fibra a más zonas cada año. Para saber si la fibra ya llegó a tu casa, la única forma fiable es consultar a los proveedores con tu dirección exacta.
 
 ### Tecnologías emergentes
 
@@ -174,3 +176,13 @@ Sí, Totalplay usa fibra óptica FTTH (fibra directa al hogar) en toda su red. E
 {{< faq "¿Qué hago si no tengo fibra óptica en mi zona?" >}}
 Si tu zona no tiene fibra, tus opciones son: 1) cable coaxial de Izzi o Megacable, 2) cobre (VDSL) de Telmex, 3) internet inalámbrico fijo o satelital como Starlink. Para más alternativas, lee [mejor internet rural](/blog/mejor-internet-rural-mexico-2026.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

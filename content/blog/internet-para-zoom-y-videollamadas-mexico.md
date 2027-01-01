@@ -111,7 +111,7 @@ Totalplay usa fibra óptica directa (FTTH), que ofrece la latencia más baja del
 
 ### 1. Conéctate por cable Ethernet
 
-Un cable Ethernet de categoría 5e o superior elimina el 90% de los problemas de videollamadas. Cuesta $80-$150 MXN en cualquier tienda de electrónica y marca la diferencia entre una llamada fluida y una entrecortada.
+Un cable Ethernet de categoría 5e o superior elimina la mayoría de los problemas de videollamadas. Cuesta $80-$150 MXN en cualquier tienda de electrónica y marca la diferencia entre una llamada fluida y una entrecortada.
 
 ### 2. Cierra aplicaciones que consuman ancho de banda
 

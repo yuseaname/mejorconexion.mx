@@ -20,7 +20,7 @@ keywords:
 
 ## Respuesta Rápida
 
-El 80% de los problemas de Wi-Fi en casa se arreglan sin gastar: coloca el router en una zona **central y elevada**, sepárate del microondas, prioriza la banda **5 GHz** para velocidad y deja la **2.4 GHz** para alcance; con eso puedes pasar de 30 Mbps a 150 Mbps en tu celular sin cambiar de plan de $399 MXN.
+La mayoría de los problemas de Wi-Fi en casa se arreglan sin gastar: coloca el router en una zona **central y elevada**, sepárate del microondas, prioriza la banda **5 GHz** para velocidad y deja la **2.4 GHz** para alcance; con eso puedes pasar de 30 Mbps a 150 Mbps en tu celular sin cambiar de plan de $399 MXN.
 
 - Mover el router 3 metros puede duplicar la señal en una recámara.
 - Si aún hay zonas muertas, un repetidor o mesh de $1,500-$2,500 MXN resuelve mejor que contratar más megas.
@@ -52,7 +52,7 @@ Si el de tu proveedor es viejo o básico, un router propio puede mejorar bastant
 [Inicio](/) / [Internet en casa](/internet-en-casa.html) / Mejorar Wi-Fi
 
 
-Si tu internet va lento, antes de llamar a tu proveedor o contratar más megas, checa esto: el 80% de los problemas de internet en casa no son del proveedor — son del Wi-Fi. Una mala ubicación del router, la banda equivocada o un equipo viejo pueden estar matando tu velocidad.
+Si tu internet va lento, antes de llamar a tu proveedor o contratar más megas, checa esto: muchos de los problemas de internet en casa no son del proveedor — son del Wi-Fi. Una mala ubicación del router, la banda equivocada o un equipo viejo pueden estar matando tu velocidad.
 
 
 ## Paso 1: Ubicación del router (lo que más cambia)
@@ -112,6 +112,8 @@ Si después de mover el router y cambiar canal sigues con zonas muertas, necesit
 | Repetidor barato | $150-$300 MXN | Barato | Añade latencia, reduce velocidad a la mitad |
 | Access point (cableado) | $500-$1000 MXN | Mejor rendimiento | Necesitas cable Ethernet al router |
 | Sistema mesh | $1500-$3500 MXN | Cobertura total, sin configuración compleja | Más caro |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 **El mejor consejo:** un access point conectado por cable Ethernet al router principal siempre será mejor que cualquier repetidor. Si puedes tirar un cable, hazlo.
 
@@ -178,4 +180,9 @@ Antes de pagar por más megas o [cambiar de proveedor](/blog/cambiar-de-proveedo
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

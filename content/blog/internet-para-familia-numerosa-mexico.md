@@ -23,6 +23,8 @@ image: "/images/cat-proveedores.webp"
 | 6+ personas | 500+ Mbps | Totalplay 500 Mbps | $699/mes |
 | Familia + home office | 500+ Mbps simétrico | Totalplay 500 simétrico | $699/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 
 ## Cuántos dispositivos soporta cada velocidad
 
@@ -64,3 +66,13 @@ Sí, para la mayoría de familias de 6 personas, 500 Mbps es suficiente para uso
 {{< faq "¿Por qué mi internet de 200 Mbps se siente lento con 5 personas?" >}}
 Probablemente el cuello de botella no es la velocidad sino: 1) El router no maneja bien 15+ dispositivos, 2) El WiFi está saturado por interferencia, 3) Un dispositivo está consumiendo todo el ancho de banda (descargas automáticas). Solución: router Wi-Fi 6, cable Ethernet para equipos críticos, y QoS para priorizar.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

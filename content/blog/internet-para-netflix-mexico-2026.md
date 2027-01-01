@@ -102,7 +102,7 @@ Para más detalle, lee [internet para streaming en México](/internet-en-casa/in
 
 ## Checklist para eliminar el buffering de Netflix
 
-1. **Conecta tu TV por cable Ethernet** si puedes. Un cable de $80 MXN elimina el 90% de los problemas.
+1. **Conecta tu TV por cable Ethernet** si puedes. Un cable de $80 MXN elimina la mayoría de los problemas.
 2. **Mueve el router** a una zona central, sin paredes entre él y la TV.
 3. **Usa banda de 5 GHz** para la TV (no 2.4 GHz).
 4. **Revisa que nadie esté descargando** algo pesado mientras ves Netflix.

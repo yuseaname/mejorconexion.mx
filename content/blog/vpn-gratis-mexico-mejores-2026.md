@@ -218,9 +218,15 @@ Netflix bloquea activamente IPs de VPN conocidas. Las VPN gratis tienen pocas IP
 {{< /faq >}}
 
 {{< faq "¿Una VPN gratis reduce la velocidad del internet?" >}}
-Sí, todas las VPN reducen velocidad porque añaden un salto extra y cifrado. Las VPN gratis reducen más (10-50% de tu velocidad) que las pagadas (5-15%). Si tienes 100 Mbps y usas ProtonVPN Free, probablemente obtengas 40-70 Mbps. Para navegación es suficiente, para 4K streaming puede no serlo.
+Sí, todas las VPN reducen velocidad porque añaden un salto extra y cifrado. Las VPN gratis suelen reducir mucho más tu velocidad que las de pago. Si tienes 100 Mbps y usas ProtonVPN Free, probablemente obtengas 40-70 Mbps. Para navegación es suficiente, para 4K streaming puede no serlo.
 {{< /faq >}}
 
 {{< faq "¿Puedo usar VPN gratis para descargar torrents?" >}}
 La mayoría de VPN gratis no permite P2P/torrent. Windscribe lo permite en algunos servidores pero con límite de 10 GB. PrivadoVPN lo permite. Para descargas P2P serias, necesitas una VPN pagada: Surfshark ($150 MXN/mes) o NordVPN ($180 MXN/mes) son excelentes opciones con P2P optimizado.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

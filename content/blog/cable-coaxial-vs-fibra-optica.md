@@ -136,8 +136,10 @@ En la comparativa entre **cable coaxial vs fibra óptica**, la tecnología de fi
 |---|---|---|
 | Velocidad máxima | Hasta 1000 Mbps | 100-500 Mbps |
 | Velocidad de subida | Simétrica, igual que la descarga | Mucho menor que la bajada |
-| Latencia típica | 5-15 ms | 18-40 ms en horas pico |
+| Latencia típica | La más baja y estable | Más alta y variable en horas pico |
 | Precio desde | $599-$899 por mes | $399 por mes |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Si quieres comparar proveedores completos antes de decidir, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
@@ -159,3 +161,12 @@ Si vives donde solo llega cable coaxial y tu uso es básico, no te compliques: e
 Para home office y videollamadas necesitas buena velocidad de subida, y ahí el cable coaxial se queda corto: tu imagen puede congelarse. La fibra óptica te garantiza una comunicación fluida y profesional por su velocidad simétrica.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

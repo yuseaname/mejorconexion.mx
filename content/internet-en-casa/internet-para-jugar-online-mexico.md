@@ -39,7 +39,7 @@ No hay respuesta universal. La fibra de Totalplay suele tener buena latencia en 
 {{< /faq >}}
 
 {{< faq "¿Sirve un repetidor Wi-Fi para gaming?" >}}
-No. Los repetidores añaden latencia y arruinan partidas competitivas. Mejor tira un cable Ethernet o usa un adaptador Powerline. El cable Ethernet elimina el 90% de los problemas de conexión.
+No. Los repetidores añaden latencia y arruinan partidas competitivas. Mejor tira un cable Ethernet o usa un adaptador Powerline. El cable Ethernet resuelve la mayoría de los problemas de conexión.
 {{< /faq >}}
 
 {{< faq "¿Cómo reduzco el ping?" >}}
@@ -81,9 +81,9 @@ Puede funcionar, pero la latencia suele ser mayor y más variable que con fibra.
 
 ### Wi-Fi vs Ethernet
 
-**Siempre que sea posible, conecta tu consola o PC por cable Ethernet.** El Wi-Fi añade latencia y jitter, incluso si la señal es buena. Un cable Ethernet de $80 MXN elimina el 90% de los problemas de conexión para gaming.
+**Siempre que sea posible, conecta tu consola o PC por cable Ethernet.** El Wi-Fi añade latencia y jitter, incluso si la señal es buena. Un cable Ethernet barato resuelve la mayoría de los problemas de conexión para gaming.
 
-| Conexión | Latencia típica | Estabilidad |
+| Conexión | Latencia típica (orientativa) | Estabilidad |
 |---|---:|---|
 | Ethernet (cable) | 5-20 ms | Excelente |
 | Wi-Fi 5 GHz (cerca) | 15-40 ms | Buena |
@@ -98,12 +98,14 @@ Para entender por qué el Wi-Fi afecta tanto, lee [cómo mejorar tu Wi-Fi](/inte
 
 ## Proveedores y gaming: qué esperar en México
 
-| Proveedor | Tecnología común | Latencia típica a servidores MX | Latencia a servidores EU |
-|---|---|---:|---:|
-| Totalplay | Fibra | 10-30 ms | 40-80 ms |
-| Telmex (Infinitum) | Fibra/cobre | 15-40 ms | 50-100 ms |
-| Izzi | Cable/fibra | 20-50 ms | 60-120 ms |
-| Megacable | Cable/fibra | 25-60 ms | 70-130 ms |
+| Proveedor | Tecnología común | Latencia a servidores en México | Latencia a servidores en EU |
+|---|---|---|---|
+| Totalplay | Fibra | Baja | Media |
+| Telmex (Infinitum) | Fibra o cobre | Baja en fibra, más alta en cobre | Media |
+| Izzi | Cable o fibra | Media | Media-alta |
+| Megacable | Cable o fibra | Media | Media-alta |
+
+Calificación cualitativa por tecnología, no mediciones propias: la latencia real se mide en tu conexión con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/).
 
 Estos son rangos generales. La latencia real depende de tu ubicación, el servidor del juego y la ruta de red. La disponibilidad varía por zona — verifica cobertura directamente en el sitio oficial del proveedor.
 
@@ -178,4 +180,9 @@ El mejor internet para gaming en México es la fibra óptica instalada en tu dir
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

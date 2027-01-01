@@ -105,6 +105,8 @@ La mayoría de proveedores en México entregan un aparato que hace ambas cosas (
 | Separados (módem del operador + router propio) | Mejor Wi-Fi, más puertos, QoS, control parental | Más aparatos, configuración adicional | $1,200-$3,500 MXN (router) |
 | Módem + router + punto de acceso | Máxima cobertura y rendimiento | Complejo, más caro | $3,500-$7,000 MXN |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### ¿Cuándo conviene comprar un router propio?
 
 - Tienes un plan de **200 Mbps o más** y el combo no maneja bien la carga.
@@ -191,4 +193,9 @@ Para más sobre esto, lee [cómo configurar tu router](/blog/como-configurar-rou
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

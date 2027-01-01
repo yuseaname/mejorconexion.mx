@@ -22,13 +22,15 @@ image: "/images/cat-proveedores.webp"
 
 | App | Consumo por hora | 10 horas/semana | Mensual |
 |-----|-----------------|-----------------|---------|
-| Spotify (música) | 0.5-1 GB | 5-10 GB | 20-40 GB |
+| Spotify (música) | 40-150 MB (según calidad: 96-320 kbps) | 0.4-1.5 GB | 2-6 GB |
 | YouTube HD | 1-3 GB | 10-30 GB | 40-120 GB |
 | TikTok | 0.7-1 GB | 7-10 GB | 28-40 GB |
 | Netflix HD | 3 GB | 30 GB | 120 GB |
 | Netflix 4K | 7 GB | 70 GB | 280 GB |
+
+*Spotify: calculado a partir de los bitrate oficiales (96, 160 y 320 kbps ≈ 43, 72 y 144 MB por hora). Netflix: cifras publicadas por Netflix (hasta 3 GB/h en HD y 7 GB/h en 4K). TikTok y YouTube: estimaciones, cada plataforma no publica una tabla por hora. Precios de planes: de lista, consulta el vigente.*
 | Zoom/Meet | 1-1.5 GB | 10-15 GB | 40-60 GB |
-| Instagram | 0.5-1 GB | 5-10 GB | 20-40 GB |
+| Instagram | 0.5-1 GB (estimado) | 5-10 GB | 20-40 GB |
 | Disney+ 4K | 7 GB | 70 GB | 280 GB |
 
 Saber cuánto consume cada aplicación te ayuda a elegir el plan de internet adecuado, evitar quedarte sin datos móviles y optimizar tu consumo. Esta guía tiene tablas detalladas del consumo real de cada app popular en México, con ejemplos prácticos para que calcules tu propio consumo mensual.
@@ -73,12 +75,12 @@ Saber cuánto consume cada aplicación te ayuda a elegir el plan de internet ade
 | App / Actividad | Consumo por hora | Consumo mensual (2h/día) |
 |-----------------|-----------------|------------------------|
 | TikTok (scroll) | 0.7-1 GB | ~42-60 GB |
-| Instagram (feed + stories) | 0.5-1 GB | ~30-60 GB |
+| Instagram (feed + stories) | 0.5-1 GB (estimado) | ~30-60 GB |
 | Instagram Reels | 0.8-1.2 GB | ~48-72 GB |
-| Facebook (feed + video) | 0.5-1 GB | ~30-60 GB |
+| Facebook (feed + video) | 0.5-1 GB (estimado) | ~30-60 GB |
 | X/Twitter (feed) | 0.3-0.8 GB | ~18-48 GB |
 | WhatsApp (texto) | 0.01 GB (10 MB) | ~0.6 GB |
-| WhatsApp (videollamada) | 0.5-1 GB | ~30-60 GB |
+| WhatsApp (videollamada) | 0.5-1 GB (estimado) | ~30-60 GB |
 | Zoom/Meet (videollamada 1:1) | 1-1.5 GB | ~60-90 GB |
 | Zoom/Meet (HD grupal) | 1.5-2.5 GB | ~90-150 GB |
 
@@ -195,6 +197,8 @@ Conéctate al WiFi del trabajo, café, escuela o casa de amigos. Cada hora en Wi
 | 600-1000 GB | 300-500 Mbps | $599-$899 |
 | 1000+ GB | 500+ Mbps | $899+ |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 **Nota**: Como los planes residenciales son ilimitados, el consumo mensual en GB no es un problema. Lo que importa es la **velocidad** necesaria para soportar todo ese consumo simultáneo. Si tu familia consume 500 GB/mes, necesitas un plan de al menos 200 Mbps para que todo funcione bien al mismo tiempo.
 
 ## Datos clave del mercado de internet en México 2026
@@ -234,3 +238,11 @@ No, en general. YouTube 1080p consume 1.5 GB/hora vs Netflix HD 3 GB/hora. Pero 
 {{< faq "¿Cómo sé qué está consumiendo mis datos móviles?" >}}
 En iOS: Ajustes > Datos móviles > Te muestra el consumo por app. En Android: Ajustes > Redes e internet > Uso de datos > Te muestra por app. Revisa al final del mes para ver qué apps consumen más. Generalmente, TikTok, Instagram, YouTube y Netflix son los mayores consumidores en datos móviles.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Spotify.** [Calidad de audio](https://support.spotify.com/es/article/quality-settings): bitrate por calidad (96, 160 y 320 kbps); el consumo por hora se calcula a partir de ellos.
+-   **Netflix.** [Centro de ayuda](https://help.netflix.com/es/node/306): velocidades recomendadas y consumo de datos por hora.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

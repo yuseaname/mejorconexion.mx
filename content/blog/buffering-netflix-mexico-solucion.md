@@ -21,7 +21,7 @@ keywords:
 **El buffering constante en Netflix, Disney+ y Prime Video en México se debe a: velocidad insuficiente o inestable (menos de 25 Mbps para 4K), WiFi saturado o con interferencia, Smart TV con apps desactualizadas, o congestionamiento del proveedor en horario pico. La solución definitiva: conecta tu Smart TV o dispositivo de streaming por cable Ethernet, asegúrate de tener al menos 25 Mbps libres durante el streaming, cierra descargas en segundo plano y actualiza la app de Netflix/Disney+/Prime. Si el problema es del proveedor (buffering solo en la noche), considera cambiar de proveedor o usar el plan de datos móviles 5G como respaldo.**
 
 - **Netflix 4K necesita 25 Mbps estables; HD 1080p necesita 5-10 Mbps. Si tu plan es menor, ahí está el problema.**
-- **Cable Ethernet al Smart TV/Chromecast elimina el 90% del buffering.**
+- **Cable Ethernet al Smart TV/Chromecast elimina la mayoría del buffering.**
 - **Si solo buffering en la noche (7-11 PM), es congestión del proveedor.**
 
 Relacionado: [streaming sin cortes](/blog/streaming-sin-cortes-mexico.html) y [por qué se cae el WiFi](/blog/por-que-se-cae-wifi-casa-mexico.html).

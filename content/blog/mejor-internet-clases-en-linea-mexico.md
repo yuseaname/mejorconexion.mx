@@ -128,7 +128,7 @@ Para emergencias sí, pero el hotspot consume datos rápido y la latencia puede 
 
 ### ¿Cable o WiFi para clases?
 
-Siempre cable Ethernet si puedes. Un adaptador USB-Ethernet cuesta $100-$200 MXN y elimina el 90% de los cortes.
+Siempre cable Ethernet si puedes. Un adaptador USB-Ethernet cuesta $100-$200 MXN y elimina la mayoría de los cortes.
 
 Para más sobre esto, lee [cómo mejorar el Wi-Fi en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html).
 

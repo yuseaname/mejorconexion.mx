@@ -16,9 +16,9 @@ type: "pillar"
 
 ## Respuesta Rápida
 
-**En México 2026, los mejores planes móviles van de $199 a $499 MXN/mes con 15-40 GB. Telcel lidera cobertura (95%+), AT&T ofrece más datos por el mismo precio en ciudades, y Movistar destaca en prepago. El 5G está disponible en CDMX, Monterrey y Guadalajara con Telcel y AT&T. La eSIM ya es estándar en la mayoría de teléfonos nuevos.**
+**En México 2026, los mejores planes móviles van de $199 a $499 MXN/mes con 15-40 GB. Telcel lidera cobertura (86.6% de 4G garantizada a nivel nacional, CRT 2T 2026), AT&T ofrece más datos por el mismo precio en ciudades, y Movistar destaca en prepago. El 5G está disponible en CDMX, Monterrey y Guadalajara con Telcel y AT&T. La eSIM ya es estándar en la mayoría de teléfonos nuevos.**
 
-- **Mejor cobertura**: Telcel (95%+ nacional)
+- **Mejor cobertura**: Telcel (86.6% de 4G garantizada a nivel nacional, CRT 2T 2026)
 - **Mejor precio/GB**: Movistar prepago
 - **Mejor 5G**: AT&T y Telcel
 - **GB promedio necesario**: 15-30 GB/mes para uso moderado
@@ -28,12 +28,14 @@ type: "pillar"
 
 | Característica | Telcel | AT&T | Movistar |
 |---------------|--------|------|----------|
-| Cobertura nacional | 95%+ | 80% | 75% |
+| Cobertura 4G garantizada (CRT 2T 2026) | 86.6% | 69.2% | 68.2% |
 | 5G disponible | CDMX, MTY, GDL | CDMX, MTY, GDL | Limitado |
 | Plan básico (15 GB) | $299/mes | $249/mes | $199/mes |
 | Plan premium (ilimitado) | $599/mes | $549/mes | $499/mes |
 | Roaming internacional | 77 países (premium) | 77 países | Limitado |
 | eSIM | Sí | Sí | Sí |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Para comparar en detalle, lee [Telcel vs AT&T vs Movistar](/planes-moviles/telcel-vs-att-vs-movistar.html).
 
@@ -83,3 +85,12 @@ Sí, si vives en CDMX, Monterrey o Guadalajara donde hay cobertura real 5G. El 5
 {{< faq "¿Prepago o pospago?" >}}
 Prepago si usas menos de 10 GB/mes y quieres control. Pospago si usas más de 15 GB/mes, necesitas financiamiento de equipo, o quieres roaming internacional. Ver [planes prepago](/planes-moviles/mejores-planes-prepago-mexico.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)): base de las cifras de cobertura 4G garantizada.
+-   **Telcel** — [planes pospago](https://www.telcel.com/personas/planes-de-renta) oficiales (precio vigente y cobertura).
+-   **AT&T** — [planes pospago](https://www.att.com.mx/planes/pospago/) oficiales (precio vigente y cobertura).
+-   **Movistar** — [planes pospago](https://www.movistar.com.mx/planes/) oficiales (precio vigente y cobertura).

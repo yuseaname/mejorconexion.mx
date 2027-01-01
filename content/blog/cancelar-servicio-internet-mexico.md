@@ -1,7 +1,7 @@
 ---
 title: "Guía Definitiva para Cancelar Servicio de Internet en México: Evita Complicaciones y Cargos Innecesarios"
 slug: "cancelar-servicio-internet-mexico"
-description: "Puedes cancelar tu servicio de internet en México en cualquier momento, pero si firmas contrato de 12 o 24 meses tendrás penalización de 20-80% del pl…"
+description: "Puedes cancelar tu servicio de internet en México en cualquier momento; con contrato de permanencia aplica una penalización según sus condiciones. Pasos, plazos y cómo evitar cargos."
 date: 2026-05-30
 author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
@@ -20,12 +20,12 @@ keywords:
 
 ## Respuesta Rápida
 
-**Puedes cancelar tu servicio de internet en México en cualquier momento, pero si firmas contrato de 12 o 24 meses tendrás penalización de 20-80% del plan mensual; el trámite se hace por teléfono o sucursal y tarda 5-10 días hábiles.**
+**Puedes cancelar tu servicio de internet en México en cualquier momento, pero si firmas contrato de 12 o 24 meses tendrás una penalización que depende de las condiciones de permanencia de tu contrato; el trámite se hace por teléfono o sucursal y tarda 5-10 días hábiles.**
 
 - **Penalización típica**: $599-$3,500 si sales antes del plazo mínimo
 - **Acción**: llama a cancelar, te mandan folio y luego devuelves el modem en sucursal
 
-Para más detalle, consulta [/blog/c%C3%B3mo-quejarse-profeco-internet-lento-2026/](/blog/como-quejarse-profeco-internet-lento-2026.html).
+Para más detalle, consulta [cómo quejarse ante PROFECO por internet lento](/blog/como-quejarse-profeco-internet-lento-2026.html).
 
 Si estás leyendo esto, es muy probable que estés experimentando frustración con tu conexión actual, ya sea por intermitencias, velocidades que no se cumplen o un aumento injustificado en tu factura mensual. Saber cómo **cancelar servicio internet México** de manera efectiva es una habilidad esencial para cualquier dueño de casa que busque optimizar sus gastos y asegurar una conectividad de calidad.
 
@@ -186,3 +186,9 @@ No. En México el derecho a cancelar un servicio es absoluto si ya cumpliste tus
 Los agentes están entrenados para retenerte con descuentos y doble de megas. Si tu decisión es firme, usa un guion corto: "Agradezco la oferta, pero mi decisión es definitiva por motivos personales. No me interesa ningún descuento, solo el folio de mi trámite". No entres en regateo.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor al cancelar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

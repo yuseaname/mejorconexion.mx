@@ -62,6 +62,8 @@ El internet sin contrato te da flexibilidad: cancelas cuando quieras sin penaliz
 | Planes de carrier con hotspot | $150-$300 MXN/mes | Variable | Uso ligero |
 | Satelital prepago | $500-$900 MXN/mes | 5-25 Mbps | Zona muy remota |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Los precios cambian constantemente — consulta la tarifa vigente directamente en los sitios oficiales de los proveedores.
 
 Algunos proveedores grandes ofrecen planes "sin plazo forzoso" que técnicamente no te amarran, pero incluyen promociones que se pierden si cancelas antes de ciertos meses. Lee bien la letra pequeña.
@@ -147,3 +149,13 @@ Para comparar con planes tradicionales, checa [mejores planes de internet en Mé
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor al cancelar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

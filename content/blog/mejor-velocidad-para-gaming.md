@@ -333,4 +333,6 @@ Causas reales y soluciones prácticas.
 ### [Wi‑Fi vs Ethernet](/blog/wifi-vs-ethernet-para-jugar.html) {#wifi-vs-ethernet-para-jugar}
 Cuándo conviene cada uno.
 
+## Fuentes
 
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

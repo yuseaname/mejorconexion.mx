@@ -109,7 +109,7 @@ El punto clave: cualquier plan de 100 Mbps o más basta para streaming en una pa
 
 ## Checklist para eliminar el buffering
 
-1. Conecta tu TV o consola por cable Ethernet si puedes. Un cable de $80 MXN elimina el 90% de los problemas de Wi-Fi.
+1. Conecta tu TV o consola por cable Ethernet si puedes. Un cable de $80 MXN elimina la mayoría de los problemas de Wi-Fi.
 2. Si usas Wi-Fi, mueve el router a una zona central, sin paredes gruesas entre él y la TV.
 3. Usa la banda de 5 GHz para streaming. La de 2.4 GHz llega más lejos pero va más lenta.
 4. Revisa que nadie esté descargando algo pesado mientras ves Netflix.

@@ -209,7 +209,7 @@ Conexión con la misma velocidad de subida y bajada. Característica de la fibra
 ## T
 
 ### Telcel
-Operador móvil líder en México con 95%+ de cobertura nacional. Ver [planes Telcel](/planes-moviles/mejores-planes-mexico.html).
+Operador móvil líder en México, con la mayor cobertura 4G garantizada entre las redes comerciales (86.6%, CRT 2T 2026). Ver [planes Telcel](/planes-moviles/mejores-planes-mexico.html).
 
 ### Telmex / Infinitum
 Proveedor de internet residencial más grande de México por cobertura. Empresa de Grupo Carso (Carlos Slim). Ver [Telmex Infinitum](/blog/telmex-infinitum-todo-lo-que-necesitas-saber.html).

@@ -62,13 +62,13 @@ Los routers básicos de proveedor (Telmex, Izzi, Totalplay) están diseñados pa
 
 ## Síntomas de router saturado
 
-| Síntoma | Probabilidad de router saturado |
-|---------|--------------------------------|
-| Internet lento que mejora al reiniciar | 90% |
-| Dispositivos no conectan aunque haya señal | 80% |
-| Páginas cargan a medias o timeout | 70% |
-| Netflix/buffering pero por cable va bien | 60% |
-| Ping alto solo en horario pico | 40% (puede ser proveedor) |
+| Síntoma | Qué suele indicar |
+|---------|----------------|
+| Internet lento que mejora al reiniciar | Router saturado (muy probable) |
+| Dispositivos no conectan aunque haya señal | Router saturado o interferencia (probable) |
+| Páginas cargan a medias o timeout | Router saturado o canal Wi-Fi cargado (posible) |
+| Netflix/buffering pero por cable va bien | Más bien el Wi-Fi, no el router |
+| Ping alto solo en horario pico | Más bien el proveedor o la congestión del nodo |
 | Dispositivos "olvidan" la contraseña WiFi | 30% (puede ser WiFi) |
 
 ## Cómo reiniciar el router correctamente
@@ -117,7 +117,7 @@ Si tu router no tiene esta función (común en routers básicos), puedes usar un
 
 ### Solución 1: Comprar un router propio
 
-Los routers de los proveedores mexicanos son equipos económicos (cuestan al proveedor $500-$1,000 MXN) con procesadores básicos. Comprar tu propio router de $2,000-$4,000 MXN elimina el 90% de los problemas de saturación.
+Los routers que incluyen los proveedores mexicanos suelen ser equipos básicos con procesadores modestos. Comprar tu propio router (rangos de precio orientativos: $2,000-$4,000 MXN) resuelve la mayoría de los problemas de saturación.
 
 Lee nuestra [guía de routers Wi-Fi 6](/blog/mejores-routers-wifi-6-mexico-2026.html).
 
@@ -190,3 +190,10 @@ Sí. Un UPS de 600 VA ($800-$1,200 MXN) no solo mantiene el router encendido dur
 {{< faq "¿Debo comprar mi propio router o usar el del proveedor?" >}}
 Comprar tu propio router es casi siempre mejor. Los routers de los proveedores son gama baja con poca capacidad. Un router Wi-Fi 6 de $2,000-$4,000 MXN (como el TP-Link Archer AX21 o AX5400) maneja 25+ dispositivos sin saturarse y no necesitas reiniciar casi nunca.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

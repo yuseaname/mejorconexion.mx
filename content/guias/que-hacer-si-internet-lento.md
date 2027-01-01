@@ -51,7 +51,7 @@ Prueba en 2-3 dispositivos distintos. Si solo uno va lento, el problema es ese e
 [Inicio](/) / [Guías](/guias.html) / Internet lento
 
 
-Tu internet está lento y no sabes por qué. Antes de llamar a tu proveedor y quejarte, recorre esta lista. El 80% de las veces el problema lo puedes resolver tú mismo en 10 minutos.
+Tu internet está lento y no sabes por qué. Antes de llamar a tu proveedor y quejarte, recorre esta lista. Muchas veces el problema lo puedes resolver tú mismo en 10 minutos.
 
 
 ## Paso 1: Reiniciar el router (no solo apagar)

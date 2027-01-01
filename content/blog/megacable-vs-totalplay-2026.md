@@ -164,7 +164,7 @@ Megacable gana en precio en ese caso: su plan básico arranca en $399 MXN/mes co
 {{< /faq >}}
 
 {{< faq "¿Por qué Totalplay es mejor para streaming y gaming?" >}}
-Totalplay usa fibra óptica real FTTH con ping bajo y 95%+ de velocidad en horas valle, ideal para juegos online. Megacable con cable HFC baja a 60% en horario pico y comparte el nodo con tus vecinos, lo que afecta partidas y video en 4K.
+Totalplay usa fibra óptica real FTTH con ping bajo y estable, ideal para juegos online. Megacable con cable HFC comparte el nodo con tus vecinos y puede bajar en horario pico, lo que afecta partidas y video en 4K.
 {{< /faq >}}
 
 {{< faq "¿Cuál tiene mejor cobertura en 2026?" >}}

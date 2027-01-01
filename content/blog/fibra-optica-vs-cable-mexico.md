@@ -54,9 +54,11 @@ La comparación útil entre fibra óptica y cable no es "qué se ve más rápido
 | Aspecto | Fibra óptica | Cable coaxial |
 |---|---|---|
 | Ejemplo de plan | Totalplay 300 Mbps = $599/mes | Izzi 200 Mbps = $449/mes |
-| Latencia típica | 5-10 ms | 20-35 ms |
+| Latencia típica | La más baja y estable | Algo más alta y variable en horas pico |
 | Rango de precio | $599-$899 | $399-$599 |
 | Estabilidad en horas pico | Alta | Media, varía de 7 a 11 pm |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Si quieres ver cuál rinde mejor para tu uso, compara los planes en nuestra [guía de proveedores](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html).
 
@@ -354,4 +356,12 @@ Pregunta al proveedor y verifica con vecinos. La cobertura puede variar de una c
 
 Es probable saturación local. Haz pruebas en horario pico y evalúa cambio de tecnología.
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

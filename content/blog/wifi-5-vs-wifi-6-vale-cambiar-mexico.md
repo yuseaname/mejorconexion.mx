@@ -1,7 +1,7 @@
 ---
 title: "WiFi 5 vs WiFi 6: ¿vale la pena cambiar de router? (2026)"
 slug: "wifi-5-vs-wifi-6-vale-cambiar-mexico"
-description: "Wi-Fi 6 vale la pena en México 2026 si tienes más de 10 dispositivos conectados o casa grande. Rinde 30-40% más que Wi-Fi 5 con muchos usuarios simult…"
+description: "Wi-Fi 6 vale la pena en México 2026 si tienes más de 10 dispositivos conectados o casa grande. Rinde bastante mejor que Wi-Fi 5 con muchos usuarios simult…"
 date: 2026-08-09
 author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
@@ -20,7 +20,7 @@ keywords:
 
 ## Respuesta Rápida
 
-**Wi-Fi 6 vale la pena en México 2026 si tienes más de 10 dispositivos conectados o casa grande. Rinde 30-40% más que Wi-Fi 5 con muchos usuarios simultáneos. Un router Wi-Fi 6 decente cuesta entre $1,200 y $2,500 MXN; si tu router tiene más de 4 años, el cambio se nota. Para 5 dispositivos o menos, Wi-Fi 5 sigue bien.**
+**Wi-Fi 6 vale la pena en México 2026 si tienes más de 10 dispositivos conectados o casa grande. Rinde bastante mejor que Wi-Fi 5 con muchos usuarios simultáneos. Un router Wi-Fi 6 decente cuesta entre $1,200 y $2,500 MXN; si tu router tiene más de 4 años, el cambio se nota. Para 5 dispositivos o menos, Wi-Fi 5 sigue bien.**
 
 - **Wi-Fi 6 ofrece OFDMA y MU-MIMO, que reducen latencia cuando hay 10+ dispositivos conectados.**
 - **Si tienes más de 8 dispositivos y router de antes de 2022, compra un Wi-Fi 6 con 4 antenas (~$1,500 MXN).**
@@ -63,6 +63,8 @@ WiFi 6 es la última generación de tecnología inalámbrica. Pero cambiar de ro
 | Alcance | Similar | Similar (mejor manejo en bordes) |
 | Precio de router | $500-$1,000 MXN | $800-$2,000 MXN |
 | Tu celular lo soporta | Si es 2019+ | Si es 2020+ (la mayoría) |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 La diferencia más grande no es velocidad bruta sino **manejo de múltiples dispositivos**. WiFi 6 gestiona mejor 15-30 dispositivos simultáneos sin degradación.
 
@@ -137,4 +139,9 @@ Para comparar con mesh, revisa [WiFi mesh: ¿vale la pena?](/internet-en-casa/wi
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -18,7 +18,7 @@ image: "/images/internet-tiktok-redes-sociales-mexico.webp"
 
 ## Respuesta Rápida
 
-**Para usar TikTok, Instagram, Facebook y X sin problemas necesitas mínimo 10 Mbps de bajada, aunque lo recomendado para un hogar con varios dispositivos es un plan de 50-100 Mbps. TikTok consume entre 70-800 MB por hora según la calidad del video; Instagram unos 100-500 MB/hora; un plan de 100 Mbps como Telmex ($399/mes) o Megacable ($299/mes) es suficiente para una familia activa en redes sociales.**
+**Para usar TikTok, Instagram, Facebook y X sin problemas necesitas mínimo 10 Mbps de bajada, aunque lo recomendado para un hogar con varios dispositivos es un plan de 50-100 Mbps. El consumo de TikTok e Instagram varía muchísimo con la calidad del video y el tiempo en pantalla: una hora de video en alta calidad puede consumir desde decenas de MB hasta varios cientos de MB; un plan de 100 Mbps como Telmex ($399/mes) o Megacable ($299/mes) es suficiente para una familia activa en redes sociales.**
 
 - **TikTok (calidad estándar):** ~200-500 MB/hora
 - **Instagram (Reels + Stories):** ~300 MB/hora
@@ -102,6 +102,8 @@ Si tu plan de datos móviles es lento o estás en zona de cobertura marginal, Ti
 | Familia de 3-4, uso intensivo | 200 Mbps | $449/mes | Izzi |
 | Familia grande, multi-dispositivo | 300 Mbps | $599/mes | Totalplay |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### Por qué Megacable es la opción económica
 
 Si tu uso principal son redes sociales y no necesitas streaming 4K ni gaming, Megacable con 100 Mbps a $299/mes es la opción más barata del mercado. Para comparar, lee [Megacable vs Telmex](/blog/megacable-vs-telmex-comparativa-directa-2026.html).
@@ -158,3 +160,13 @@ Las causas más comunes son: 1) señal de datos móviles débil (menos de 3 barr
 {{< faq "¿Qué red social consume más datos?" >}}
 YouTube en HD es la que más consume (hasta 700 MB/hora), seguida de TikTok en calidad alta (500-800 MB/hora) e Instagram Reels (300 MB/hora). Las apps de mensajería como WhatsApp y Telegram consumen mucho menos (100 MB/hora o menos).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).

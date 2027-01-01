@@ -81,7 +81,7 @@ Tu plan tiene 100 Mbps de descarga pero ¿cuántos de subida? Si son solo 1-2 Mb
 
 El Wi-Fi añade latencia y jitter. Tu video llega entrecortado aunque la velocidad sea suficiente.
 
-**Solución:** conecta tu computadora por cable Ethernet al router. Un cable de $80 MXN elimina el 90% de los cortes.
+**Solución:** conecta tu computadora por cable Ethernet al router. Un cable de $80 MXN elimina la mayoría de los cortes.
 
 ### Alguien descargando algo
 

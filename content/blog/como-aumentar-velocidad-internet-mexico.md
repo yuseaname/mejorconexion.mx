@@ -1,7 +1,7 @@
 ---
 title: "Cómo aumentar la velocidad de tu internet en México: 10 trucos reales"
 slug: "como-aumentar-velocidad-internet-mexico"
-description: "Conectar por cable Ethernet Cat 6, cambiar el router a 5 GHz y configurar QoS te devuelve 30-80% de velocidad perdida; en planes de 100-200 Mbps Infin…"
+description: "Conectar por cable Ethernet Cat 6, cambiar el router a 5 GHz y configurar QoS te recupera buena parte de la velocidad perdida; en planes de 100-200 Mbps Infin…"
 date: 2026-08-09
 author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
@@ -20,9 +20,9 @@ keywords:
 
 ## Respuesta Rápida
 
-**Conectar por cable Ethernet Cat 6, cambiar el router a 5 GHz y configurar QoS te devuelve 30-80% de velocidad perdida; en planes de 100-200 Mbps Infinitum/$299-$499 puedes pasar de 25 Mbps WiFi a 90+ Mbps reales sin pagar más.**
+**Conectar por cable Ethernet Cat 6, cambiar el router a 5 GHz y configurar QoS te recupera buena parte de la velocidad perdida; en un plan de 100-200 Mbps, lo que se pierde por Wi-Fi mal optimizado suele recuperarse en gran parte por cable, sin pagar más.**
 
-- **Truco #1 con impacto medible**: cable Ethernet = +50% de velocidad estable
+- **Truco #1 con impacto medible**: cable Ethernet = la mejora más fiable de velocidad estable
 - **Acción**: reinicia el router cada 30 días y borra dispositivos que no uses
 
 Para más detalle, consulta [/blog/como-mejorar-wifi-en-casa-guia-2026/](/blog/como-mejorar-wifi-en-casa-guia-2026.html).
@@ -50,12 +50,12 @@ Según la guía, entre 30 y 80 por ciento de la velocidad que estás perdiendo p
 [Inicio](/) / [Blog](/blog.html) / Aumentar velocidad internet
 
 
-Aumentar la velocidad de tu internet no siempre requiere cambiar de plan o proveedor. El 80% de las veces, los trucos que más impactan son gratuitos: mover el router, cambiar el canal WiFi, conectar por cable y configurar QoS. Aquí están los 10 trucos que de verdad funcionan, ordenados por impacto.
+Aumentar la velocidad de tu internet no siempre requiere cambiar de plan o proveedor. Muchas veces, los trucos que más impactan son gratuitos: mover el router, cambiar el canal WiFi, conectar por cable y configurar QoS. Aquí están los 10 trucos que de verdad funcionan, ordenados por impacto.
 
 
 ## 1. Conecta por cable Ethernet (el que más cambia)
 
-Un cable Ethernet de $80 MXN elimina el 90% de los problemas de velocidad. Si tu TV, consola o computadora están cerca del router, conéctalas por cable. El WiFi siempre es más lento y menos estable que el cable.
+Un cable Ethernet barato resuelve la mayoría de los problemas de velocidad. Si tu TV, consola o computadora están cerca del router, conéctalas por cable. El WiFi siempre es más lento y menos estable que el cable.
 
 **Impacto:** enorme. La diferencia puede ser de 50 Mbps (WiFi) a 200 Mbps (cable) con el mismo plan.
 
@@ -164,6 +164,8 @@ Para elegir uno, lee [mejor router WiFi para casa](/internet-en-casa/mejor-route
 | Reducir dispositivos | Medio | $0 | 5 min |
 | Router nuevo | Medio-alto | $800+ MXN | 30 min |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Empieza por los gratuitos. Si después de todo sigues lento, mide por cable. Si por cable también va mal, es momento de hablar con tu proveedor o cambiar. Lee [qué hacer si tu internet está lento](/guias/que-hacer-si-internet-lento.html).
 
 
@@ -176,4 +178,9 @@ Empieza por los gratuitos. Si después de todo sigues lento, mide por cable. Si 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **Telmex / Infinitum.** [Planes](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).

@@ -25,7 +25,7 @@ image: "/images/cat-precios.webp"
 
 Para más detalle, consulta [/blog/cuanto-cuesta-internet-en-mexico-2026/](/blog/cuanto-cuesta-internet-en-mexico-2026.html).
 
-*Por el equipo editorial de MejorConexión.mx · Datos recopilados el 14 de marzo de 2026*  
+*Por Edgar Rangel, editor de MejorConexión.mx · Precios consultados en marzo de 2026*  
 *Metodología: Precios verificados en sitios oficiales de cada proveedor, datos de quejas de PROFECO (2025-2026) y reportes de usuarios en foros y redes sociales. Comparador IFT consultado como referencia adicional.*
 
 Si estás buscando **internet barato en México**, no estás solo. En marzo de 2026, el costo de la conectividad sigue siendo uno de los principales dolores de cabeza para los hogares y negocios mexicanos. Vivimos en una época donde el trabajo remoto, el estudio en línea y el entretenimiento digital dependen 100% de una conexión estable, pero las tarifas pueden parecer un castigo económico si no sabes dónde mirar.

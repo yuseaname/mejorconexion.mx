@@ -39,7 +39,7 @@ Porque Netflix y otras plataformas ajustan la calidad según el ancho de banda d
 {{< /faq >}}
 
 {{< faq "¿Vale la pena comprar un adaptador Ethernet para el Fire TV Stick?" >}}
-Mucho. Un cable Ethernet de $80-$150 MXN elimina el 90% de los problemas de buffering, según la guía. Un adaptador para Fire TV cuesta $150-$250 MXN en Mercado Libre. Es la solución más barata y efectiva si tu TV está lejos del router o la casa es grande.
+Mucho. Un cable Ethernet de $80-$150 MXN elimina la mayoría de los problemas de buffering, según la guía. Un adaptador para Fire TV cuesta $150-$250 MXN en Mercado Libre. Es la solución más barata y efectiva si tu TV está lejos del router o la casa es grande.
 {{< /faq >}}
 
 {{< faq "¿Puedo usar Roku con el hotspot de mi celular?" >}}
@@ -102,7 +102,7 @@ Para más detalle, lee [cómo mejorar el Wi-Fi en casa](/internet-en-casa/como-m
 | WiFi 2.4 GHz lejano | Pobre | Baja | Solo si no hay otra opción |
 | WiFi con repetidor | Media | Reducida | Distancia intermedia |
 
-Un cable Ethernet de $80-$150 MXN elimina el 90% de los problemas de buffering en Roku y Fire TV. Es la solución más barata y efectiva.
+Un cable Ethernet de $80-$150 MXN elimina la mayoría de los problemas de buffering en Roku y Fire TV. Es la solución más barata y efectiva.
 
 Para más sobre streaming, lee [internet para streaming en México](/internet-en-casa/internet-para-streaming-mexico.html).
 
