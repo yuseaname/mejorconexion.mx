@@ -31,7 +31,7 @@ RewriteRule ^blog/cuantos\-dispositivos\-conectar\-router\-mexico\.html$ /intern
 RewriteRule ^blog/diferencia\-internet\-residencial\-empresarial\-mexico\.html$ /blog/internet-negocios-mexico-2026.html [R=301,L]
 RewriteRule ^blog/internet\-barato\-mexico\-2026\.html$ /blog/internet-mas-barato-en-mexico.html [R=301,L]
 RewriteRule ^blog/internet\-con\-telefono\-incluido\.html$ /blog/internet-con-tel%C3%A9fono-incluido.html [R=301,L,NE]
-RewriteRule ^blog/internet\-en\-cdmx\-por\-colonia\-2026\.html$ /cobertura/cdmx/mejor-internet-cdmx.html [R=301,L]
+RewriteRule ^blog/internet\-en\-cdmx\-por\-colonia\-2026\.html$ /cobertura/mejor-internet-cdmx.html [R=301,L]
 RewriteRule ^blog/internet\-en\-monterrey\-mejores\-opciones\-2026\.html$ /cobertura/monterrey.html [R=301,L]
 RewriteRule ^blog/internet\-guadalajara\-mejores\-opciones\-2026\.html$ /cobertura/guadalajara.html [R=301,L]
 RewriteRule ^blog/internet\-lento\-en\-la\-noche\-2026\.html$ /blog/internet-lento-en-la-noche-solucion.html [R=301,L]
