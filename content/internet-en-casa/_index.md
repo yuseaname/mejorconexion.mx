@@ -1,7 +1,7 @@
 ---
 title: "Internet en casa en México"
 date: 2026-01-01
-description: ""
+description: "Guías para elegir internet en casa en México: comparativas de Telmex, Totalplay, Izzi y Megacable, routers, Wi-Fi mesh y soluciones a problemas."
 image: "/assets/images/generated/hub-elegir-internet.webp"
 draft: false
 ---
@@ -15,7 +15,6 @@ Guías y comparativas
 
 # Internet en casa {#internet-en-casa .page-title}
 
-![Realistic photo illustrating Internet en casa](/images/generated/mejorconexion-mx-internet-en-casa-index-html-hero-bfb68d99.webp){slot-id="bfb68d99084d8563" decoding="async" fetchpriority="high" height="1024" loading="eager" width="1536"}
 
 Aquí hablamos de lo que sí pega: estabilidad, velocidad real, contrato, instalación y servicio en México. Sin tecnicismos raros.
 

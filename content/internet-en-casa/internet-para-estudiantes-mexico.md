@@ -1,5 +1,6 @@
 ---
 title: "Internet para estudiantes en México: qué conviene (2026)"
+description: "Internet para estudiantes en México: 30-50 Mbps estables por $299 a $449 MXN para clases por Zoom y tareas; prioriza estabilidad sobre velocidad punta."
 slug: "internet-para-estudiantes-mexico"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"

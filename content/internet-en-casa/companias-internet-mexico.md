@@ -1,5 +1,6 @@
 ---
 title: "Compañías de internet en México: cómo comparar sin caer en trampas"
+description: "Compañías de internet en México comparadas: Totalplay, Telmex, Izzi y Megacable con precios desde $299 MXN y qué tecnología conviene según tu zona."
 slug: "companias-internet-mexico"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"

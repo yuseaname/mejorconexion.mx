@@ -90,7 +90,7 @@ Antes de presentarla, ten listos:
 
 ### Opción 1: En línea
 
-1. Entra a [profeco.gob.mx](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"}.
+1. Entra a [profeco.gob.mx](https://www.gob.mx/profeco).
 2. Busca la sección de quejas.
 3. Llena el formulario con tus datos y los del proveedor.
 4. Adjunta la documentación.
@@ -156,6 +156,6 @@ Si el proveedor no se presenta a la conciliación, PROFECO puede sancionarlo. Es
 - Para comparar opciones si vas a cambiar, revisa [mejor internet en México](/internet-en-casa/mejor-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [PROFECO](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [PROFECO](https://www.gob.mx/profeco)
 
 

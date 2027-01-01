@@ -164,6 +164,6 @@ Varía por zona. Ninguno tiene reputación excelente en soporte. Lo importante e
 - Si vas a cambiar, revisa [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Totalplay](https://www.totalplay.com.mx){rel="nofollow noopener" target="_blank"}, [Megacable](https://megacable.com.mx){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Totalplay](https://www.totalplay.com.mx), [Megacable](https://megacable.com.mx)
 
 

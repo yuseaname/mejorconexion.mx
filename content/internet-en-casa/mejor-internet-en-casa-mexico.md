@@ -115,9 +115,9 @@ Tip: antes de contratar, valida con alguien de tu edificio/colonia. En México e
 
 **Dónde ver opciones reales:** páginas oficiales con información y condiciones vigentes.
 
--   [Paquetes de internet Telmex](https://telmex.com/web/hogar/paquetes-de-internet){rel="nofollow noopener" target="_blank"}
--   [Paquetes de izzi](https://www.izzi.mx/paquetes){rel="nofollow noopener" target="_blank"}
--   [Internet de Megacable](https://www.megacable.com.mx/servicios/internet){rel="nofollow noopener" target="_blank"}
+-   [Paquetes de internet Telmex](https://telmex.com/web/hogar/paquetes-de-internet)
+-   [Paquetes de izzi](https://www.izzi.mx/paquetes)
+-   [Internet de Megacable](https://www.megacable.com.mx/servicios/internet)
 
 **Nota sin humo:** disponibilidad y condiciones pueden cambiar.
 

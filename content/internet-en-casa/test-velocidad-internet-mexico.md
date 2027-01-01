@@ -1,5 +1,6 @@
 ---
 title: "Velocidad de internet: cómo medirla bien y qué significan los resultados"
+description: "Cómo medir bien tu velocidad de internet en México: prueba por cable Ethernet en horario pico y reclama si recibes menos del 80% de lo contratado."
 slug: "test-velocidad-internet-mexico"
 date: 2026-08-09
 author: "Equipo Mejor Conexión"
@@ -110,7 +111,7 @@ Si juegas online o haces videollamadas, esto causa problemas. Conecta por cable 
 
 ### Todo mal, todo el día
 
-Llama a tu proveedor con los datos de las pruebas. Si no resuelven en 30 días, presenta una queja ante [PROFECO](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"}.
+Llama a tu proveedor con los datos de las pruebas. Si no resuelven en 30 días, presenta una queja ante [PROFECO](https://www.gob.mx/profeco).
 
 
 <!-- ADSENSE_BREAK -->

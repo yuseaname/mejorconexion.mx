@@ -1,5 +1,6 @@
 ---
 title: "Cómo mejorar el Wi-Fi en casa (México): pasos que sí funcionan"
+description: "Cómo mejorar el Wi-Fi de tu casa en México sin gastar: ubica el router en zona central y elevada, aléjalo del microondas y prioriza la banda 5 GHz."
 slug: "como-mejorar-wifi-casa-mexico"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

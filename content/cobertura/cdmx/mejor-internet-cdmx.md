@@ -104,6 +104,7 @@ La densidad de usuarios, la antigüedad del cableado y la administración intern
 <img src="/images/generated/home-office-cdmx.webp" style="width:100%;border-radius:10px" decoding="async" loading="lazy" width="1024" height="768" alt="Uso de internet estable para home office en CDMX" />
 <figcaption>Cobertura real varía significativamente entre colonias de la CDMX</figcaption>
 </figure>
+
 **Dato clave:** La variación por colonia en CDMX es de las más altas del país. Zonas con edificios nuevos suelen tener mejor cableado, mientras que edificios antiguos pueden limitar la experiencia. La clave es **validar por edificio, no solo por colonia**.
 ## Horario pico y saturación
 
@@ -168,7 +169,7 @@ Tu uso ideal define qué buscar. No necesitas el plan más caro --- necesitas el
 
 Videollamadas sin cortes, subida de archivos fluida. En CDMX la congestión nocturna es común --- prioriza estabilidad sobre velocidad.
 
-![Videollamada con una conexión estable de internet](/images/generated/hero-videollamadas.webp){decoding="async" loading="lazy" style="width:100%;border-radius:8px;margin-top:10px" width="1024" height="768"}
+![Videollamada con una conexión estable de internet](/images/generated/hero-videollamadas.webp)
 
 [Guía: red para home office →](/blog/red-estable-home-office-mexico.html)
 <span class="scenario-icon">🎬</span>

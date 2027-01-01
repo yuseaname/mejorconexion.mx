@@ -1,5 +1,6 @@
 ---
 title: "Cómo elegir router Wi-Fi para tu casa (México, 2026)"
+description: "Cómo elegir un router Wi-Fi 6 para tu casa en México: doble banda, puertos Gigabit y modelos TP-Link y ASUS de $1,200 a $2,200 MXN que rinden con fibra."
 slug: "como-elegir-router-wifi-mexico"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

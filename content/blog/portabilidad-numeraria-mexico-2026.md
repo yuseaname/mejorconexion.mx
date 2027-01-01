@@ -81,7 +81,7 @@ Si estás en prepago, la portabilidad es más sencilla. Si tienes plan de renta,
 7. **Cambia tu SIM/eSIM** cuando la nueva compañía te lo indique.
 8. **Verifica** que llamadas, SMS y datos funcionan con tu número original.
 
-El IFT regula este proceso y las compañías están obligadas a respetarlo. Si ponen trabas, puedes quejarte ante el [IFT](https://www.ift.org.mx){rel="nofollow noopener" target="_blank"}.
+El IFT regula este proceso y las compañías están obligadas a respetarlo. Si ponen trabas, puedes quejarte ante el [IFT](https://www.ift.org.mx).
 
 
 <!-- ADSENSE_BREAK -->
@@ -144,6 +144,6 @@ Para comparar las compañías antes de portar, lee [Telcel vs AT&T vs Movistar](
 - Si quieres activar eSIM en tu nueva compañía, revisa [cómo activar una eSIM en México](/internet-en-casa/como-activar-esim-en-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [IFT](https://www.ift.org.mx){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [IFT](https://www.ift.org.mx)
 
 

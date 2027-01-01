@@ -1,5 +1,6 @@
 ---
 title: "Diferencia entre Mbps y MB: explicación fácil (México, 2026)"
+description: "Diferencia entre Mbps y MB explicada fácil: Mbps mide velocidad, MB tamaño de archivo; divide entre 8 para saber cuánto tarda una descarga."
 slug: "diferencia-mbps-vs-mb"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"

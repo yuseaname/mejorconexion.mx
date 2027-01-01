@@ -1,5 +1,6 @@
 ---
 title: "Mejor eSIM en México: cómo elegir la que sí funciona (2026)"
+description: "Mejor eSIM en México 2026: planes de Telcel, AT&T y Movistar con precios, equipos compatibles con EID y cómo activarla en 5 minutos."
 slug: "mejor-esim-mexico"
 date: 2026-01-01
 author: "Mtro. Daniel Cruz"
@@ -137,5 +138,5 @@ Elige por tu caso de uso, no por la moda. Verifica compatibilidad, confirma cobe
 Para empezar desde lo básico, lee [qué es una eSIM](/blog/que-es-una-esim.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel eSIM](https://www.telcel.com/esim){rel="nofollow noopener" target="_blank"}, [Apple Support México](https://support.apple.com/es-mx/118669){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel eSIM](https://www.telcel.com/esim), [Apple Support México](https://support.apple.com/es-mx/118669)
 

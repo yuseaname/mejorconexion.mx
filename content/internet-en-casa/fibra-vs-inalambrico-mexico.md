@@ -1,5 +1,6 @@
 ---
 title: "Fibra óptica vs internet inalámbrico en México: cuál conviene"
+description: "Fibra óptica vs internet inalámbrico fijo en México: velocidades, precios de $249 a $899 MXN y cuál conviene si no llega cableado a tu zona."
 slug: "fibra-vs-inalambrico-mexico"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

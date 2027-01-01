@@ -1,0 +1,17 @@
+{{- /*
+render-link.html — markdown link render hook (fixes the class once).
+Content carried Pandoc-style inline attribute blocks (`[x](url){rel="nofollow noopener" target="_blank"}`)
+that Goldmark renders as LITERAL visible text on ~48 pages; those blocks were stripped from content/
+and the intent is applied here, uniformly:
+  - Amazon affiliate links  -> rel="sponsored nofollow noopener" target="_blank"  (Google's required rel for paid links)
+  - other external links    -> rel="nofollow noopener" target="_blank"
+  - internal links / anchors -> plain, untouched
+$.Site is unavailable inside render hooks; `site.` works. urls.Parse result is immutable (not mutated here).
+*/ -}}
+{{- $dest := .Destination -}}
+{{- $isExternal := or (strings.HasPrefix $dest "http://") (strings.HasPrefix $dest "https://") -}}
+{{- $isSelf := strings.Contains $dest "mejorconexion.mx" -}}
+{{- $isAffiliate := strings.Contains $dest "amazon." -}}
+{{- $ext := and $isExternal (not $isSelf) -}}
+<a href="{{ $dest | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $ext }} target="_blank"{{ if $isAffiliate }} rel="sponsored nofollow noopener"{{ else }} rel="nofollow noopener"{{ end }}{{ end }}>{{ .Text }}</a>
+{{- /**/ -}}

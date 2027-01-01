@@ -27,8 +27,15 @@
 {{ end }}
 
 {{/* Primary meta tags */}}
+{{- /* Home title: site name + site title rendered "Mejor Conexión | Mejor Conexión" (dup). Pages without
+       their own description (home, pagination) fall back to the parent section, then the site description. */ -}}
+{{- $desc := .Params.description | default (and .Parent .Parent.Params.description) | default .Site.Params.description -}}
+{{ if .IsHome }}
+<title>{{ .Site.Params.home_title | default .Site.Title }}</title>
+{{ else }}
 <title>{{ .Title }}{{ with .Site.Title }} | {{ . }}{{ end }}</title>
-{{- with .Params.description -}}
+{{ end }}
+{{- with $desc -}}
 <meta name="description" content="{{ truncate 155 . }}">
 {{- end -}}
 {{- with .Params.author -}}
@@ -46,8 +53,8 @@
 
 {{/* Open Graph */}}
 <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
-<meta property="og:title" content="{{ .Title }}">
-{{- with .Params.description -}}
+<meta property="og:title" content="{{ if .IsHome }}{{ .Site.Params.home_title | default .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+{{- with $desc -}}
 <meta property="og:description" content="{{ truncate 155 . }}">
 {{- end -}}
 <meta property="og:url" content="{{ .Permalink }}">
@@ -80,8 +87,8 @@
 
 {{/* Twitter Card */}}
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ .Title }}">
-{{- with .Params.description -}}
+<meta name="twitter:title" content="{{ if .IsHome }}{{ .Site.Params.home_title | default .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
+{{- with $desc -}}
 <meta name="twitter:description" content="{{ truncate 155 . }}">
 {{- end -}}
 {{- with .Params.image -}}
@@ -105,6 +112,7 @@
      (params.ad_free_pages) so policy pages carry zero ad code at all. */}}
 {{- $noAds := and .File (in .Site.Params.ad_free_pages .File.LogicalName) -}}
 {{- if and .Site.Params.adsense.client_id (not $noAds) -}}
+<meta name="google-adsense-account" content="{{ .Site.Params.adsense.client_id }}">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ .Site.Params.adsense.client_id }}" crossorigin="anonymous"></script>
 {{- end -}}
 

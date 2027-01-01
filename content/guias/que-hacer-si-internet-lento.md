@@ -1,5 +1,6 @@
 ---
 title: "Qué hacer si tu internet está lento: checklist sin pánico"
+description: "Checklist sin pánico para un internet lento en México: reinicia el router, prueba por cable, mide la velocidad y reclama a tu proveedor con datos."
 slug: "que-hacer-si-internet-lento"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"
@@ -132,7 +133,7 @@ Si confirmaste que el problema es del proveedor (lento por cable en horario pico
 - **Cuánto tiempo lleva pasando** (días o semanas).
 - **Número de cuenta o de cliente.**
 
-Si el problema persiste y el proveedor no lo resuelve, puedes presentar una queja ante [PROFECO](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"}. Lee nuestra guía sobre [cómo quejarte en PROFECO por internet](/blog/queja-profeco-internet-guia-2026.html).
+Si el problema persiste y el proveedor no lo resuelve, puedes presentar una queja ante [PROFECO](https://www.gob.mx/profeco). Lee nuestra guía sobre [cómo quejarte en PROFECO por internet](/blog/queja-profeco-internet-guia-2026.html).
 
 
 ## Resumen: el árbol de decisión

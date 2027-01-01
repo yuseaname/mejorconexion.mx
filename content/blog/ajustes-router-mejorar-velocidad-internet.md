@@ -33,7 +33,7 @@ Para más detalle, consulta [/blog/como-mejorar-wifi-en-casa-guia-2026/](/blog/c
 **Tu router puede estar robándote hasta el 60% de la velocidad que ya pagas.** Esta guía es para cualquier persona en México que tiene internet pero siente que no alcanza lo prometido --- especialmente si usas el router que te dio tu proveedor sin configurarlo. En 30 minutos aprenderás a cambiar la ubicación, el canal WiFi y las configuraciones clave para recuperar la velocidad real de tu conexión.
 
 
-![Router WiFi moderno con luces indicadoras](/images/ajustes-router-mejorar-velocidad-internet/01-hero.webp){width="1200" height="630" loading="lazy"}
+![Router WiFi moderno con luces indicadoras](/images/ajustes-router-mejorar-velocidad-internet/01-hero.webp)
 
 *Actualizado: Marzo 2026 · Probado con routers de Telmex, Izzi, Totalplay y Megacable*
 
@@ -80,7 +80,7 @@ Tu proveedor de internet te vende 100 Mbps. Pero en tu celular solo recibes 30 M
 -   ✅ Lejos de paredes gruesas y espejos
 -   ✅ Alejado de electrodomésticos grandes
 
-![Ubicación ideal del router en casa](/images/ajustes-router-mejorar-velocidad-internet.webp){width="800" height="400" loading="lazy"}
+![Ubicación ideal del router en casa](/images/ajustes-router-mejorar-velocidad-internet.webp)
 
 ### La prueba del walked test
 
@@ -116,7 +116,7 @@ Los routers usan \"canales\" para transmitir. Si tus vecinos usan el mismo canal
   AirPort Utility   iOS          Sí
   WiFi Commander    Windows      Sí
 
-![Análisis de canales WiFi en smartphone](/images/ajustes-router-mejorar-velocidad-internet.webp){width="800" height="400" loading="lazy"}
+![Análisis de canales WiFi en smartphone](/images/ajustes-router-mejorar-velocidad-internet.webp)
 
 ## Lo Que Más La Gente Olvida
 
@@ -126,7 +126,7 @@ Los routers usan \"canales\" para transmitir. Si tus vecinos usan el mismo canal
 
 **3. Olvidar la seguridad del router:** La contraseña por defecto es fácil de hackear. Cambiarla regularmente es crucial.
 
-![Configuración de seguridad en router](/images/ajustes-router-mejorar-velocidad-internet.webp){width="800" height="400" loading="lazy"}
+![Configuración de seguridad en router](/images/ajustes-router-mejorar-velocidad-internet.webp)
 
 ## Paso 3: Actualizar Firmware
 
@@ -194,7 +194,7 @@ DNS más rápido = páginas que cargan más rápido.
 2.  Cambia de \"Automático\" a \"Manual\"
 3.  Ingresa los valores
 
-![Configuración avanzada de router en pantalla](/images/ajustes-router-mejorar-velocidad-internet.webp){width="800" height="400" loading="lazy"}
+![Configuración avanzada de router en pantalla](/images/ajustes-router-mejorar-velocidad-internet.webp)
 
 ## Paso 5: Seguridad y Dispositivos
 

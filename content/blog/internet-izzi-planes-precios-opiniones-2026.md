@@ -224,6 +224,6 @@ Depende del contrato. Si hay plazo forzoso (12-24 meses), cancelar antes genera 
 - Para entender tu recibo, lee [cómo leer tu recibo de internet](/blog/como-leer-recibo-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Izzi](https://www.izzi.mx){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Izzi](https://www.izzi.mx)
 
 

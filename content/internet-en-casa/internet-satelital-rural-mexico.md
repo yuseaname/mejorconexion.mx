@@ -265,8 +265,8 @@ Si aun no estas seguro, regresa a [mejor internet en casa en Mexico](/blog/mejor
 
 **Dónde ver opciones reales:** páginas oficiales con información y condiciones vigentes.
 
--   [Starlink (satelital)](https://www.starlink.com/mx){rel="nofollow noopener" target="_blank"}
--   [Viasat Mexico (satelital)](https://www.viasat.com.mx/){rel="nofollow noopener" target="_blank"}
+-   [Starlink (satelital)](https://www.starlink.com/mx)
+-   [Viasat Mexico (satelital)](https://www.viasat.com.mx/)
 
 **Nota sin humo:** disponibilidad y condiciones pueden cambiar.
 

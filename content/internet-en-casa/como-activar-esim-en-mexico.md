@@ -1,5 +1,6 @@
 ---
 title: "Cómo activar una eSIM en México: pasos seguros y qué revisar antes"
+description: "Cómo activar una eSIM en México con código QR o desde la app de Telcel, AT&T, Movistar o Bait: pasos seguros y qué revisar antes de migrar."
 slug: "como-activar-esim-en-mexico"
 date: 2026-01-01
 author: "Mtro. Daniel Cruz"
@@ -106,9 +107,9 @@ Revisa si la línea nueva ya quedó habilitada para esos servicios y si el cambi
 
 ## Fuentes y actualización
 
-- [Telcel: activación de eSIM](https://www.telcel.com/esim){rel="nofollow noopener" target="_blank"}
-- [Telcel: activación mediante notificación](https://www.telcel.com/esim/notificacion-push){rel="nofollow noopener" target="_blank"}
-- [Apple Support México: configurar una eSIM](https://support.apple.com/es-mx/118669){rel="nofollow noopener" target="_blank"}
+- [Telcel: activación de eSIM](https://www.telcel.com/esim)
+- [Telcel: activación mediante notificación](https://www.telcel.com/esim/notificacion-push)
+- [Apple Support México: configurar una eSIM](https://support.apple.com/es-mx/118669)
 
 **Última revisión editorial:** agosto de 2026. Revisa el método oficial de tu operador antes de cada activación, transferencia o cambio de equipo.
 

@@ -1,5 +1,6 @@
 ---
 title: "Mejor repetidor WiFi calidad precio en México (2026)"
+description: "Mejor repetidor WiFi calidad precio en México 2026: TP-Link RE605X para una habitación, o un sistema mesh de 2 nodos si tu casa pasa de 80 m² o tiene dos pisos."
 slug: "mejor-repetidor-wifi-mexico-2026"
 date: 2026-08-09
 author: "Ing. Roberto Mendoza"

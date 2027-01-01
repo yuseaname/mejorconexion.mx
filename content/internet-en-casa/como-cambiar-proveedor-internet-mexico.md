@@ -1,5 +1,6 @@
 ---
-title: "Cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) de internet en México sin sufrir (2026)"
+title: "Cómo cambiar de proveedor de internet en México sin sufrir (2026)"
+description: "Cómo cambiar de proveedor de internet en México sin quedarte sin servicio: confirma cobertura, contrata con fecha de instalación y pide la carta de no adeudo."
 slug: "como-cambiar-proveedor-internet-mexico"
 date: 2026-01-01
 author: "Lic. Patricia Núñez"
@@ -111,7 +112,7 @@ Llama a tu proveedor actual y pide la baja. Ten listos:
 
 **Si hay plazo forzoso**, revisa si ya terminó. Si no terminó, pregunta por la penalización. Algunos proveedores la perdonan si portas tu número o si cambias dentro del mismo grupo empresarial.
 
-Si te ponen trabas, puedes presentar una queja ante [PROFECO](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"}. Lee [cómo quejarte en PROFECO](/blog/queja-profeco-internet-guia-2026.html).
+Si te ponen trabas, puedes presentar una queja ante [PROFECO](https://www.gob.mx/profeco). Lee [cómo quejarte en PROFECO](/blog/queja-profeco-internet-guia-2026.html).
 
 
 ## Paso 5: Devuelve el equipo del proveedor anterior

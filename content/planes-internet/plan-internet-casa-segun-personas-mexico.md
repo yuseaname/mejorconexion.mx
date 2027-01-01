@@ -1,5 +1,6 @@
 ---
 title: "Qué plan de internet necesito en casa según cuántas personas somos (2026)"
+description: "Qué plan de internet necesitas en casa según cuántas personas son: dispositivos simultáneos, actividades en paralelo y subida, sin pagar de más."
 slug: "plan-internet-casa-segun-personas-mexico"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"

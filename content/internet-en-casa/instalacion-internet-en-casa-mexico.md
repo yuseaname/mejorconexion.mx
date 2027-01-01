@@ -1,5 +1,6 @@
 ---
 title: "Instalación de internet en casa en México: qué esperar (2026)"
+description: "Instalación de internet en casa en México: qué esperar, cuánto tarda (2 a 4 horas), cuándo es gratis y qué verificar antes de que se vaya el técnico."
 slug: "instalacion-internet-en-casa-mexico"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

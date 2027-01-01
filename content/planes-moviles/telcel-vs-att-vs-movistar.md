@@ -103,7 +103,8 @@ Cobertura con mejor esfuerzo (no garantizada, pero disponible):
 <img src="/images/4g-lte-vs-5g-mexico.webp" loading="lazy" width="1280" height="720" alt="Cobertura y tecnología móvil 4G y 5G en México" />
 <figcaption>La cobertura varía significativamente por estado: en CDMX todos superan 99%, pero en Oaxaca y Chiapas baja al 25-30%.</figcaption>
 </figure>
-**💡 Dato clave** En Ciudad de México, los tres operadores superan **99%** en 4G garantizado. Pero en Oaxaca, AT&T baja a **26%** y Movistar a **28%**. Si sales de las ciudades principales, Telcel es consistentemente la opción más segura.
+
+**Dato clave:** 💡 En Ciudad de México, los tres operadores superan **99%** en 4G garantizado. Pero en Oaxaca, AT&T baja a **26%** y Movistar a **28%**. Si sales de las ciudades principales, Telcel es consistentemente la opción más segura.
 
 **Fuente:** Informe \"Quién es quién en cobertura móvil en México\", CRT 4Q25. Los datos consideran infraestructura propia sin incluir roaming de otros operadores.
 ## 2. Planes pospago: comparativa de precios
@@ -127,15 +128,16 @@ Planes de renta mensual con equipo propio (BYOD). Precios con IVA incluido, abri
 <img src="/images/generated/planes-comparacion-mexico.webp" loading="lazy" width="1280" height="720" alt="Comparación de planes móviles en México: Telcel, AT&amp;T y Movistar" />
 <figcaption>Los precios varían según promociones vigentes. Siempre verifica en el sitio oficial del operador antes de contratar.</figcaption>
 </figure>
+
 **💡 Ahorra con estos trucos** **AT&T Simple:** paga un solo pago de \$2,392 y tienes 1 año de servicio (4 meses van sin costo).\
 **Movistar Plan 10:** paga \$1,990 por todo el año (equivale a \~\$166/mes).\
 **Telcel Libre:** sin plazos forzosos, incluye Google AI Pro y Amazon Prime.
 
 **Dónde contratar directamente:**
 
--   [Planes de renta Telcel (sitio oficial) →](https://www.telcel.com/personas/planes-de-renta){rel="nofollow noopener" target="_blank"}
--   [Planes pospago AT&T (sitio oficial) →](https://www.att.com.mx/planes/pospago/){rel="nofollow noopener" target="_blank"}
--   [Planes Movistar Pro (sitio oficial) →](https://www.movistar.com.mx/planes/){rel="nofollow noopener" target="_blank"}
+-   [Planes de renta Telcel (sitio oficial) →](https://www.telcel.com/personas/planes-de-renta)
+-   [Planes pospago AT&T (sitio oficial) →](https://www.att.com.mx/planes/pospago/)
+-   [Planes Movistar Pro (sitio oficial) →](https://www.movistar.com.mx/planes/)
 ## 3. Planes prepago: qué incluye cada uno
 
 Ideal si no quieres contrato ni plazo forzoso. Las recargas incluyen datos, llamadas ilimitadas y, en algunos casos, apps ilimitadas.
@@ -170,9 +172,9 @@ Ideal si no quieres contrato ni plazo forzoso. Las recargas incluyen datos, llam
 
 **Dónde ver planes prepago vigentes:**
 
--   [Telcel Amigo (sitio oficial) →](https://www.telcel.com/personas/amigo){rel="nofollow noopener" target="_blank"}
--   [AT&T Prepago (sitio oficial) →](https://www.att.com.mx/planes/prepago/){rel="nofollow noopener" target="_blank"}
--   [Movistar Prepago (sitio oficial) →](https://www.movistar.com.mx/planes/){rel="nofollow noopener" target="_blank"}
+-   [Telcel Amigo (sitio oficial) →](https://www.telcel.com/personas/amigo)
+-   [AT&T Prepago (sitio oficial) →](https://www.att.com.mx/planes/prepago/)
+-   [Movistar Prepago (sitio oficial) →](https://www.movistar.com.mx/planes/)
 ## 4. Estado del 5G en México (2026)
 
 El 5G sigue en expansión desigual. Esto es lo que tienen los tres operadores:
@@ -299,17 +301,17 @@ Sí. Los tres operadores principales soportan eSIM en dispositivos compatibles. 
 
 **Planes y contratación:**
 
--   [Planes de renta Telcel →](https://www.telcel.com/personas/planes-de-renta){rel="nofollow noopener" target="_blank"}
--   [Planes pospago AT&T →](https://www.att.com.mx/planes/pospago/){rel="nofollow noopener" target="_blank"}
--   [Planes prepago AT&T →](https://www.att.com.mx/planes/prepago/){rel="nofollow noopener" target="_blank"}
--   [Planes Movistar Pro →](https://www.movistar.com.mx/planes/){rel="nofollow noopener" target="_blank"}
--   [Tienda Movistar (equipos) →](https://tienda.movistar.com.mx/){rel="nofollow noopener" target="_blank"}
+-   [Planes de renta Telcel →](https://www.telcel.com/personas/planes-de-renta)
+-   [Planes pospago AT&T →](https://www.att.com.mx/planes/pospago/)
+-   [Planes prepago AT&T →](https://www.att.com.mx/planes/prepago/)
+-   [Planes Movistar Pro →](https://www.movistar.com.mx/planes/)
+-   [Tienda Movistar (equipos) →](https://tienda.movistar.com.mx/)
 
 **Cobertura y regulación:**
 
--   [Informe CRT: Quién es quién en cobertura móvil →](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documentos/quien-es-quien-en-cobertura-movil.pdf){rel="nofollow noopener" target="_blank"}
--   [Visor de tarifas IFT →](https://tarifas.ift.org.mx/ift_visor/){rel="nofollow noopener" target="_blank"}
--   [Instituto Federal de Telecomunicaciones →](https://www.ift.org.mx){rel="nofollow noopener" target="_blank"}
+-   [Informe CRT: Quién es quién en cobertura móvil →](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documentos/quien-es-quien-en-cobertura-movil.pdf)
+-   [Visor de tarifas IFT →](https://tarifas.ift.org.mx/ift_visor/)
+-   [Instituto Federal de Telecomunicaciones →](https://www.ift.org.mx)
 
 **Nota:** precios y condiciones pueden cambiar. Verifica siempre en el sitio oficial del operador antes de contratar.
 ## Siguiente lectura
@@ -337,4 +339,4 @@ Paquetes, vigencias y letras chiquitas.
 Compatibilidad, redes y soporte.
 
 ------------------------------------------------------------------------
-**Última actualización:** 18 de abril de 2026 • [Metodología](/metodologia.html) • Fuentes: [CRT 4Q25](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documentos/quien-es-quien-en-cobertura-movil.pdf){rel="nofollow noopener" target="_blank"}, sitios oficiales de operadores
+**Última actualización:** 18 de abril de 2026 • [Metodología](/metodologia.html) • Fuentes: [CRT 4Q25](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documentos/quien-es-quien-en-cobertura-movil.pdf), sitios oficiales de operadores

@@ -19,6 +19,8 @@ uglyURLs = true
   site_name = 'Mejor Conexión'
   description = 'Compara proveedores de internet en México. Guías claras, sin jerga, para elegir el mejor servicio para tu hogar.'
   tagline = 'Tu internet, sin complicaciones.'
+  # Home <title> (the generic ".Title | .Site.Title" produced "Mejor Conexión | Mejor Conexión")
+  home_title = 'Mejor Conexión | Los mejores proveedores de internet en México'
   author = 'Mejor Conexión'
   favicon = '/assets/images/logo.png'
   og_image = '/images/generated/m1-og-mark.webp'

@@ -1,5 +1,6 @@
 ---
 title: "¿Cuántos Mbps necesito? (guía fácil en México, 2025)"
+description: "Cuántos Mbps necesitas en México: 25 para uso básico, 100 para familia con 4K, 200 a 500 para gaming y home office, 1 Gbps solo para 8 dispositivos."
 slug: "cuantos-mbps-necesito"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"
@@ -57,7 +58,7 @@ Guía
 
 # ¿Cuántos Mbps necesito? (sin pagar de más) {#cuántos-mbps-necesito-sin-pagar-de-más .page-title}
 
-![Realistic photo illustrating ¿Cuántos Mbps necesito? (sin pagar de más)](/images/generated/mejorconexion-mx-guias-cuantos-mbps-necesito-index-html-hero-b8c3d779.webp){slot-id="b8c3d779d399cc2d" decoding="async" fetchpriority="high" height="1024" loading="eager" width="1536"}
+![Realistic photo illustrating ¿Cuántos Mbps necesito? (sin pagar de más)](/images/generated/mejorconexion-mx-guias-cuantos-mbps-necesito-index-html-hero-b8c3d779.webp)
 
 En México mucha gente compra "más megas" pensando que así se arregla todo... y luego el Wi‑Fi sigue fallando. Vamos por partes: velocidad, estabilidad y tu uso real.
 

@@ -1,5 +1,6 @@
 ---
 title: "Mejores planes prepago en México: cómo elegir (2026)"
+description: "Mejores planes prepago en México 2026: desde $50 MXN de Telcel Amigo hasta $500 con 6 GB; compara GB por peso y valida cobertura en tu zona."
 slug: "mejores-planes-prepago-mexico"
 date: 2026-01-01
 author: "Mtro. Daniel Cruz"
@@ -137,6 +138,6 @@ Algunos operadores ofrecen descuentos si compras varios meses por adelantado. Si
 - Para entender cuántos datos necesitas, revisa [cuántos GB necesitas al mes](/blog/cuantos-gb-necesitas-al-mes.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel Amigo](https://www.telcel.com/personas/amigo){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel Amigo](https://www.telcel.com/personas/amigo)
 
 

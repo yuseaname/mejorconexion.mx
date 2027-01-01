@@ -189,8 +189,8 @@ Por ultimo, revisa que el router tenga buena ventilacion y que la app sea facil 
 
 **Dónde ver opciones reales:** páginas oficiales con información y condiciones vigentes.
 
--   [TP-Link (routers WiFi)](https://www.tp-link.com/mx/home-networking/wifi-router/){rel="nofollow noopener" target="_blank"}
--   [NETGEAR (routers WiFi)](https://www.netgear.com/mx/home/wifi/routers/){rel="nofollow noopener" target="_blank"}
+-   [TP-Link (routers WiFi)](https://www.tp-link.com/mx/home-networking/wifi-router/)
+-   [NETGEAR (routers WiFi)](https://www.netgear.com/mx/home/wifi/routers/)
 
 **Nota sin humo:** disponibilidad y condiciones pueden cambiar.
 

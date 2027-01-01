@@ -1,5 +1,6 @@
 ---
 title: "Cómo medir la velocidad real de tu internet (sin engañarte)"
+description: "Cómo medir la velocidad real de tu internet en México: cuántas pruebas hacer, en qué horarios y por qué el resultado varía si usas Wi-Fi."
 slug: "como-medir-velocidad-real-internet"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"
@@ -129,7 +130,7 @@ Sirve como referencia, pero no es precisa. El celular mide por Wi-Fi, que añade
 
 1. Documenta con 5-10 mediciones por cable en distintos horarios.
 2. Llama a soporte con los datos.
-3. Si no resuelven en 30 días, presenta una queja ante [PROFECO](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"}.
+3. Si no resuelven en 30 días, presenta una queja ante [PROFECO](https://www.gob.mx/profeco).
 
 Lee [cómo quejarte en PROFECO](/blog/queja-profeco-internet-guia-2026.html).
 

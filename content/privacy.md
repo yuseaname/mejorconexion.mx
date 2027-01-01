@@ -22,6 +22,11 @@ Usamos analítica para entender qué contenido es útil y cómo se usa el sitio.
 
 El proveedor de analítica puede usar cookies o tecnologías similares. Consulta también nuestra [Transparencia](/transparencia.html) si tienes dudas sobre monetización.
 
+## Publicidad y cookies de Google
+
+Este sitio muestra anuncios de **Google AdSense**. Google, como proveedor externo, utiliza cookies (incluido el DART cookie) para mostrarte anuncios basados en tus visitas anteriores a este sitio o a otros sitios. Puedes desactivar la publicidad personalizada en la <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configuración de anuncios de Google</a> y consultar cómo Google usa los datos de publicidad en <https://policies.google.com/technologies/ads>.
+
+Todos los anuncios van etiquetados como "Publicidad", nunca se disfrazan como contenido y los anunciantes no influyen en nuestras comparaciones. Los anunciantes no reciben datos personales tuyos a través de este sitio.
 
 ## Contacto
 
@@ -40,5 +45,5 @@ Si actualizamos esta política, lo indicaremos en esta página con fecha de actu
 
 ------------------------------------------------------------------------
 
-**Última actualización:** 27 de diciembre de 2025
+**Última actualización:** 1 de enero de 2027
 

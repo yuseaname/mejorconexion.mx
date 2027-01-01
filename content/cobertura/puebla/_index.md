@@ -1,7 +1,7 @@
 ---
 title: "Internet en Puebla: qué conviene por zona (2026)"
 date: 2026-01-01
-description: ""
+description: "Internet en Puebla 2026: proveedores por zona, fibra vs cable, precios y velocidad real para elegir el mejor plan según tu colonia."
 draft: false
 ---
 ## Panorama local en Puebla

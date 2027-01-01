@@ -1,5 +1,6 @@
 ---
 title: "Fibra vs coaxial en México: diferencias y cuál conviene (2026)"
+description: "Fibra vs coaxial en México: la fibra da hasta 1 Gbps simétrico con 5-15 ms de latencia; el cable (Izzi, Megacable) sube solo 10-20 Mbps. Cuál conviene."
 slug: "fibra-vs-coaxial-mexico"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

@@ -1,7 +1,7 @@
 ---
 title: "Planes de internet y comparativas en México"
 date: 2026-01-01
-description: ""
+description: "Comparativas de planes de internet en México: internet barato sin trampas y qué plan contratar según cuántas personas viven en casa."
 draft: false
 ---
 

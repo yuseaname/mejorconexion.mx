@@ -144,6 +144,6 @@ Para entender el consumo, lee [cuántos GB necesitas al mes](/blog/cuantos-gb-ne
 - Para comparar todos los proveedores, revisa [compañías de internet en México](/internet-en-casa/companias-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel](https://www.telcel.com){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel](https://www.telcel.com)
 
 

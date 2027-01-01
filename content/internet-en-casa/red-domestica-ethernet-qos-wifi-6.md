@@ -1,5 +1,6 @@
 ---
 title: "Red domestica pro: cableado, switches, QoS y Wi-Fi 6"
+description: "Cómo armar una red doméstica pro en México: cable Ethernet Cat 6, switch Gigabit, router Wi-Fi 6 y QoS para priorizar videollamadas y juegos."
 slug: "red-domestica-ethernet-qos-wifi-6"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

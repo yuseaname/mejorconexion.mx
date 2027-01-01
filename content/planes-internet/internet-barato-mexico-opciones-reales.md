@@ -1,5 +1,6 @@
 ---
 title: "Internet barato en México: opciones reales sin trampas (2026)"
+description: "Internet barato en México: opciones reales sin trampas, señales de una oferta sana, costos ocultos y qué plan conviene según tu uso real."
 slug: "internet-barato-mexico-opciones-reales"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"

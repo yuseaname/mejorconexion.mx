@@ -139,6 +139,6 @@ Para calcular tu consumo, lee [cuántos GB necesitas al mes](/blog/cuantos-gb-ne
 - Para comparar proveedores, revisa [mejor internet en México](/internet-en-casa/mejor-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Netflix help center](https://help.netflix.com/es/node/306){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Netflix help center](https://help.netflix.com/es/node/306)
 
 

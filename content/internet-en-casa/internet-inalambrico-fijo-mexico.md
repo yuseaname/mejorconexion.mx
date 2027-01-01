@@ -1,5 +1,6 @@
 ---
 title: "Internet inalámbrico fijo en México (4G/5G): guía 2026"
+description: "Internet inalámbrico fijo 4G/5G en México: módem de Telcel, AT&T, Movistar o Bait por $249 a $499 MXN, 20-50 Mbps y sin instalación ni contrato."
 slug: "internet-inalambrico-fijo-mexico"
 date: 2026-01-01
 author: "Mtro. Daniel Cruz"
@@ -174,6 +175,6 @@ Si no tienes fibra ni cable en tu calle, sí. Es mejor que no tener internet o d
 - Si vives en zona rural, revisa [internet satelital y opciones rurales](/internet-en-casa/internet-satelital-rural-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: sitios oficiales de proveedores, [IFT](https://www.ift.org.mx){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: sitios oficiales de proveedores, [IFT](https://www.ift.org.mx)
 
 

@@ -143,6 +143,6 @@ Para comparar todas las opciones rurales, checa [internet satelital y opciones r
 - Para comparar todas las tecnologías, revisa [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Starlink.com](https://www.starlink.com){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Starlink.com](https://www.starlink.com)
 
 

@@ -89,7 +89,7 @@ Instalar un router Wi-Fi 6 en México es tan sencillo como cambiar uno viejo ---
 2.  **Desconecta el router anterior**: Desenchufa el equipo que te dio el proveedor (por ejemplo, el Huawei HG8245W de Infinitum) y desconecta los cables.
 3.  **Conecta el router Wi-Fi 6**: Usa el cable Ethernet incluido para unir el puerto *WAN* del nuevo router con el *ONT* (el módem óptico que te instaló el técnico). Si no tienes ONT (en zonas con cable coaxial como Megacable), conecta directamente al router.
 4.  **Configura vía web o app**: La mayoría de los routers modernos (TP-Link, Linksys, ASUS) tienen una app móvil para configuración rápida. En ella, podrás cambiar el nombre de tu red (*SSID*) y contraseña, y activar funciones como el *guest network*.
-5.  **Prueba la velocidad**: Usa [Speedtest de Ookla](https://.speedtest.net/mx){target="_blank"} o [Claratt](https://www.clarat.mx){target="_blank"} para verificar que obtienes al menos el 80% de tu velocidad contratada. Si no es así, revisa si el router está demasiado lejos del ONT o si hay interferencia (microondas, paredes gruesas).
+5.  **Prueba la velocidad**: Usa [Speedtest de Ookla](https://.speedtest.net/mx) o [Claratt](https://www.clarat.mx) para verificar que obtienes al menos el 80% de tu velocidad contratada. Si no es así, revisa si el router está demasiado lejos del ONT o si hay interferencia (microondas, paredes gruesas).
 
 *Ejemplo real*: En un departamento de 60 m² en Polanco, con un plan de 300 Mbps de Izzi, el TP-Link AX5400 arrojó velocidades reales de 270--285 Mbps en todas las habitaciones, mientras que el router anterior (Huawei) apenas daba 180 Mbps en la habitación contigua.
 
@@ -141,16 +141,16 @@ Editor de Tecnología en Mejor Conexión
 
 Especialista en telecomunicaciones con más de 5 años analizando proveedores de internet en México. Nuestro equipo compara precios reales, velocidades y cobertura para ayudarte a elegir la mejor conexión.
 
-[✓ Datos verificados 2026]{style="margin-right: 12px;"} [✓ Actualizado: 2026-05-26]{style="margin-right: 12px;"} ✓ Transparencia editorial
+✓ Datos verificados 2026 ✓ Actualizado: 2026-05-26 ✓ Transparencia editorial
 
 </div>
 
 
 ## Artículos relacionados {#artículos-relacionados style="font-size: 20px; margin-bottom: 16px;"}
 
--   [→ Mejor internet para casa 2026](/blog/mejor-internet-casa-mexico-2026.html){style="color: #0066cc; text-decoration: none;"}
--   [→ Izzi vs Totalplay 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html){style="color: #0066cc; text-decoration: none;"}
--   [→ ¿Cuál es el mejor internet en México 2026?](/blog/cual-es-el-mejor-internet-en-mexico-2026.html){style="color: #0066cc; text-decoration: none;"}
+-   [→ Mejor internet para casa 2026](/blog/mejor-internet-casa-mexico-2026.html)
+-   [→ Izzi vs Totalplay 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
+-   [→ ¿Cuál es el mejor internet en México 2026?](/blog/cual-es-el-mejor-internet-en-mexico-2026.html)
 
 
 Un buen router solo rinde si el plan que tienes en casa le deja llegar la velocidad; si aún no eliges proveedor, nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html) te muestra cuál conviene según tu uso.

@@ -1,5 +1,6 @@
 ---
 title: "Starlink vs Fibra Óptica en México 2026: ¿Cuál Conviene Más?"
+description: "Starlink vs fibra óptica en México 2026: precios, velocidad y latencia reales; la fibra gana donde llega y Starlink es la mejor opción en zonas sin cobertura."
 slug: "starlink-vs-fibra-optica-mexico-2026"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"

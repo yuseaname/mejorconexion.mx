@@ -1,5 +1,6 @@
 ---
-title: "Internet para streaming en México: [cuántos Mbps necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html) de verdad (2026)"
+title: "Internet para streaming en México: cuántos Mbps necesitas de verdad (2026)"
+description: "Internet para streaming en México: 25 Mbps por pantalla en 4K y 10 en HD; un plan de fibra de 200-300 Mbps cubre 3 o 4 pantallas sin buffering."
 slug: "internet-para-streaming-mexico"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"
@@ -167,6 +168,6 @@ Compara opciones reales en [nuestra guía de mejor internet en casa](/blog/mejor
 - Para comparar proveedores, lee [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: sitios oficiales de proveedores, [IFT](https://www.ift.org.mx){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: sitios oficiales de proveedores, [IFT](https://www.ift.org.mx)
 
 

@@ -110,10 +110,10 @@ No siempre. El plan debe responder al número de usuarios, actividades simultán
 
 ## Fuentes y actualización
 
-- [Telmex: paquetes de internet para hogar](https://telmex.com/web/hogar/paquetes-de-internet){rel="nofollow noopener" target="_blank"}
-- [Telmex: preguntas frecuentes sobre fibra óptica](https://telmex.com/web/asistencia/hogar-preguntas-frecuentes-fibra-optica){rel="nofollow noopener" target="_blank"}
-- [Megacable: fibra óptica](https://megacable.com.mx/fibra-optica){rel="nofollow noopener" target="_blank"}
-- [Megacable: términos y condiciones](https://www.megacable.com.mx/terminos-y-condiciones){rel="nofollow noopener" target="_blank"}
+- [Telmex: paquetes de internet para hogar](https://telmex.com/web/hogar/paquetes-de-internet)
+- [Telmex: preguntas frecuentes sobre fibra óptica](https://telmex.com/web/asistencia/hogar-preguntas-frecuentes-fibra-optica)
+- [Megacable: fibra óptica](https://megacable.com.mx/fibra-optica)
+- [Megacable: términos y condiciones](https://www.megacable.com.mx/terminos-y-condiciones)
 
 **Última revisión editorial:** agosto de 2026. Confirma precio, promociones, tecnología y cobertura directamente con cada proveedor antes de contratar.
 

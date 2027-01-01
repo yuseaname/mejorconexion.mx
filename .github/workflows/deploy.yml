@@ -40,6 +40,16 @@ jobs:
           test "$TRIPLE_COLON" -le 179
           test "$PANDOC_ATTR" -le 32
           test "$FAQPAGES" -ge 200
+          # Inline attribute-block leak (2027-01-01): Pandoc-style `{rel=…}` / `{style=…}` / `{slot-id=…}`
+          # blocks after links/images rendered as LITERAL text on 48 pages; the {.card} ratchet above missed them.
+          ATTR_LEAK=$(grep -rlE '\{(rel|target|style|slot-id|decoding|width|loading)=' public --include='*.html' | wc -l)
+          # Meta-description coverage (2027-01-01): 46 real pages shipped with no description (AdSense low-value signal).
+          # Refresh stubs (alias redirects) are excluded; pagination pages inherit their section's description.
+          NODESC=$(grep -rL 'name=description' public --include='*.html' | xargs -r grep -L 'http-equiv=refresh' | wc -l)
+          echo "attr-block leak pages: $ATTR_LEAK (must be 0)"
+          echo "pages without meta description (non-stub): $NODESC (must be 0)"
+          test "$ATTR_LEAK" -eq 0
+          test "$NODESC" -eq 0
       - name: Setup SSH
         run: |
           mkdir -p ~/.ssh

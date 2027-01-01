@@ -22,7 +22,7 @@ keywords:
 
 - **El feature gaming más importante es QoS adaptativo, que prioriza automáticamente el tráfico de tu juego sobre Netflix y descargas.**
 - **Para latencia mínima: cable Ethernet + router con buen QoS + DNS Cloudflare. El router solo no lo resuelve todo.**
-- **Geo-Filter** evita que el juego te empareje con servidores lejanos (Brasil, Europa), reduciendo ping en shooters competitivos.**
+- **Geo-Filter** evita que el juego te empareje con servidores lejanos (Brasil, Europa), reduciendo ping en shooters competitivos.
 
 Relacionado: [ping alto en gaming](/blog/ping-alto-gaming-mexico-solucion.html) y [cómo configurar QoS](/blog/configurar-qos-router-mexico.html).
 

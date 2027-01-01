@@ -1,7 +1,7 @@
 ---
 title: "eSIM y conectividad para viajar"
 date: 2026-01-01
-description: ""
+description: "eSIM para viajar a México o desde México: comparativas de Airalo, Holafly y planes locales, precios en pesos y compatibilidad de equipos."
 draft: false
 ---
 
@@ -11,7 +11,7 @@ draft: false
 
 # eSIM y viajeros
 
-![Realistic photo illustrating eSIM y viajeros](/images/generated/mejorconexion-mx-esim-viajeros-index-html-hero-30435792.webp){slot-id="30435792faea8975" decoding="async" fetchpriority="high" height="1024" loading="eager" width="1536"}
+![Imagen editorial: viajero activando una eSIM en el aeropuerto](/images/generated/mejorconexion-mx-esim-viajeros-index-html-hero-30435792.webp)
 
 Para viajar, para tener una línea extra, o para no andar cazando chips en el aeropuerto. Aquí te lo explicamos sin rodeos.
 

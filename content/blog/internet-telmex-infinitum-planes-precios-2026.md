@@ -160,7 +160,7 @@ Para comparar con otros proveedores, lee [Telmex vs Izzi vs Totalplay](/planes-i
 
 ## Cómo contratar Telmex Infinitum
 
-1. Verifica disponibilidad en [telmex.com](https://telmex.com/web/hogar/paquetes-de-internet){rel="nofollow noopener" target="_blank"} con tu código postal.
+1. Verifica disponibilidad en [telmex.com](https://telmex.com/web/hogar/paquetes-de-internet) con tu código postal.
 2. Elige el plan según tu uso (revisa [cuántos Mbps necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html)).
 3. Agenda la instalación (3-15 días hábiles).
 4. Ten lista tu identificación oficial (INE, pasaporte, cédula).
@@ -232,6 +232,6 @@ Llama al 800 123 1012 y pregunta si la fibra ya está disponible en tu calle. Si
 - Para entender tu recibo, lee [cómo leer tu recibo de internet](/blog/como-leer-recibo-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telmex](https://telmex.com){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telmex](https://telmex.com)
 
 

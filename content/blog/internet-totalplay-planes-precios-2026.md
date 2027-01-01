@@ -214,6 +214,6 @@ Algunos paquetes promocionales incluyen Netflix por unos meses (3-6 meses). Revi
 - Para entender tu recibo, lee [cómo leer tu recibo de internet](/blog/como-leer-recibo-internet-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Totalplay](https://www.totalplay.com.mx){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Totalplay](https://www.totalplay.com.mx)
 
 

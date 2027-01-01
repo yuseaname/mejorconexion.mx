@@ -1,5 +1,6 @@
 ---
 title: "Mejor eSIM para México: cómo elegir sin pagar de más (2026)"
+description: "Mejor eSIM para viajar a México en 2026: Airalo y Holafly para estancias cortas o plan local de Telcel y AT&T para largas, con precios en MXN."
 slug: "mejor-esim-para-mexico"
 date: 2026-01-01
 author: "Mtro. Daniel Cruz"
@@ -129,6 +130,6 @@ Depende. La eSIM es más conveniente (no tienes que buscar una tienda), pero la 
 - Para verificar compatibilidad de tu teléfono, revisa [celulares compatibles con eSIM](/internet-en-casa/celulares-compatibles-con-esim-mexico.html).
 
 
-**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel eSIM Turista](https://www.telcel.com/viajar-a-mexico/esim){rel="nofollow noopener" target="_blank"}
+**Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Telcel eSIM Turista](https://www.telcel.com/viajar-a-mexico/esim)
 
 

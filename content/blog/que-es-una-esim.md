@@ -174,9 +174,9 @@ Sí, con roaming internacional (verifica costos con tu operador) o comprando una
 
 ## Fuentes y actualización
 
-- [GSMA: eSIM para consumidores](https://www.gsma.com/solutions-and-impact/technologies/esim/){rel="nofollow noopener" target="_blank"}
-- [Apple Support México: configurar una eSIM en iPhone](https://support.apple.com/es-mx/118669){rel="nofollow noopener" target="_blank"}
-- [Telcel: eSIM](https://www.telcel.com/esim){rel="nofollow noopener" target="_blank"}
+- [GSMA: eSIM para consumidores](https://www.gsma.com/solutions-and-impact/technologies/esim/)
+- [Apple Support México: configurar una eSIM en iPhone](https://support.apple.com/es-mx/118669)
+- [Telcel: eSIM](https://www.telcel.com/esim)
 
 **Última revisión editorial:** agosto de 2026. Revisa esta guía cuando cambie de teléfono, operador o método de activación.
 

@@ -1,7 +1,7 @@
 ---
 title: "Ciudades: cobertura y opciones por zona en México"
 date: 2026-01-01
-description: ""
+description: "Cobertura y opciones de internet por ciudad en México: qué proveedor conviene según tu zona y colonia, con datos reales de velocidad y precio."
 draft: false
 ---
 
@@ -14,7 +14,6 @@ Cobertura y realidad local
 
 # Ciudades {#ciudades .page-title}
 
-![Realistic photo illustrating Ciudades](/images/generated/mejorconexion-mx-ciudades-index-html-hero-a4b38328.webp){slot-id="a4b38328399e4688" decoding="async" fetchpriority="high" height="1024" loading="eager" width="1536"}
 
 En México, "sí hay cobertura" no siempre significa "te va a jalar bien". Aquí juntamos guías por ciudad para que elijas con cabeza (y no con coraje).
 

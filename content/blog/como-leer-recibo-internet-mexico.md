@@ -214,7 +214,7 @@ Algunos proveedores la perdonan si llevas cierto tiempo o si negocias. Otros te 
 
 ### ¿Cómo reclamo un cobro injustificado?
 
-Llama a soporte con el detalle del cobro (fecha, monto, concepto). Si no resuelven en 30 días, presenta una queja ante [PROFECO](https://www.gob.mx/profeco){rel="nofollow noopener" target="_blank"} con el número de folio. Lee [cómo quejarse en PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html).
+Llama a soporte con el detalle del cobro (fecha, monto, concepto). Si no resuelven en 30 días, presenta una queja ante [PROFECO](https://www.gob.mx/profeco) con el número de folio. Lee [cómo quejarse en PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html).
 
 ### ¿Puedo cambiar de plan para bajar el precio?
 

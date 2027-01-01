@@ -1,5 +1,6 @@
 ---
 title: "Celulares compatibles con eSIM en México: cómo comprobarlo antes de contratar"
+description: "Cómo saber si tu celular es compatible con eSIM en México: revisa el modelo exacto, el EID, que esté desbloqueado y que tu operador lo soporte."
 slug: "celulares-compatibles-con-esim-mexico"
 date: 2026-01-01
 author: "Mtro. Daniel Cruz"
@@ -105,9 +106,9 @@ Puede ser posible, pero debes confirmar variante regional, desbloqueo, bandas, s
 
 ## Fuentes y actualización
 
-- [Apple Support México: configurar una eSIM](https://support.apple.com/es-mx/118669){rel="nofollow noopener" target="_blank"}
-- [Apple Support: tipos de SIM por modelo y región](https://support.apple.com/en-us/118569){rel="nofollow noopener" target="_blank"}
-- [Telcel: eSIM](https://www.telcel.com/esim){rel="nofollow noopener" target="_blank"}
+- [Apple Support México: configurar una eSIM](https://support.apple.com/es-mx/118669)
+- [Apple Support: tipos de SIM por modelo y región](https://support.apple.com/en-us/118569)
+- [Telcel: eSIM](https://www.telcel.com/esim)
 
 **Última revisión editorial:** agosto de 2026. Verifica modelo, región y políticas del operador cada vez que cambies de teléfono o plan.
 

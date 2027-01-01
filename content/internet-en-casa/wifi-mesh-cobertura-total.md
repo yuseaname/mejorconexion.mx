@@ -1,5 +1,6 @@
 ---
 title: "Wi-Fi Mesh en casa: cobertura total sin zonas muertas"
+description: "Wi-Fi mesh en casa: sistemas de 2 a 3 nodos como TP-Link Deco X20 o Google Nest WiFi que eliminan zonas muertas en casas de 80 a 200 m² en México."
 slug: "wifi-mesh-cobertura-total"
 date: 2026-01-01
 author: "Ing. Roberto Mendoza"
@@ -171,8 +172,8 @@ Busca marcas que actualicen firmware de forma regular. La seguridad y estabilida
 
 **Dónde ver opciones reales:** páginas oficiales con información y condiciones vigentes.
 
--   [TP-Link Deco (mesh)](https://www.tp-link.com/mx/home-networking/deco/){rel="nofollow noopener" target="_blank"}
--   [NETGEAR Mesh (Orbi)](https://www.netgear.com/mx/home/wifi/mesh/){rel="nofollow noopener" target="_blank"}
+-   [TP-Link Deco (mesh)](https://www.tp-link.com/mx/home-networking/deco/)
+-   [NETGEAR Mesh (Orbi)](https://www.netgear.com/mx/home/wifi/mesh/)
 
 **Nota sin humo:** disponibilidad y condiciones pueden cambiar.
 
