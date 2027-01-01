@@ -84,6 +84,25 @@ Audited against Google's published requirements, fetched the same day: Eligibili
 
 **Honest expectation.** An AI-assisted aggregator of public data can pass AdSense, but "low value content" rejections commonly take 2–3 cycles; the decisive factor is demonstrable original value, not cosmetic fixes. Waves 1–3 are executable by the agent; Wave 4 needs the owner.
 
+## Session 2 (2027-01-01 evening) — owner inputs ingested, waves 1 and 3 started, mobile fixed
+
+**Owner inputs:** the CRT 2Q-2026 PDF, the Search Console *Page Indexing* export, and the byline decision ("Mejor Conexión or Edgar Rangel is fine" → real name used).
+
+**GSC Page Indexing diagnosis (export of 2027-01-01):** indexed pages fell from **177 (early Oct) to 113 (late Dec)** while the site sat unchanged — Google is pruning this content on its own, independently of AdSense. Not indexed: 257 pages, of which **122 "Crawled – currently not indexed"** and **50 "Discovered – currently not indexed"** (the indexing face of "low value"), 39 "Not found (404)", 16 "Page with redirect" (alias stubs), 13 "Alternate page with proper canonical", **9 "Blocked due to access forbidden (403)"** (the nav section roots — fixed in session 1), 7 noindex (authors/search, intended), 1 duplicate-canonical. The export is aggregated (no per-URL list); the per-URL *Pages* export would let Wave 2 target exactly the 172 crawled/discovered-not-indexed URLs.
+
+**Shipped this session (all live-verified; runs `53183956062`, `53184920346`):**
+1. **CRT dataset** — `data/cobertura-crt-2q2026.yaml`: national 3G/4G/5G garantizada + diferenciada by operator, 4G garantizada by state for Telcel/AT&T/Movistar, Telcel 5G by state. Every figure transcribed from the PDF's chart pages (the numbers are images, not text) and vision-verified against renders.
+2. **Telcel page refreshed** 4Q-2025 → 2Q-2026 (86.6% 4G, 38.2% 5G, Oaxaca 66.2%, AT&T 26.4% / Movistar 28.0%); corrected a latent error ("99%+ en GDL, MTY" — state-level Telcel is 93.9% Jalisco / 79.2% Nuevo León); the source line now separates the coverage read date (Jan 2027) from the price read date (Aug 2026). CRT data page enriched with the Telcel column.
+3. **Byline → Edgar Rangel** (205 files), author page at `/authors/edgar-rangel.html` in first person (honest method, retraction history), schema `author` = `Person`, policy pages in step; `/authors/equipo.html` and the persona URLs redirect to it.
+4. **Wave 1 (sources):** 11 money pages carry `## Fuentes y fecha de los precios` (official plan pages per provider, price-read basis stated, IFT, PROFECO, CRT). No same-day price read is claimed.
+5. **Wave 3 (consolidation):** 10 thin duplicate-topic pages merged into canonicals (3 unique sections folded in first); sitemap 259 → 249; thin content pages <500 words: 13 → 3.
+6. **Mobile QA at 390px** (Playwright venv, local HTTP serve, before/after readout): comparison tables overflowed the page (telcel scrollW 522, data page 466) and secondary text rendered at 13.17px. Fixed in `assets/css/design-system.css` (`--text-sm` → 0.875rem; tables become their own scroll container ≤640px). After: scrollW 390 everywhere, 0 small-text elements, desktop metrics byte-identical.
+7. Stale numeric-prefixed hrefs (`/blog/04-…`) in `telmex-vs-totalplay` fixed.
+
+**Inventory:** `NUMERIC-CLAIMS-INVENTORY-2027-01-01.md` — 137 → **123 pages remaining** (110 in `blog/`).
+
+**Remaining before resubmitting:** Wave 2 (verify-or-remove over the 123, ~20 per batch) → finish Wave 3 (3 thin pages; duplicate clusters: students ×4, clases-en-linea ×2, routers wifi-6/6e/2026, city pages) → the 36+ alias refresh-stubs → `.htaccess` 301s (GSC counts 16 as "page with redirect") → Wave 4 owner measurement log → GSC request indexing (home + 10 money pages) → ≈2 weeks → resubmit. Owner asks: per-URL GSC *Pages* export (to target the 172 not-indexed URLs precisely).
+
 ## KPIs to track after submission
 
 AdSense site status transitions (Getting ready → Ready) · page RPM and impressions (account) · sessions and bounce (Rybbit, once accessible) · indexed pages and "Crawled – not indexed" (GSC) · CI gate green on every push.

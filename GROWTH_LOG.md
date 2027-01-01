@@ -163,3 +163,16 @@ ADR-007 AdSense restore · descriptions/leaks/privacy · nav 403s, broken images
 
 ### Before resubmitting
 Wave 1 money pages sourced (telcel CRT 4Q25→2Q26 once the PDF is in the repo) → Wave 2 verify-or-remove over the inventory → Wave 3 thin/duplicate consolidation (0 pages <500 words) → Wave 4 owner first-hand measurement log → GSC request indexing for homepage + 10 money pages → wait ≈2 weeks → resubmit.
+
+
+---
+
+## Entry 7 — 2027-01-01 (evening): owner inputs ingested; waves 1+3 started; mobile overflow fixed
+
+Inputs: CRT 2Q-2026 PDF (numbers are chart IMAGES — pdftoppm renders + vision verification), GSC Page Indexing export, byline = Edgar Rangel.
+
+GSC diagnosis: indexed 177 (Oct) → 113 (Dec) on an unchanged site; 122 crawled-not-indexed + 50 discovered-not-indexed; 39 × 404; 16 redirects (alias stubs); 9 × 403 (nav roots, fixed in session 1).
+
+Shipped: `data/cobertura-crt-2q2026.yaml` + telcel page 4Q25→2T26 (incl. a latent "99%+ GDL/MTY" error) · byline Edgar Rangel, `/authors/edgar-rangel.html`, Person schema (cbc6b1f, run 53183956062) · 11 money pages with `## Fuentes y fecha de los precios` · 10 thin duplicates merged (3 sections folded; 3 stale `/blog/04-` hrefs fixed) · mobile 390px: table overflow (scrollW 522/466 → 390) and 13.17px secondary text (→ 0) fixed in `--text-sm` + table scroll rule, desktop identical (0f421eb, run 53184920346). Sitemap 259 → 249. Inventory 137 → 123.
+
+Next: Wave 2 over the 123 (blog first) · finish consolidation (students ×4, clases ×2, routers, cities) · alias stubs → .htaccess 301s · owner measurement log · per-URL GSC Pages export (owner) · request indexing · resubmit after ≈2 weeks.
