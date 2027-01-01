@@ -59,5 +59,31 @@ Audited against Google's published requirements, fetched the same day: Eligibili
 13. Mobile visual + performance QA at 390/1280 — blocked on PSI quota and the Clawbrowser proxy top-up (Discord ask).
 14. Traffic access: share the other Rybbit account's key or move site `095d6520421b` into the portfolio org.
 
+## "Low value content" — diagnosis (owner reported the rejection reason, 2027-01-01) and remediation
+
+**What Google means.** AdSense's site review ("make sure your site's pages are ready": unique, original, relevant content that "contributes your own original content — specialist knowledge, improvement ideas, reviews, or your personal thoughts") rejects as *low value* the profile this site had: hundreds of pages with the same template, specific-looking numbers with no evidence trail, invented "studies", thin pages, duplicate topics, and no identifiable author. It is a content-value verdict, not a technical one — the technical checklist above being green is necessary, not sufficient.
+
+**Quantified (fresh build):**
+- **135 of 258 content pages carry ≥5 specific numeric claims (prices, speeds, percentages, complaint counts) with zero outbound source links** — inventory and per-page worklist: `NUMERIC-CLAIMS-INVENTORY-2027-01-01.md` (119 in `blog/`, 13 of them also thin).
+- **Two pages fabricated evidence** (now replaced, see below): an "original study" of 10,000 speed tests and 5,000 PROFECO complaints with a made-up quality index; and a provider table of "velocidad promedio 2026" and "tasa de quejas PROFECO por 100k" with no source at all.
+- 15 content pages under 500 words; ~15 duplicate-topic clusters; 13 short pages with >30 % boilerplate.
+- Authorship was three invented personas with credentials (ESME-IPN, Tec de Monterrey, UNAM) and an AI-generated headshot — misrepresentative content under the Publisher Policies.
+
+**Done this session (all deployed):**
+1. Honest single-author byline everywhere; persona pages retired with a public retraction note on the author page, editorial policy and corrections log; AI assistance stays declared; the methodology page's honest "no field measurements" stance is now consistent site-wide.
+2. Both fabricated pages replaced with real, cited content: the CRT *Quién es quién en cobertura móvil* 2Q-2026 data page (national 3G/4G/5G garantizada + diferenciada by operator, AT&T/Movistar 4G by state, methodology, what it does not measure, sources), and an honest "what the public data does and doesn't say" page (no complaint-rate ranking published because the denominator is not public).
+3. Newsletter form (posted to `#`) hidden.
+4. Earlier today: navigation, broken images, unclickable related cards, duplicate H1s, ad label wording, descriptions, literal-code leaks — all fixed and gated in CI.
+
+**Remaining waves (in order) before resubmitting:**
+- **Wave 1 — money pages (≈15 pages).** The 4 provider comparison pages, the "mejor internet" hub pages and the top-traffic articles: every figure either gets a dated primary source or is removed/restated as orientative; add a `## Fuentes` block; refresh the telcel page's CRT figures from 4Q-2025 to 2Q-2026 once the PDF is available (it is login-walled for automated fetch: owner downloads it from portal.crt.gob.mx and drops it in the repo).
+- **Wave 2 — integrity sweep over the inventory (135 pages).** Verify-or-remove per the rule in the inventory file; do it in batches of ~20, blog first. Any page that cannot be sourced becomes an honest explainer or is merged.
+- **Wave 3 — consolidation.** Thin pages merged/expanded (0 pages <500 words); duplicate-topic clusters resolved with a canonical + alias redirect.
+- **Wave 4 — genuine first-hand value (owner).** The strongest signal a sole author can add is real experience: a dated log of the owner's own connection (speed tests at peak/off-peak with screenshots, router tested at home) published as "Lo que medimos en casa", linked from the methodology. Optional but decisive for E-E-A-T.
+- **Then:** request indexing in Search Console for the homepage and the 10 money pages, wait for recrawl (≈2 weeks) so the reviewer's crawl sees the fixed site, and resubmit.
+
+**Honest expectation.** An AI-assisted aggregator of public data can pass AdSense, but "low value content" rejections commonly take 2–3 cycles; the decisive factor is demonstrable original value, not cosmetic fixes. Waves 1–3 are executable by the agent; Wave 4 needs the owner.
+
 ## KPIs to track after submission
+
 AdSense site status transitions (Getting ready → Ready) · page RPM and impressions (account) · sessions and bounce (Rybbit, once accessible) · indexed pages and "Crawled – not indexed" (GSC) · CI gate green on every push.

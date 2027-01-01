@@ -145,3 +145,21 @@ Full report: `ADSENSE-READINESS-AUDIT-2027-01-01.md` (requirement-by-requirement
 
 ### Verdict
 Technically ready; before submitting: owner reads (AdSense site status; bylined authors' credentials real), owner decision (dead `action="#"` newsletter form → hide or wire ESP), content wave (15 pages < 500 words, ~15 duplicate-topic clusters, sourcing on 179 pages). Unmeasured: mobile/performance (PSI quota + browser proxy exhausted). Conditional: EEA/UK/CH consent (account-side consent message).
+
+
+---
+
+## Entry 6 — 2027-01-01: "Low value content" rejection — root cause, what was fixed, the wave plan
+
+Owner facts: sole author; AdSense rejected for **low value content**; GSC verified; newsletter hidden.
+
+### Root cause (quantified)
+- 135 of 258 content pages carry ≥5 specific numeric claims with **zero outbound sources** (`NUMERIC-CLAIMS-INVENTORY-2027-01-01.md`).
+- Two pages fabricated evidence (an "original study" of 10,000 speed tests / 5,000 PROFECO complaints with a made-up index; a provider table of invented speeds and complaint rates) — replaced with the official CRT 2Q-2026 coverage data and an honest explainer (commit c695d37, run 53182234184).
+- Three invented author personas with credentials + an AI headshot — retired; single honest byline "Mejor Conexión"; retraction on the author page, editorial policy and corrections log (commit b55b47a, run 53181535677 after a Setup-SSH transient rerun).
+
+### Deployed today (all live-verified)
+ADR-007 AdSense restore · descriptions/leaks/privacy · nav 403s, broken images, dead cards, H1s, label · honest authorship · two fabricated pages replaced · newsletter hidden · `scripts/check_build.py` gate in CI.
+
+### Before resubmitting
+Wave 1 money pages sourced (telcel CRT 4Q25→2Q26 once the PDF is in the repo) → Wave 2 verify-or-remove over the inventory → Wave 3 thin/duplicate consolidation (0 pages <500 words) → Wave 4 owner first-hand measurement log → GSC request indexing for homepage + 10 money pages → wait ≈2 weeks → resubmit.
