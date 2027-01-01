@@ -129,3 +129,19 @@ Homepage title/description/`google-adsense-account` + loader + 1 slot · `ads.tx
 5. Thin/odd: `herramientas.html` 75 words; `ajustes-router` reuses one image 4×; `cobertura/puebla|queretaro` are 2026-01 placeholders vs GDL/MTY with Respuesta Rápida.
 6. Traffic access: share the other Rybbit account's key or move site `095d6520421b` into the portfolio org; then a deep-dive before any content wave.
 7. Visual ad-QA at 390/1280 once Clawbrowser proxy traffic is topped up (Discord ask).
+
+
+---
+
+## Entry 5 — 2027-01-01: Full AdSense-readiness audit → remediation deployed (run 53180224415)
+
+Full report: `ADSENSE-READINESS-AUDIT-2027-01-01.md` (requirement-by-requirement, Google sources fetched same day).
+
+### Found and fixed (commit c14891e, live-verified)
+- **Main navigation was broken on every page**: 8 menu items linked `/section/` → 403 live (uglyURLs emits `/section.html`). Now 200 on all ten targets.
+- 70 broken images on 36 pages (never-generated promptforge paths) removed; 7 wrong-slug + 4 extension-less internal links fixed; `/compare/internet` 404 → real guides; 2 related-lists → 6 never-written articles retargeted.
+- 144 "related" cards were empty unclickable anchors → linked headings. 49 pages with two `<h1>` → one. Ad label → "Anuncios" (ES placement policy wording). 2 stale 2025 titles.
+- New CI gate `scripts/check_build.py` (links/images resolve, single H1) — fails on the old tree (27/61/51), passes now (0/0/0).
+
+### Verdict
+Technically ready; before submitting: owner reads (AdSense site status; bylined authors' credentials real), owner decision (dead `action="#"` newsletter form → hide or wire ESP), content wave (15 pages < 500 words, ~15 duplicate-topic clusters, sourcing on 179 pages). Unmeasured: mobile/performance (PSI quota + browser proxy exhausted). Conditional: EEA/UK/CH consent (account-side consent message).
