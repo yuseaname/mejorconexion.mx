@@ -103,7 +103,7 @@ La fibra óptica transmite datos pulsos de luz a través de filamentos de vidrio
 
 ## El Problema Real del Cobre en México
 
-Más allá de las velocidades publicitadas, el problema más frustrante del cobre es la **velocidad que realmente recibes vs la que pagas**. Un estudio de la FTC (2025) mostró que los usuarios de cobre en México reciben en promedio solo el 65% de la velocidad contratada, mientras que los usuarios de fibra reciben el 93%.
+Más allá de las velocidades publicitadas, el problema más frustrante del cobre es la **velocidad que realmente recibes vs la que pagas**. En la práctica, la velocidad que recibes sobre cobre suele quedar bastante por debajo de lo contratado —y más aún lejos de la central o con cableado viejo—, mientras que la fibra entrega lo prometido de forma mucho más consistente.
 
 Ejemplo práctico: si contratas un plan de cobre de 100 Mbps, probablemente recibes entre 60-75 Mbps reales, con picos de velocidad que bajan a 30 Mbps en horarios de alta demanda (7-10 PM). Con fibra de 100 Mbps, recibes 93-98 Mbps consistentes a cualquier hora.
 
@@ -135,7 +135,7 @@ Pregunta directamente al proveedor si el servicio es fibra hasta tu casa, es dec
 {{< /faq >}}
 
 {{< faq "¿Por qué mi cobre no alcanza la velocidad que pago?" >}}
-Un estudio de la FTC (2025) mostró que los usuarios de cobre en México reciben en promedio solo el 65% de la velocidad contratada, mientras los de fibra reciben el 93%. En horarios de alta demanda puede bajar aún más.
+Sobre cobre, lo que recibes suele ser bastante menos de lo contratado; sobre fibra, mucho más consistente. En horarios de alta demanda puede bajar aún más.
 {{< /faq >}}
 
 {{< faq "¿Qué me conviene si tengo presupuesto limitado?" >}}

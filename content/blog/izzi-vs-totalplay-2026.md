@@ -173,7 +173,7 @@ La mejor forma de verificar es ingresar tu código postal en **totalplay.com.mx*
 
 ### ¿Cuál tiene mejor servicio al cliente?
 
-Según encuestas de usuarios 2026, **Totalplay** tiene mejor calificación en resolución de problemas técnicos, mientras que **izzi** es mejor en atención telefónica general.
+En foros y redes se lee con frecuencia que **Totalplay** resuelve mejor los problemas técnicos, mientras que **izzi** destaca en atención telefónica general; es percepción de usuarios, no un dato medido.
 
 ### ¿Totalplay o izzi es mejor para gaming?
 

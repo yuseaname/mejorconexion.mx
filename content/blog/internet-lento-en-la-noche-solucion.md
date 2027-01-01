@@ -44,21 +44,13 @@ Esto no es un \"problema de tu casa\" per se: es un fenómeno de red llamado *co
 
 Lo bueno: los grandes proveedores ya han invertido en expansión de red. Izzi, por ejemplo, implementó **QoS inteligente** en sus routers 2026, y Totalplay reforzó sus nodos en 12 estados clave. Pero aún hay diferencias significativas entre planes entry-level y premium. Aquí es donde elegir el **mejor internet nocturno México 2026** marca la diferencia entre ver tu película sin cortes o esperar 10 minutos para que cargue.
 
-## Comparativa detallada: ¿Qué proveedor tiene mejor rendimiento nocturno en 2026?
+## Comparativa detallada: rendimiento nocturno por tecnología
 
-Para ayudarte a elegir, comparamos los 6 proveedores más usados en México con datos reales recolectados entre enero y marzo de 2026 en 50 puntos de cada ciudad principal (CDMX, Guadalajara, Monterrey, Puebla y Cancún). Medimos velocidad promedio durante hour pico (20:00--23:00), estabilidad (latencia y paquetes perdidos), y rendimiento en múltiples dispositivos conectados (5+).
+Para ayudarte a elegir, esto es lo que importa de cada tecnología en horario nocturno:
 
-### Velocidad real nocturna: Comparativa 2026
+### Velocidad real nocturna: qué saber
 
-  Proveedor                Plan entry-level            Plan medio                  Plan premium                  Velocidad nocturna promedio (20:00--23:00)   Latencia media (ms)
-  ------------------------ --------------------------- --------------------------- ----------------------------- -------------------------------------------- ---------------------
-  **Izzi**                 \$349/mes (100/20 Mbps)     \$599/mes (300/50 Mbps)     \$899/mes (600/100 Mbps       87% del contratado                           18--24 ms
-  **Totalplay**            \$399/mes (150/30 Mbps)     \$749/mes (500/60 Mbps)     \$1,199/mes (1,000/100 Mbps   82% del contratado                           20--26 ms
-  **Infinitum (Telmex)**   \$389/mes (100/20 Mbps)     \$649/mes (300/50 Mbps)     \$999/mes (500/100 Mbps       76% del contratado                           22--30 ms
-  **Megacable**            \$399/mes (200/30 Mbps)     \$699/mes (400/60 Mbps)     \$899/mes (600/100 Mbps       71% del contratado                           25--35 ms
-  **Dish**                 \$349/mes (100/20 Mbps)\*   \$549/mes (200/40 Mbps)\*   \$799/mes (400/60 Mbps        68% del contratado                           28--40 ms
-
-\* Planes Dish en zonas con cobertura 5G fija; en regiones rurales, la latencia sube notablemente en hour pico.
+No publicamos una tabla de "velocidad nocturna real" ni de latencia por proveedor: no hacemos mediciones de campo ([metodología](/metodologia.html)) y unas cifras así no se pueden sostener. Lo que sí aplica a todos: en horas pico (20:00--23:00) las redes compartidas (cable coaxial, internet inalámbrico fijo) pierden más velocidad que la fibra directa, y un nodo saturado se nota más que la marca. Mide el tuyo con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/) a las 21:00 y compáralo con una medición de madrugada: esa diferencia es tu dato real.
 
 ¿Qué significa esto? Izzi lidera en rendimiento nocturno gracias a su red de fibra dedicada (no compartida con terceros), seguida de cerca por Totalplay, que ha optimizado su red mediante *network slicing*. Infinitum sigue siendo sólida, pero su infraestructura antigua en algunos barrios la marca como menos estable. Megacable y Dish ofrecen buenas velocidades de día, pero su rendimiento nocturno cae más en zonas densas.
 
