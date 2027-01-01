@@ -108,7 +108,7 @@ Los precios y la disponibilidad cambian por zona. Algunos proveedores locales (W
 |---|---|---|---|
 | Instalación | Rápida (enchufar módem) | Requiere obra civil | Requiere cableado coaxial |
 | Estabilidad | Media (depende de señal) | Alta | Media |
-| Latencia | 30-80 ms | 5-20 ms | 15-40 ms |
+| Latencia | Medio | Bajo | Bajo-medio |
 | Velocidad de subida | Baja (asimétrica) | Alta (a menudo simétrica) | Baja (asimétrica) |
 | Mejor para | Zona sin cable, respaldo | Hogar con uso intensivo | Alternativa si no hay fibra |
 | Precio mensual | $200-$400 MXN | $300-$600 MXN | $250-$500 MXN |

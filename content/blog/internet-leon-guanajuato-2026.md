@@ -38,6 +38,8 @@ León es la ciudad más grande del Bajío y un hub industrial del calzado. Su in
 | Megacable | Cable coaxial | Colonias populares, oriente | 50 Mbps - 300 Mbps | $299 MXN/mes |
 | Telcel Hogar | Fibra/4G fijo | Selecta, creciendo | 100 Mbps - 500 Mbps | $449 MXN/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Internet por zona de León
 
 ### Centro y zona histórica
@@ -112,9 +114,21 @@ León tiene un clima semiárido con veranos calurosos y lluvias torrenciales en 
 2. **Compara precios y planes**: usa las tablas de este artículo como referencia. No confíes solo en el precio promocional; pregunta el precio regular del mes 7+.
 3. **Llama o contrata en línea**: en línea suele tener mejores promociones que sucursal.
 4. **Agenda instalación**: la mayoría de proveedores instalan en 3-7 días hábiles.
-5. **Verifica la velocidad real**: tras la instalación, mide con speedtest.net. Si no llegas al 80% de la velocidad contratada, reporta inmediatamente.
+5. **Verifica la velocidad real**: tras la instalación, mide con speedtest.net. Si de forma consistente no llegas cerca de lo contratado (por ejemplo, menos del 80%), reporta.
 
 Para una guía detallada, lee [cómo contratar internet en México](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+
+## Cobertura móvil en Guanajuato (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Guanajuato en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Guanajuato |
+|---|---|
+| **Telcel 4G** | 92.06% |
+| **AT&T 4G** | 70.48% |
+| **Movistar 4G** | 71.15% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
 
 ## Preguntas Frecuentes
 
@@ -137,3 +151,14 @@ Sí, Totalplay tiene fibra en la mayoría de fracciones de Panorámico y Cumbres
 {{< faq "¿León tiene buen internet para la industria del calzado?" >}}
 Sí. La industria del calzado se beneficia de la fibra para subir catálogos, gestión en la nube y videollamadas. Totalplay Empresas y enlaces dedicados de Telmex son las mejores opciones para PYMEs y fabricantes.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

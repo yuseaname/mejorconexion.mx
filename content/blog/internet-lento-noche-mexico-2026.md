@@ -140,6 +140,8 @@ Para medir bien, lee [cómo hacer un test de velocidad](/guias/como-medir-veloci
 | Router propio WiFi 6 | $800-$1,500 MXN | Alta | Media |
 | [Cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) a fibra | $0-$1,000 MXN inst. | Muy alta | Alta |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Empieza por las opciones gratuitas. Si después de eso sigues lento en la noche por cable, es momento de considerar cambiar de proveedor.
 
 
@@ -183,4 +185,13 @@ Sí, si documentas que recibes significativamente menos de lo que pagas en horar
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

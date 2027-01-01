@@ -22,7 +22,7 @@ keywords:
 
 **Tienes fibra óptica si la roseta de tu pared es tipo SC/APC verde (no coaxial roscado) y la velocidad real supera los 200 Mbps simétricos; Totalplay, Izzi y algunos planes Telmex ya entregan fibra al hogar (FTTH) desde $499/mes por 200 Mbps hasta $899/mes por 500 Mbps.**
 
-- **Prueba rápida**: speedtest debe dar 90%+ de la velocidad contratada, ambos sentidos
+- **Prueba rápida**: speedtest debe acercarse a la velocidad contratada en ambos sentidos
 - **Acción**: revisa la etiqueta del ONT (caja blanca con láser verde)
 
 Para más detalle, consulta [/blog/fibra-optica-vs-cable-mexico/](/blog/fibra-optica-vs-cable-mexico.html).
@@ -161,3 +161,12 @@ Sí. Esta guía es gratuita y está diseñada para ayudar a mexicanos a tomar me
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

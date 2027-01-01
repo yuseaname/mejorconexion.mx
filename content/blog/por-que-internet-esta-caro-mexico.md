@@ -27,6 +27,8 @@ image: "/images/cat-proveedores.webp"
 | Corea del Sur | $20 USD | Fibra masiva, competencia |
 | Brasil | R$80 ($16 USD) | Competencia agresiva |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 México está en el medio: no es el más caro pero tampoco barato. El problema es que el precio es alto RELATIVO al ingreso promedio del mexicano.
 
 
@@ -45,3 +47,14 @@ Para más trucos, lee [internet barato en México](/blog/internet-barato-mexico-
 {{< faq "¿Bajarán los precios del internet en México?" >}}
 Probablemente sí, pero lentamente. La expansión de Totalplay, la entrada de CFE y la presión del IFT están forzando precios a la baja. Sin embargo, México sigue teniendo menos competencia que otros países.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

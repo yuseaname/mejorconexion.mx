@@ -38,7 +38,7 @@ Izzi es una subsidiaria de Grupo Televisa. Originalmente conocida como Cablevisi
 | Izzi 500 | 500 Mbps | 25-30 Mbps | $799 | $999 | Internet + TV + Phone |
 | Izzi 1000 | 1 Gbps | 30-50 Mbps | $999 | $1,299 | Todo incluido |
 
-**Nota crítica**: Los precios promocionales suben 30-50% después de 6-12 meses. Verifica el precio regular antes de firmar. Muchos usuarios se sorprenden cuando la factura sube de $449 a $599 después del año.
+**Nota crítica**: Los precios promocionales suelen subir de forma notable después de 6-12 meses. Verifica el precio regular antes de firmar. Muchos usuarios se sorprenden cuando la factura sube de $449 a $599 después del año.
 
 ### ¿Qué incluye cada plan?
 
@@ -108,8 +108,8 @@ Para entender por qué la tecnología importa, lee [fibra vs coaxial en México]
 |---------------|----------------|--------------------------|
 | Velocidad de bajada | 100-1000 Mbps | 200-1000 Mbps |
 | Velocidad de subida | 10-50 Mbps | 200-1000 Mbps |
-| Latencia | 30-60 ms | 10-25 ms |
-| Jitter | 5-30 ms | 1-5 ms |
+| Latencia | Medio | Bajo-medio |
+| Jitter | Bajo | Bajo |
 | Saturación horas pico | Alta | Baja-media |
 | Simetría | No | Sí |
 | Bundle TV | Sí (incluido) | No |
@@ -158,7 +158,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional (especialmente en Izzi)
+1. **Promociones engañosas**: Los precios suelen subir de forma notable después del periodo promocional (especialmente en Izzi)
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad

@@ -22,8 +22,8 @@ keywords:
 
 **Si pagas 200 Mbps y solo recibes 30, el problema suele ser Wi-Fi (no cable) o saturación del proveedor en horas pico. Primero prueba por cable Ethernet directo al módem; si ahí llegas a la velocidad, es Wi-Fi. Si por cable tampoco llega, llama a tu operador con resultados de speedtest.**
 
-- **El Wi-Fi 5 en condiciones reales entrega 40-60% de la velocidad del cable; Wi-Fi 6 sube a 70-80%.**
-- **Conecta tu laptop por cable al módem y mide en speedtest.net; si llegas al 80%+ de lo contratado, el problema es Wi-Fi.**
+- **El Wi-Fi 5 en condiciones reales entrega bastante menos que el cable; el Wi-Fi 6 se acerca más.**
+- **Conecta tu laptop por cable al módem y mide en speedtest.net; si te acercas a lo contratado, el problema es Wi-Fi.**
 
 Para más detalle, consulta [diagnosticar internet lento](/guias/que-hacer-si-internet-lento.html).
 
@@ -31,7 +31,7 @@ Para más detalle, consulta [diagnosticar internet lento](/guias/que-hacer-si-in
 ## Preguntas Frecuentes
 
 {{< faq "¿Es normal recibir menos de lo que contrato?" >}}
-Recibir el 80% o más de tu plan es normal por pérdidas técnicas. Si por cable recibes menos del 60%, hay un problema real del proveedor. Recibir el 50% o menos constantemente no es normal y puedes reclamar.
+Recibir algo menos que tu plan por pérdidas técnicas es normal. Si por cable recibes menos del 60%, hay un problema real del proveedor. Recibir el 50% o menos constantemente no es normal y puedes reclamar.
 {{< /faq >}}
 
 {{< faq "¿El proveedor me puede bajar la velocidad sin avisar?" >}}
@@ -60,7 +60,7 @@ Antes de reclamar, mide por cable. Si por cable recibes la velocidad contratada,
 1. Conecta una computadora por cable Ethernet al router.
 2. Cierra todas las descargas y streaming.
 3. Haz un test de velocidad.
-4. Si recibes el 80%+ de tu plan por cable, el proveedor está cumpliendo.
+4. Si por cable te acercas a lo contratado, el proveedor está cumpliendo.
 
 Si por cable recibes menos del 60% de tu plan, hay un problema real del proveedor.
 
@@ -73,9 +73,9 @@ La causa más común de "no me llega la velocidad" es el WiFi. Las paredes, la d
 
 | Situación | Velocidad típica |
 |---|---:|
-| Por cable Ethernet | 90-100% del plan |
-| WiFi 5 GHz cerca del router | 60-80% |
-| WiFi 2.4 GHz cerca | 30-50% |
+| Por cable Ethernet | Cerca de lo contratado |
+| WiFi 5 GHz cerca del router | Bastante menos que el cable |
+| WiFi 2.4 GHz cerca | Mucho menos que el cable |
 | WiFi en habitación lejana | 10-30% |
 
 Si por cable va bien pero por WiFi va mal, arregla tu red inalámbrica. Lee [cómo mejorar el Wi-Fi](/internet-en-casa/como-mejorar-wifi-casa-mexico.html).
@@ -143,4 +143,6 @@ Solo si el problema es de capacidad (necesitas más Mbps). Si el problema es WiF
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

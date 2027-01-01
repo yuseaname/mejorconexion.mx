@@ -53,6 +53,8 @@ Holafly es la opción más popular entre viajeros mexicanos por su simplicidad y
 | **Atención al cliente** | Chat en español, WhatsApp, 24/7 |
 | **App** | iOS y Android |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 **Lo mejor de Holafly:** La app está en español, el proceso de activación toma menos de 2 minutos, y si tienes problemas en tu viaje, el soporte responde rápido por chat. Es la opción sin-complicaciones para la mayoría de viajeros.
 
 **Lo que no me gusta:** Los precios por GB son más altos que opciones como Airalo, y no tienes flexibilidad para recargar — cuando se acaba tu plan, compras otro.
@@ -165,3 +167,13 @@ Si compras una eSIM Holafly o Airalo, puedes contactar al soporte para transferi
 ## Conclusión
 
 Para la mayoría de viajeros mexicanos en 2026, la mejor opción general es **Airalo** por su relación calidad-precio y flexibilidad de pago por GB. Si priorizas la simplicidad y el soporte en español, **Holafly** es la mejor alternativa. **Nomad** destaca en Asia, y **Maya Mobile** es una opción sólida para viajes frecuentes a EE.UU.
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telcel** — [planes pospago](https://www.telcel.com/personas/planes-de-renta) oficiales (precio vigente y cobertura).
+-   **AT&T** — [planes pospago](https://www.att.com.mx/planes/pospago/) oficiales (precio vigente y cobertura).
+-   **Movistar** — [planes pospago](https://www.movistar.com.mx/planes/) oficiales (precio vigente y cobertura).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

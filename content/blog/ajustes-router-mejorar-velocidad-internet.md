@@ -22,14 +22,14 @@ keywords:
 
 ## Respuesta Rápida
 
-**Cambiar el canal WiFi a uno menos saturado (1, 6 u 11 en 2.4 GHz), activar QoS para priorizar tráfico y subir el router a 1.5 m de altura puede devolverte entre 30% y 60% de velocidad sin pagar un solo peso extra.**
+**Cambiar el canal WiFi a uno menos saturado (1, 6 u 11 en 2.4 GHz), activar QoS para priorizar tráfico y subir el router a 1.5 m de altura puede devolverte buena parte de la velocidad sin pagar un solo peso extra.**
 
 - **Impacto promedio**: de 25 Mbps a 80 Mbps en una red típica de 100 Mbps Infinitum
 - **Acción**: entra a `192.168.1.1` o `192.168.0.1`, cambia el canal automático por uno fijo
 
 Para más detalle, consulta [/blog/como-mejorar-wifi-en-casa-guia-2026/](/blog/como-mejorar-wifi-en-casa-guia-2026.html).
 
-**Tu router puede estar robándote hasta el 60% de la velocidad que ya pagas.** Esta guía es para cualquier persona en México que tiene internet pero siente que no alcanza lo prometido --- especialmente si usas el router que te dio tu proveedor sin configurarlo. En 30 minutos aprenderás a cambiar la ubicación, el canal WiFi y las configuraciones clave para recuperar la velocidad real de tu conexión.
+**Tu router puede estar robándote buena parte de la velocidad que ya pagas.** Esta guía es para cualquier persona en México que tiene internet pero siente que no alcanza lo prometido --- especialmente si usas el router que te dio tu proveedor sin configurarlo. En 30 minutos aprenderás a cambiar la ubicación, el canal WiFi y las configuraciones clave para recuperar la velocidad real de tu conexión.
 
 *Actualizado: Marzo 2026 · Probado con routers de Telmex, Izzi, Totalplay y Megacable*
 
@@ -52,7 +52,7 @@ Tu proveedor de internet te vende 100 Mbps. Pero en tu celular solo recibes 30 M
 
   Factor                             Impacto en Velocidad
   ---------------------------------- ----------------------
-  Ubicación incorrecta               -40 a -60%
+  Ubicación incorrecta               Impacto alto
   Canal saturado                     -20 a -50%
   Firmware desactualizado            -10 a -30%
   Dispositivos antiguos conectados   -5 a -20%
@@ -335,3 +335,14 @@ Tu internet puede ser mucho más rápido sin cambiar de proveedor. Empieza con l
 -   [Internet Lento en la Noche](/blog/internet-lento-en-la-noche-2026.html) --- Si tu conexión se cae en horas pico, esto es lo que pasa
 -   [Izzi vs Totalplay vs Telmex vs Megacable](/blog/izzi-vs-totalplay-telmex-megacable-2026.html) --- Compara proveedores con datos reales
 -   [Internet para Trabajo Remoto](/blog/internet-trabajo-remoto-2026.html) --- Lo que necesitas si trabajas desde casa
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

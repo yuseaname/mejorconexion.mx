@@ -48,7 +48,7 @@ La fibra óptica transmite datos pulsos de luz a través de filamentos de vidrio
 | **Velocidad máxima** | 10 Gbps (teórica) | 300 Mbps (típica máxima) |
 | **Velocidad real contratada** | Suele acercarse a lo contratado de forma consistente | Suele quedar por debajo, sobre todo lejos de la central o con cableado viejo |
 | **Subida simétrica** | Sí (misma velocidad subida y bajada) | No (subida 5-15% de bajada) |
-| **Latencia** | 1-5 ms | 15-50 ms |
+| **Latencia** | Bajo | Bajo-medio |
 | **Degradación por distancia** | Casi nula | Significativa |
 | **Interferencias** | Ninguna | Si (eléctricas, clima) |
 | **Vida útil de infraestructura** | 25+ años | 15-20 años |

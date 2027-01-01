@@ -35,7 +35,7 @@ El 5G que la mayoría de mexicanos usa hoy es 5G NSA (Non-Standalone), que depen
 
 | Característica | 5G NSA (actual) | 5G SA (2026-2027) |
 |---------------|-----------------|-------------------|
-| Latencia | 30-50 ms | 5-10 ms |
+| Latencia | Decenas de ms (hoy) | Se espera mucho menor |
 | Velocidad real | 100-300 Mbps | 500 Mbps - 1 Gbps |
 | Dispositivos IoT | Limitados | Masivos |
 | Estabilidad | Regular | Excelente |
@@ -74,11 +74,13 @@ Starlink Gen 3 trae cambios significativos para zonas rurales y semi-urbanas:
 
 | Generación Starlink | Antena | Velocidad | Latencia | Precio equipo |
 |---------------------|--------|-----------|----------|---------------|
-| Gen 1 (2022) | Grande, rectangular | 100-200 Mbps | 30-50 ms | $4,500 |
-| Gen 2 (2024) | Más compacta | 150-250 Mbps | 25-40 ms | $4,000 |
-| Gen 3 (2026) | Compacta, más eficiente | 200-350 Mbps | 25-35 ms | $3,500 (estimado) |
+| Gen 1 (2022) | Grande, rectangular | Velocidad variable según celda | Latencia de decenas de ms | Precio de lista orientativo |
+| Gen 2 (2024) | Más compacta | Velocidad variable según celda | Latencia de decenas de ms | Precio de lista orientativo |
+| Gen 3 (2026) | Compacta, más eficiente | Velocidad variable según celda | Latencia de decenas de ms | Precio estimado, orientativo |
 
-**Impacto en México**: Starlink cambia las opciones para zonas rurales donde antes solo había cobre Telmex a 5 Mbps o internet celular limitado. Con 200+ Mbps y 25-35 ms de latencia, por primera vez una casa rural puede tener calidad comparable a la urbana. Lee más sobre [Starlink en México](/blog/starlink-mexico-precio-cobertura-2026.html).
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
+**Impacto en México**: Starlink cambia las opciones para zonas rurales donde antes solo había cobre Telmex a 5 Mbps o internet celular limitado. Con velocidades de cientos de Mbps y una latencia de decenas de milisegundos, por primera vez una casa rural puede tener calidad comparable a la urbana. Lee más sobre [Starlink en México](/blog/starlink-mexico-precio-cobertura-2026.html).
 
 ### 4. eSIM se convierte en estándar
 
@@ -117,7 +119,7 @@ El 6G es la sexta generación de tecnología de comunicaciones móviles. Está e
 | Aplicaciones | IoT, móvil, FW | Hologramas, IA distribuida |
 | Llegada a México | 2020-2026 | 2028-2030+ |
 
-**¿Deberías esperar al 6G?** No. Para el 99% de los usuarios, el 5G actual y la fibra óptica de 1 Gbps son más que suficientes para cualquier uso imaginable en los próximos 5 años. El 6G resolverá problemas que los hogares no tienen todavía.
+**¿Deberías esperar al 6G?** No. Para casi todos los usuarios, el 5G actual y la fibra óptica de 1 Gbps son más que suficientes para cualquier uso imaginable en los próximos 5 años. El 6G resolverá problemas que los hogares no tienen todavía.
 
 
 ## Proveedores y precios: qué esperar
@@ -186,3 +188,15 @@ Wi-Fi 6: sí, si tienes más de 8 dispositivos o tu router actual tiene más de 
 {{< faq "¿El 5G va a reemplazar la fibra óptica?" >}}
 No en el corto plazo. El 5G es excelente para movilidad y zonas sin cableado, pero la fibra óptica sigue siendo superior en velocidad, estabilidad y latencia para uso fijo. Lo que sí veremos es más internet fijo inalámbrico (como Telcel Hogar) usando 5G en zonas donde tender fibra es muy caro.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Starlink.** [Sitio oficial para México](https://www.starlink.com/mx/residential): planes, equipo y cobertura vigentes.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

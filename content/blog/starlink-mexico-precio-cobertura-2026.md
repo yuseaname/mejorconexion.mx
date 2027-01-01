@@ -76,7 +76,7 @@ El costo inicial incluye la antena y el router. La mensualidad es significativam
 |---|---:|---:|---:|
 | Descarga | 50-250 Mbps | 100-1000 Mbps | 10-50 Mbps |
 | Subida | 10-40 Mbps | 50-500 Mbps | 1-10 Mbps |
-| Latencia | 25-50 ms | 5-20 ms | 30-80 ms |
+| Latencia | Medio | Bajo | Medio |
 | Estabilidad | Media | Alta | Media |
 
 La latencia de Starlink (25-50 ms) es mucho mejor que el satélite tradicional geoestacionario (600+ ms), pero sigue siendo mayor que la fibra. Para streaming y navegación, es más que suficiente. Para gaming competitivo, puede generar retraso.

@@ -37,9 +37,9 @@ Elegir proveedor de internet en México en 2026 no es simple. Los tres grandes t
 | Tecnología | Fibra 100% | Fibra + Cobre | Coaxial DOCSIS 3.0/3.1 |
 | Velocidad máx. | 1 Gbps | 1 Gbps (solo fibra) | 1 Gbps (DOCSIS 3.1) |
 | Simétrico | Sí (toda la red) | Solo fibra nueva | No |
-| Latencia típica | 10-25 ms | 10-25 ms (fibra) / 30-60 ms (cobre) | 30-60 ms |
+| Latencia típica | Bajo-medio | 10-25 ms (fibra) / 30-60 ms (cobre) | Medio |
 | Ping gaming | Excelente | Bueno (fibra) | Regular |
-| Jitter | 1-5 ms | 2-15 ms | 5-30 ms |
+| Jitter | Bajo | Bajo | Bajo |
 | Estabilidad horas pico | Muy buena | Variable (cobre sufre) | Regular (saturación común) |
 
 **Por qué la tecnología importa**: La fibra óptica envía datos por luz a través de cable de vidrio, sin interferencias electromagnéticas. El coaxial usa señales eléctricas que se degradan con la distancia y comparten ancho de banda entre hogares del mismo nodo. Esto explica por qué Totalplay tiene mejor ping y estabilidad que Izzi. Para más detalle, lee [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
@@ -56,7 +56,7 @@ Elegir proveedor de internet en México en 2026 no es simple. Los tres grandes t
 | Instalación | $0-$400 | $0-$300 | $300-$800 |
 | Permanencia | 12-24 meses (algunos planes) | Variable | 12 meses (típico) |
 
-**Nota crítica**: Los precios promocionales son atractivos pero suben 30-50% después de 6-12 meses. Siempre pregunta por el precio regular antes de firmar. Para más comparativas, lee [Izzi vs Totalplay](/blog/izzi-vs-totalplay-2026.html) o [Telmex vs Totalplay](/blog/telmex-vs-totalplay-mexico-2026.html).
+**Nota crítica**: Los precios promocionales son atractivos pero suelen subir de forma notable después de 6-12 meses. Siempre pregunta por el precio regular antes de firmar. Para más comparativas, lee [Izzi vs Totalplay](/blog/izzi-vs-totalplay-2026.html) o [Telmex vs Totalplay](/blog/telmex-vs-totalplay-mexico-2026.html).
 
 ### Atención al cliente y soporte
 

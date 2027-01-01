@@ -41,7 +41,7 @@ Depende de la zona. Donde Totalplay tiene fibra directa, suele ser más estable 
 {{< /faq >}}
 
 {{< faq "¿Los precios promocionales de Izzi duran para siempre?" >}}
-No. Las promociones de bienvenida típicamente duran 6-12 meses y luego suben 30-50%. Exige precio fijo por escrito antes de firmar el contrato.
+No. Las promociones de bienvenida típicamente duran 6-12 meses y luego suben de forma notable. Exige precio fijo por escrito antes de firmar el contrato.
 {{< /faq >}}
 
 {{< faq "¿Puedo usar mi propio router con Izzi?" >}}

@@ -100,8 +100,8 @@ Para entender por qué la tecnología importa, lee [fibra vs coaxial](/internet-
 |---------------|--------------------|---------------------------------|
 | Velocidad de bajada | 80-600 Mbps | 200-1000 Mbps |
 | Velocidad de subida | 5-30 Mbps | 200-1000 Mbps (Totalplay simétrico) |
-| Latencia | 30-60 ms | 10-25 ms |
-| Jitter | 10-30 ms | 1-5 ms |
+| Latencia | Medio | Bajo-medio |
+| Jitter | Alto | Bajo |
 | Saturación horas pico | Alta | Baja-media |
 | Estabilidad | Variable | Excelente |
 | Precio por Mbps | Económico | Medio-alto |
@@ -191,7 +191,7 @@ Basado en análisis de reseñas en Google, Facebook, Twitter/X y foros mexicanos
 |----------|-----------|-----------|--------|------|
 | Precio más bajo | $299 (80 Mbps) | $399 (200 Mbps) | $299 (50 Mbps cobre) | $349 (100 Mbps) |
 | Velocidad subida | 5-30 Mbps | 200-1000 Mbps | 30-100 Mbps | 10-20 Mbps |
-| Latencia | 30-60 ms | 10-25 ms | 10-25 ms (fibra) | 30-60 ms |
+| Latencia | Medio | Bajo-medio | 10-25 ms (fibra) | Medio |
 | Saturación | Alta | Baja | Variable | Alta |
 | Bundle TV | Excelente | No | No | Excelente |
 | Cobertura rural | Limitada | Limitada | Muy amplia | Limitada |
@@ -207,7 +207,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional (especialmente en Megacable)
+1. **Promociones engañosas**: Los precios suelen subir de forma notable después del periodo promocional (especialmente en Megacable)
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad

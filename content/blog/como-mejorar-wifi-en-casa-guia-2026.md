@@ -31,7 +31,7 @@ En esta guía te explico las causas reales de la mala señal Wi-Fi y cómo soluc
 ## ¿Por Qué Tu Wi-Fi Es Lento? Las Causas Reales
 
 ### 1. El router está mal posicionado
-El 70% de los problemas de Wi-Fi se solucionan moviendo el router. La mayoría de personas lo tienen en un rincón, dentro de un mueble, o junto a aparatos electrónicos.
+Muchos problemas de Wi-Fi se solucionan moviendo el router. La mayoría de personas lo tienen en un rincón, dentro de un mueble, o junto a aparatos electrónicos.
 
 **Posiciones MÁS MALAS:**
 - Detrás de la TV o dentro de un mueble cerrado
@@ -52,7 +52,7 @@ Tu Wi-Fi comparte el espectro de 2.4 GHz con Bluetooth, micrófonos inalámbrico
 Un router básico de Telmex o Izzi maneja cómodamente 10-15 dispositivos. Pero si tienes 3 smartphones, 2 laptops, 2 Smart TVs, consolas de videojuegos, impresora, cámaras Ring y una nevera conectada, estás sobrecargando el equipo.
 
 ### 4. Paredes de concreto
-En México, las construcciones de block y concreto son los peores enemigos del Wi-Fi. Una pared de block puede reducir la señal entre 50-80%. Si tu casa tiene varios muros de concreto entre el router y tu cuarto, necesitas una solución más allá del router básico.
+En México, las construcciones de block y concreto son los peores enemigos del Wi-Fi. Una pared de block puede reducir la señal de forma notoria. Si tu casa tiene varios muros de concreto entre el router y tu cuarto, necesitas una solución más allá del router básico.
 
 ## Soluciones Gratuitas: Lo Que Puedes Hacer Hoy
 
@@ -118,7 +118,7 @@ Un sistema mesh es la solución definitiva para casas grandes o con varios pisos
 |---------------|-----------|-------------|
 | **Nombre de red** | Crea una red separada ("MiRed_EXT") | Misma red en toda la casa |
 | **Transición entre equipos** | Manual, se desconecta al moverte | Automática y sin interrupción |
-| **Velocidad** | Reducida al 50% en la mayoría | Mantiene alta velocidad |
+| **Velocidad** | Suele reducirse de forma notoria | Suele mantenerse alta |
 | **Escalabilidad** | Un solo repetidor por router | Agregas nodos según necesites |
 | **Administración** | Básica | App con diagnóstico, control parental, QoS |
 
@@ -155,6 +155,8 @@ Un sistema mesh es la solución definitiva para casas grandes o con varios pisos
 | Necesitas máxima velocidad en un punto fijo | Cable Ethernet directo | $80-$200 MXN |
 | Muros de concreto muy gruesos | Adaptadores Powerline | $600-$1,500 MXN |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Un Paso que Muchos Olvidan: Actualiza el Firmware
 
 Los routers reciben actualizaciones de firmware que corrigen bugs, mejoran el rendimiento y parchean vulnerabilidades de seguridad. Si tu router es de Telmex, Izzi o Totalplay, las actualizaciones suelen ser automáticas, pero no siempre.
@@ -169,7 +171,7 @@ No necesitas pagar más por internet si el problema es tu Wi-Fi. Empieza con las
 ## Preguntas Frecuentes
 
 {{< faq "¿Por qué mi WiFi es rápido cerca del router y lento en el cuarto?" >}}
-Las paredes de block y concreto son el peor enemigo del WiFi: una sola pared de block puede reducir la señal entre 50% y 80%. Si el router está mal posicionado, la experiencia se degrada mucho en cuartos alejados.
+Las paredes de block y concreto son el peor enemigo del WiFi: una sola pared de block puede reducir la señal de forma notoria. Si el router está mal posicionado, la experiencia se degrada mucho en cuartos alejados.
 {{< /faq >}}
 
 {{< faq "¿Qué solución gratis funciona mejor primero?" >}}
@@ -184,3 +186,13 @@ Un repetidor de doble banda cuesta $400-$1,200 MXN y sirve para departamentos co
 Sí, para dispositivos fijos como la Smart TV, consola o PC de escritorio. Un cable Cat 6 de 5 metros cuesta $80-150 MXN y te da la velocidad máxima sin pérdida, sin depender de la señal inalámbrica.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -97,7 +97,7 @@ Para entender las diferencias, lee [internet inalámbrico fijo en México](/inte
 |---|---|---|---|
 | Tecnología | 4G/5G fijo | Fibra óptica | Cable coaxial |
 | Velocidad | 10-50 Mbps | 100-1000 Mbps | 50-500 Mbps |
-| Latencia | 30-80 ms | 5-20 ms | 15-40 ms |
+| Latencia | Medio | Bajo | Bajo-medio |
 | Instalación | Inmediata | 3-15 días | 3-10 días |
 | Mejor para | Zona sin cable/fibra | Uso intensivo | Alternativa |
 

@@ -34,10 +34,12 @@ Antes de comprar, entiende las diferencias:
 |---------------|------------------------|--------------|
 | **Precio** | $300-$1,500 MXN | $2,000-$6,000 MXN |
 | **Red WiFi creada** | Red separada (normalmente) | Una sola red unificada |
-| **Velocidad en zona extendida** | 30-50% de la original | 70-90% de la original |
+| **Velocidad en zona extendida** | Suele perder bastante respecto a la original | Suele conservar la mayor parte |
 | **Transición entre nodos** | Manual (tienes que cambiar de red) | Automática (seamless roaming) |
 | **Setup** | Simple (3-5 min) | Medium (10-15 min) |
 | **Ideal para** | 1-2 zonas muertas puntuales | Casas grandes, 2 pisos |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 **Regla práctica:**
 - **1 zona muerta:** extensor WiFi de $500-$800 MXN
@@ -223,3 +225,14 @@ Técnicamente sí, pero no lo recomiendes. Cada extensor en cadena reduce la vel
 {{< faq "¿El extensor WiFi consume mucha electricidad?" >}}
 No. Un extensor consume entre 5 y 15 W, equivalente a $10-$30 MXN al mes en electricidad. Es despreciable comparado con el router y otros dispositivos.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -59,7 +59,7 @@ La fibra óptica manda datos por cable de vidrio. El internet inalámbrico fijo 
 |---|---|---|
 | Velocidad de descarga | 100-1000+ Mbps | 10-50 Mbps |
 | Velocidad de subida | Alta (a menudo simétrica) | Baja (1-10 Mbps) |
-| Latencia | 5-20 ms | 30-80 ms |
+| Latencia | Baja y estable | Más alta y variable |
 | Estabilidad | Alta | Media (depende de señal celular) |
 | Instalación | Requiere cableado exterior | Solo enchufar módem |
 | Movilidad | Fija (no puedes mudarla) | Puedes llevar el módem a otra casa |
@@ -145,6 +145,8 @@ El precio no debería ser el único factor, pero sí importa. Esto es lo que pue
 | Inalámbrico 4G fijo | $0-$500 MXN | $200-$400 MXN | Módem 4G incluido |
 | WISP local | $500-$1,500 MXN instalación | $250-$400 MXN | Antena + router |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 El costo total a 12 meses incluye instalación prorrateada más el mensual. A veces el inalámbrico sale más barato en el primer año, pero la fibra ofrece más valor por peso si está disponible.
 
 **Regla:** no elijas por los primeros $100 MXN de diferencia. La estabilidad y la velocidad de subida de la fibra compensan el costo extra si tu uso lo requiere.
@@ -154,3 +156,12 @@ Para comparar proveedores específicos, checa [Telmex vs Izzi vs Totalplay](/pla
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

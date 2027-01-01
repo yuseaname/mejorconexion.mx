@@ -176,7 +176,7 @@ Si no hay fibra ni coaxial, un inalámbrico fijo puede servir como solución tem
 -   Revisa si el router incluido soporta tu tamaño de casa.
 -   Confirma cómo se reportan fallas y tiempos de respuesta.
 
-Si cumples estos puntos, reduces el 80% de los problemas comunes.
+Si cumples estos puntos, reduces buena parte de los problemas comunes.
 
 
 ## Errores comunes al elegir por ciudad

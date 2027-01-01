@@ -35,7 +35,7 @@ Para más contexto sobre datos móviles, lee [qué son los datos móviles](/blog
 | Velocidad de bajada (real) | 20-60 Mbps | 200-800 Mbps |
 | Velocidad de subida (real) | 10-30 Mbps | 50-200 Mbps |
 | Velocidad teórica máxima | 150 Mbps | 10,000 Mbps (10 Gbps) |
-| Latencia | 30-80 ms | 10-30 ms |
+| Latencia | Media-alta | Baja |
 | Frecuencias | 700 MHz, 1700-2100 MHz | 600 MHz, 2.5 GHz, 3.5 GHz |
 | Cobertura en México | 85-90% de la población | 15-25% de la población |
 | Consumo de batería | Moderado | Más alto (2026) |

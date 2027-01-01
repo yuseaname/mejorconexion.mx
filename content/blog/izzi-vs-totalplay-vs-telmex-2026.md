@@ -21,7 +21,7 @@ image: "/images/generated/mejorconexion-mx-internet-en-casa-index-html-hero-bfb6
 **Izzi vs Totalplay vs Telmex 2026: Totalplay lidera (4.7/5) en zonas urbanas con fibra pura; Izzi (3.9/5) gana en ciudades medias con cable; Telmex Infinitum (3.7/5) cubre 80% del país con velocidades más bajas. Para 300 Mbps: Totalplay $599, Izzi $799, Telmex $899/mes.**
 
 - **Fibra Totalplay 300**: 5-12 ms, $599/mes - mejor para gamers
-- **Cable Izzi 300**: 25-35 ms, $799/mes - bueno para streaming
+- **Cable Izzi 300**: latencia media, $799/mes (precio de lista orientativo) - bueno para streaming
 - **Acción**: pide tu CP primero en cobertura Izzi y Totalplay; Telmex siempre disponible
 
 Para más detalle, consulta [/blog/izzi-vs-totalplay-2026/](/blog/izzi-vs-totalplay-2026.html).
@@ -456,8 +456,8 @@ Con este sistema, dejas de decidir por impulso y empiezas a decidir por datos.
 
 | Proveedor | Precio/mes | Latencia típica | Mejor para |
 |---|---|---|---|
-| Totalplay | $599 | 5-12 ms | Gamers y home office |
-| Izzi | $799 | 25-35 ms | Streaming y familias |
+| Totalplay | $599 | Baja | Gamers y home office |
+| Izzi | $799 | Media | Streaming y familias |
 | Telmex Infinitum | $899 | Mayor variación | Cobertura amplia |
 
 Para elegir con tu código postal en mano, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
@@ -470,7 +470,7 @@ No confíes en campañas nacionales: confirma disponibilidad por código postal,
 {{< /faq >}}
 
 {{< faq "¿Por qué Totalplay suele ser mejor para gaming que Izzi?" >}}
-Por la latencia: Totalplay fibra va de 5-12 ms, mientras Izzi en cable ronda 25-35 ms. La guía dice que para gaming online priorizas latencia estable y menor jitter, no megas. Un plan con latencia variable te arruina partidas aunque tengas alta velocidad.
+Por la latencia: la fibra de Totalplay suele dar una latencia más baja que el cable de Izzi en horas pico La guía dice que para gaming online priorizas latencia estable y menor jitter, no megas. Un plan con latencia variable te arruina partidas aunque tengas alta velocidad.
 {{< /faq >}}
 
 {{< faq "¿Cómo calculo el costo real de 12 meses y no solo la promo?" >}}

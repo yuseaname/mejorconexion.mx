@@ -169,9 +169,9 @@ Para trabajo remoto, **la velocidad de subida es más importante que la de bajad
 
 | Conexión | Latencia Típica | Estabilidad |
 |----------|-----------------|-------------|
-| WiFi 5 GHz | 15-30 ms | 90-95% |
-| WiFi 2.4 GHz | 20-50 ms | 80-90% |
-| Ethernet | 5-15 ms | 99%+ |
+| WiFi 5 GHz | Baja-media | Suele conservar la mayor parte |
+| WiFi 2.4 GHz | Media-alta | Suele perder bastante |
+| Ethernet | Baja | Cerca de lo contratado |
 
 **Para videollamadas importantes:** Siempre usa cable.
 

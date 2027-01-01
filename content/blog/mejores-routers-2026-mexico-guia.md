@@ -160,7 +160,7 @@ Izzi y Totalplay usan fibra con módems ONT. El proceso es similar: conectas tu 
 | **Wi-Fi 6E (802.11ax ext.)** | 2.4 + 5 + 6 GHz | 9.6 Gbps | Muy baja | Limitada, precio medio-alto |
 | **Wi-Fi 7 (802.11be)** | 2.4 + 5 + 6 GHz | 46 Gbps (teórica) | Ultra baja | Muy limitada, premium |
 
-**Nuestra recomendación:** Wi-Fi 6 es suficiente para el 95% de hogares en 2026. Wi-Fi 6E vale la pena solo si vives en una zona con muchas redes vecinas (edificio de departamentos en CDMX) y necesitas los canales limpios de 6 GHz. Wi-Fi 7 es demasiado temprano — los equipos son caros y no hay suficientes clientes que aprovechen la velocidad.
+**Nuestra recomendación:** Wi-Fi 6 es suficiente para la gran mayoría de los hogares en 2026. Wi-Fi 6E vale la pena solo si vives en una zona con muchas redes vecinas (edificio de departamentos en CDMX) y necesitas los canales limpios de 6 GHz. Wi-Fi 7 es demasiado temprano — los equipos son caros y no hay suficientes clientes que aprovechen la velocidad.
 
 ## Conclusión
 
@@ -185,3 +185,13 @@ El rango medio de $1,500 a $3,500 MXN cubre casas grandes y planes de fibra alta
 Casi todos, pero hay que verificar compatibilidad por proveedor: la guía dedica una sección a qué exige cada compañía mexicana para usar equipo propio sin perder soporte.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

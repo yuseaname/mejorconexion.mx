@@ -37,7 +37,7 @@ Esta es la diferencia más importante. Telmex tiene dos infraestructuras: la vie
 |-------|-------------|------------|
 | Cable al módem | Cable fino verde/amarillo (fibra) | Cable telefónico (RJ11) |
 | Velocidad máx. | Hasta 1 Gbps | 20-50 Mbps |
-| Ping | 10-25 ms | 30-60 ms |
+| Ping | Bajo-medio | Medio |
 | Módem | ONT (optical network terminal) | Módem VDSL |
 | Estabilidad | Excelente | Variable con clima/distancia |
 | Atenuación | Nula | Aumenta con distancia a central |

@@ -18,7 +18,7 @@ keywords:
 
 ## Respuesta Rápida
 
-**Que el internet se desconecte solo en México se debe casi siempre a: saturación del router del proveedor, caída de señal en la fibra/coaxial, interferencia WiFi de vecinos, firmware desactualizado o cables sueltos. El 70% de los casos se resuelven reiniciando el módem correctamente, revisando los cables y actualizando el firmware. Si la caída ocurre varias veces por semana, el problema suele ser del proveedor o del equipo, no de tu configuración.**
+**Que el internet se desconecte solo en México se debe casi siempre a: saturación del router del proveedor, caída de señal en la fibra/coaxial, interferencia WiFi de vecinos, firmware desactualizado o cables sueltos. Muchos casos se resuelven reiniciando el módem correctamente, revisando los cables y actualizando el firmware. Si la caída ocurre varias veces por semana, el problema suele ser del proveedor o del equipo, no de tu configuración.**
 
 - **Reiniciar el módem (30 s apagado, desconectado de la corriente) resuelve la mayoría de las desconexiones temporales.**
 - **Si el problema ocurre a la misma hora (noche o fin de semana), lo más probable es congestión del proveedor en tu zona.**
@@ -133,7 +133,7 @@ Señales claras de que debes cambiar:
 - Más de 5 tickets de soporte en 2 meses sin solución
 - El técnico ya vino 2+ veces y el problema regresa
 - Vecinos con otro proveedor no tienen problemas
-- La velocidad real es menos del 50% de la contratada (consistemente)
+- La velocidad real es bastante menos de la contratada (consistemente)
 
 ## Preguntas Frecuentes
 
@@ -156,3 +156,14 @@ Sí. Los routers que se calientan (por estar encerrados o cerca de otras fuentes
 {{< faq "¿Puedo exigir compensación por las caídas de internet?" >}}
 Legalmente tienes derecho a que se te respete el servicio contratado. Si las caídas son frecuentes y documentadas (guarda fotos de las luces rojas y horarios), puedes exigir un descuento en tu factura o cancelar sin penalización por incumplimiento del proveedor.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -138,7 +138,7 @@ No confíes en los mapas generales: llama al proveedor y pide confirmación escr
 {{< /faq >}}
 
 {{< faq "¿Qué pasa con el precio al terminar la promoción?" >}}
-Las promociones de bienvenida duran entre 6 y 12 meses, y después el precio puede subir entre 30% y 50%. Pide el desglose por escrito antes de firmar, incluyendo el precio real después del mes 6 o 13.
+Las promociones de bienvenida duran entre 6 y 12 meses, y después el precio puede subir de forma notable. Pide el desglose por escrito antes de firmar, incluyendo el precio real después del mes 6 o 13.
 {{< /faq >}}
 
 {{< faq "¿Puedo mudarme a otra ciudad y llevar mi internet?" >}}

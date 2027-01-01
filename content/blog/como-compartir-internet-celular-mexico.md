@@ -115,7 +115,7 @@ El hotspot no es un reemplazo de internet fijo. Tiene limitaciones importantes q
 | Velocidad | Depende de la señal (4G: 10-50 Mbps, 5G: 50-300 Mbps) | Mejor cerca de ventanas |
 | Datos | Consume los GB de tu plan móvil | Cuidado con streaming |
 | Estabilidad | Menor que fibra o cable | Depende de la señal |
-| Latencia | 30-80 ms (no ideal para gaming) | 5G mejora la latencia |
+| Latencia | Media-alta (no ideal para gaming) | Más baja con 5G |
 | Batería | Consume bastante | Conecta al cargador |
 | Dispositivos | 5-10 conectados simultáneamente | Más dispositivos = menos velocidad |
 | Temperatura | El teléfono se calienta | Evita usarlo por horas sin ventilación |
@@ -131,6 +131,8 @@ Algunos planes móviles limitan la velocidad del hotspot después de cierto cons
 | AT&T | Sin Límite Pro $499 | 25 GB | Después: 600 Kbps |
 | Movistar | Sin Límite 300 $299 | 10 GB | Después: 128 Kbps |
 | Movistar | Sin Límite 600 $599 | 20 GB | Después: 2 Mbps |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 **Consejo:** Revisa tu plan antes de depender del hotspot. Si necesitas más de 20 GB/mes de hotspot, un internet fijo es más económico y estable.
 
@@ -183,7 +185,7 @@ Para entender cuántos datos consumes, lee [cuántos GB necesitas al mes](/blog/
 |---|---|---|
 | Velocidad | 10-50 Mbps | 100-1000 Mbps |
 | Estabilidad | Media | Alta |
-| Latencia | 30-80 ms | 5-30 ms |
+| Latencia | Media-alta | Baja con 5G |
 | Datos | Limitados (10-30 GB) | Ilimitados |
 | Costo mensual | Incluido en plan móvil ($299-$599) | $299-$899 aparte |
 | Ideal para | Emergencias, uso temporal | Uso residencial permanente |
@@ -204,7 +206,7 @@ Para comparar opciones de internet fijo, lee [mejor internet en México](/intern
 9. **Desactiva respaldos en la nube** (iCloud, Google Photos) temporalmente.
 10. **Usa compresión de datos** en el navegador (Chrome Lite mode).
 
-Estas acciones pueden reducir el consumo de datos hasta un 60% sin afectar demasiado la experiencia.
+Estas acciones pueden reducir el consumo de datos de forma notable sin afectar demasiado la experiencia.
 
 
 ## Preguntas frecuentes
@@ -246,4 +248,12 @@ Para comparar opciones de internet móvil, lee [mejores planes móviles en Méxi
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -85,10 +85,10 @@ Puede funcionar, pero la latencia suele ser mayor y más variable que con fibra.
 
 | Conexión | Latencia típica (orientativa) | Estabilidad |
 |---|---:|---|
-| Ethernet (cable) | 5-20 ms | Excelente |
-| Wi-Fi 5 GHz (cerca) | 15-40 ms | Buena |
-| Wi-Fi 2.4 GHz | 30-80 ms | Variable |
-| Wi-Fi con repetidor | 50-100 ms | Pobre |
+| Ethernet (cable) | Bajo | Excelente |
+| Wi-Fi 5 GHz (cerca) | Bajo-medio | Buena |
+| Wi-Fi 2.4 GHz | Medio | Variable |
+| Wi-Fi con repetidor | Alto | Pobre |
 
 Para entender por qué el Wi-Fi afecta tanto, lee [cómo mejorar tu Wi-Fi](/internet-en-casa/como-mejorar-wifi-casa-mexico.html).
 

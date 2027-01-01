@@ -99,7 +99,7 @@ Telmex está migrando de cobre (ADSL/VDSL) a fibra óptica. La diferencia entre 
 | Velocidad máxima | Hasta 1 Gbps | 10-50 Mbps típicamente |
 | Velocidad de subida | 50-500 Mbps | 1-10 Mbps |
 | Estabilidad | Alta | Media-baja |
-| Latencia | 10-30 ms | 30-80 ms |
+| Latencia | Baja-media en fibra | Alta y variable en cobre |
 | Degradación por distancia | Nula | Alta (más lejos = más lento) |
 | Disponibilidad | Zonas urbanas y en expansión | Zonas sin fibra aún |
 | Ideal para gaming | Sí | No |

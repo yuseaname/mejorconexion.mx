@@ -200,6 +200,8 @@ Configurar QoS correctamente requiere entender qué IP tiene cada dispositivo. N
 | **Netgear Nighthawk RAX70** | $6,999 | Muy bueno | Casas grandes |
 | **ASUS ROG Rapture GT-AX11000** | $8,499 | Gaming QoS superior | Gaming competitivo |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Lee nuestra [guía de mejores routers gaming](/blog/router-gaming-mexico-2026.html).
 
 ## Preguntas Frecuentes
@@ -223,3 +225,14 @@ Sí. Si configuras la velocidad total de tu plan incorrectamente (ej: pones 1000
 {{< faq "¿Un mesh system tiene QoS?" >}}
 Sí, la mayoría de sistemas mesh modernos (TP-Link Deco, ASUS AiMesh, Linksys Velop) tienen QoS en su app. Es incluso más fácil de configurar que en routers tradicionales porque la app identifica los dispositivos por nombre automáticamente.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

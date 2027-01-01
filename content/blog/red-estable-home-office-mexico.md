@@ -366,7 +366,7 @@ En esos casos, la solución es priorizar subida, mejorar el Wi‑Fi interno y, s
 
 Router en sala, a media altura, sin obstrucciones. Segundo nodo mesh cerca del estudio. Con esa configuración, la señal en el escritorio se mantiene estable y las llamadas no se cortan.
 
-Este tipo de ajuste suele resolver el 80% de problemas sin subir de plan.
+Este tipo de ajuste suele resolver la mayoría de los problemas sin subir de plan.
 
 
 ## Pequeños hábitos que ayudan
@@ -410,4 +410,13 @@ Reubica el router y considera mesh si hay zonas muertas.
 
 Sí, como respaldo, pero revisa tu consumo de datos.
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

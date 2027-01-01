@@ -111,6 +111,8 @@ Las zonas más lejanas del AMM dependen de Telmex (donde llega) o internet satel
 | Megacable | 100 Mbps | $299/mes | Cable/fibra | Opción más económica |
 | Starlink | 100-300 Mbps | $1,100/mes | Satelital | Zonas sin fibra |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para comparar más proveedores, lee [Izzi vs Totalplay](/blog/izzi-vs-totalplay-2026.html).
 
 ## Por qué Monterrey tiene buena cobertura de fibra
@@ -152,6 +154,19 @@ Con tanta competencia en Monterrey, puedes negociar mejores precios. Llama al pr
 
 Monterrey es un hub industrial, y muchas personas viven cerca de zonas industriales en Apodaca, García y Santa Catarina. En estas zonas, la cobertura de fibra puede ser limitada para uso residencial, aunque las empresas tienen acceso a fibra dedicada. Si vives cerca de parques industriales, verifica con Totalplay y Telmex si tienen cobertura en tu calle específica. Las zonas comerciales e industriales suelen tener mejor infraestructura que las colonias residenciales populares aledañas.
 
+## Cobertura móvil en Nuevo León (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Nuevo León en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Nuevo León |
+|---|---|
+| **Telcel 4G** | 79.16% |
+| **AT&T 4G** | 93.25% |
+| **Movistar 4G** | 94.18% |
+| **Telcel 5G garantizada** | 45.38% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor internet en Monterrey en 2026?" >}}
@@ -169,3 +184,14 @@ Las zonas más periféricas del AMM — Cadereyta, Santiago, partes lejanas de G
 {{< faq "¿Vale la pena Megacable en Monterrey?" >}}
 Megacable es la opción más económica ($299/mes a 100 Mbps) y su calidad varía por zona. En colonias céntricas de Monterrey, Guadalupe y San Nicolás funciona aceptablemente. En zonas periféricas puede tener problemas de lentitud en horas pico. Si la estabilidad es crítica, prefiere fibra de Totalplay o Telmex.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

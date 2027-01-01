@@ -18,7 +18,7 @@ image: "/images/cat-velocidad.webp"
 
 ## Respuesta Rápida
 
-**Para medir tu internet correctamente: 1) Conecta por cable Ethernet (no WiFi), 2) Cierra todas las apps que consuman datos, 3) Usa speedtest.net o fast.com, 4) Mide 3 veces en días diferentes. Si recibes menos del 80% de tu velocidad contratada, tienes base para reclamar ante PROFECO.**
+**Para medir tu internet correctamente: 1) Conecta por cable Ethernet (no WiFi), 2) Cierra todas las apps que consuman datos, 3) Usa speedtest.net o fast.com, 4) Mide 3 veces en días diferentes. Si de forma consistente recibes bastante menos de tu velocidad contratada, tienes base para reclamar ante PROFECO.**
 
 - **Herramienta recomendada**: speedtest.net (Ookla) o fast.com (Netflix)
 - **Conexión**: Siempre por cable Ethernet para medición precisa
@@ -36,7 +36,7 @@ Antes de medir, prepara tu entorno correctamente:
 
 | Paso | Por qué importa |
 |------|----------------|
-| **Conecta por cable Ethernet** | El WiFi pierde 30-70% de velocidad vs cable |
+| **Conecta por cable Ethernet** | El WiFi pierde bastante velocidad frente al cable |
 | **Cierra todas las apps** | Netflix, Spotify, descargas consumen ancho de banda |
 | **Usa una computadora** (no celular) | Los celulares miden por WiFi, no por cable |
 | **Reinicia el navegador** | Elimina pestañas que consumen datos |
@@ -77,7 +77,7 @@ Para más detalle, lee nuestra [guía completa de medición](/guias/como-medir-v
 | 8-10 PM | Medición de horas pico (nodo saturado) |
 | Diferentes días | Verificar consistencia |
 
-**Para reclamar**: Mide 3 veces en días diferentes, a la misma hora (preferiblemente mañana). Si consistentemente recibes menos del 80% de tu velocidad contratada, tienes base para una queja.
+**Para reclamar**: Mide 3 veces en días diferentes, a la misma hora (preferiblemente mañana). Si de forma consistente recibes bastante menos de tu velocidad contratada, tienes base para una queja.
 
 
 ## Cómo interpretar los resultados
@@ -114,7 +114,7 @@ Es la velocidad a la que tu internet envía datos (videollamadas, subir archivos
 
 El ping es el tiempo que tarda un paquete en ir y volver del servidor.
 
-| Ping | Calidad | Ideal para |
+| Ping (referencia orientativa) | Calidad | Ideal para |
 |------|---------|------------|
 | < 20 ms | Excelente | Gaming competitivo |
 | 20-40 ms | Muy bueno | Gaming, videollamadas |
@@ -129,7 +129,7 @@ Lee también: [por qué no me llega la velocidad](/blog/velocidad-contratada-no-
 
 ### Error 1: Medir por WiFi
 
-El WiFi pierde 30-70% de velocidad con distancia y obstáculos. Mide SIEMPRE por cable Ethernet para una medición precisa del servicio del proveedor.
+El WiFi pierde bastante velocidad con distancia y obstáculos. Mide SIEMPRE por cable Ethernet para una medición precisa del servicio del proveedor.
 
 | Conexión | Velocidad típica (100 Mbps contratados) |
 |----------|----------------------------------------|
@@ -201,7 +201,7 @@ Presenta tus mediciones y exige solución. Pide un número de reporte.
 | Telmex fibra | 200 | 160-190 Mbps | 140-180 Mbps | 80-95% |
 | Izzi | 200 | 160-190 Mbps | 100-150 Mbps | 50-95% |
 | Megacable | 200 | 150-180 Mbps | 80-120 Mbps | 40-90% |
-| Telcel Hogar | 100 | 50-70 Mbps | 30-50 Mbps | 30-70% |
+| Telcel Hogar (inalámbrico) | variable | depende de la torre | depende de la celda | variable |
 
 **Conclusión**: Totalplay y Telmex fibra cumplen mejor. Izzi y Megacable sufren más en horas pico. Telcel Hogar tiene alta variabilidad.
 
@@ -212,7 +212,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: Los precios suelen subir de forma notable después del periodo promocional
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad
@@ -243,3 +243,7 @@ Depende. Speedtest.net (Ookla) es el estándar de la industria y el más preciso
 {{< faq "¿Es normal que la velocidad varíe entre mediciones?" >}}
 Una variación de 5-10% entre mediciones es normal (diferente ruta, carga del servidor, etc.). Pero si una medición da 90 Mbps y la siguiente da 40 Mbps sin razón clara, hay un problema: puede ser saturación del nodo, interferencia WiFi (si mediste sin cable), o un dispositivo que empezó a consumir datos. Mide siempre en condiciones controladas.
 {{< /faq >}}
+
+## Fuentes
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -404,4 +404,12 @@ Elegir plan con datos reales.
 ### [Planes móviles](/planes-moviles.html) {#planes-moviles}
 Comparar opciones en México.
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telcel** — [planes pospago](https://www.telcel.com/personas/planes-de-renta) oficiales (precio vigente y cobertura).
+-   **AT&T** — [planes pospago](https://www.att.com.mx/planes/pospago/) oficiales (precio vigente y cobertura).
+-   **Movistar** — [planes pospago](https://www.movistar.com.mx/planes/) oficiales (precio vigente y cobertura).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

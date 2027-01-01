@@ -18,7 +18,7 @@ image: "/images/cat-precios.webp"
 
 ## Respuesta Rápida
 
-**El internet barato en México en 2026 arranca en $199-$299/mes para 30-100 Mbps (Totalplay promo, Izzi básico, CFE); las ofertas de bienvenida aplican los primeros 6-12 meses y suben 30-50% después; exige precio fijo por escrito antes de firmar contrato de 12-24 meses.**
+**El internet barato en México en 2026 arranca en $199-$299/mes para 30-100 Mbps (Totalplay promo, Izzi básico, CFE); las ofertas de bienvenida aplican los primeros 6-12 meses y suelen subir de forma notable después; exige precio fijo por escrito antes de firmar contrato de 12-24 meses.**
 
 - **Top barato**: Totalplay 50 Mbps $249, Izzi 100 Mbps $349, Megacable 80 Mbps $299
 - **Acción**: compara con calculadora de precio total a 24 meses, no solo la promo

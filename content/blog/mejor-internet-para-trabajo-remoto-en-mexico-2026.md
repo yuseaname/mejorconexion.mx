@@ -141,6 +141,8 @@ Aquí tienes una tabla comparativa de precios estimados para 2026 (precios sujet
 | **Telmex** | Fibra/Híbrida | 100 Mbps | $700.00 | 36 Meses |
 | **Starlink** | Satélite | 150-250 Mbps | $1,400.00 + Equipo | Sin Contrato |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 *Nota: Los precios pueden variar según la zona geográfica y promociones vigentes en 2026.*
 
 <!-- IMAGE: infographic — Tabla comparativa de precios de planes de internet en México 2026 -->
@@ -224,3 +226,13 @@ Para tomar la mejor decisión, recuerda estos puntos clave:
 3.  **Priorizar la estabilidad y baja latencia sobre la velocidad bruta.** Un plan de 100 Mbps estable es mejor que uno de 1 Giga inestable.
 
 Con la información correcta y las herramientas adecuadas, puedes trabajar desde cualquier parte de México con la misma eficiencia que desde la oficina. ¡Mucho éxito en tu jornada laboral conectada!
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

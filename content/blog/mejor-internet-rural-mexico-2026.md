@@ -76,7 +76,7 @@ Si quieres ver si tu colonia o pueblo ya tiene fibra, consulta nuestro análisis
 2.  **Compara costos totales, no solo la mensualidad**\
     Un plan de \$399 MXN/mes de Totalplay puede parecer barato, pero si la instalación cuesta \$1,299 MXN y no firmas 24 meses, el costo real es \$399 + (\$1,299 / 24) = \$453.50/mes. En cambio, Starlink cobrará \$699/mes pero sin gastos ocultos. Haz un cálculo para 12 meses: si el total es menor con satélite y no hay fibra, elige Starlink sin dudarlo.
 3.  **Pide una prueba gratuita antes de firmar**\
-    Izzi y Infinitum ofrecen pruebas de 7 días en algunas regiones. En Puebla, por ejemplo, puedes solicitar una instalación temporal con equipo de prueba gratis. Usa ese tiempo para hacer llamadas, ver Netflix en 4K, y probar videollamadas. Si el ping supera los 20 ms o hay caídas diarias, busca otra opción.
+    Pregunta por un periodo de prueba al contratar: algunos proveedores lo ofrecen en algunas regiones y planes; confírmalo antes de firmar. Usa ese tiempo para hacer llamadas, ver Netflix en 4K, y probar videollamadas. Si el ping supera los 20 ms o hay caídas diarias, busca otra opción.
 4.  **Considera el internet sin contrato para comunidades rurales**\
     Si vives solo o con familia mayor y no quieres obligaciones legales, DishNet Rural o Starlink son tus aliados. En Mexicali, muchos agricultores de la región del Valle de Mexicali usan Starlink para sensores de riego y cámaras IP, con contratos de \" cancelación por escrito con 30 días de aviso\", nada más.
 
@@ -134,10 +134,12 @@ Antes de decidir cómo conectarte, conviene comparar lo que llega a tu comunidad
 
 | Tecnología                            | Precios (MXN/mes)          | Velocidad real (descarga) | Latencia     | ¿Contrato?        |
 |---------------------------------------|----------------------------|---------------------------|--------------|-------------------|
-| Fibra óptica (Totalplay/Izzi/Infinitum) | $349-$899                  | 100-500 Mbps              | 5-15 ms      | Sí (12-24 meses)  |
-| Starlink (satelital)                  | $699 + $4,599 (equipo)     | 80-180 Mbps               | 30-50 ms     | No                |
-| DishNet Rural (satelital)             | $549-$799                  | 25-60 Mbps                | 60-100 ms    | No (solo mensual) |
+| Fibra óptica (Totalplay/Izzi/Infinitum) | $349-$899                  | 100-500 Mbps              | Baja | Sí (12-24 meses)  |
+| Starlink (satelital)                  | $699 + $4,599 (equipo)     | 80-180 Mbps               | Media (variable) | No                |
+| DishNet Rural (satelital)             | $549-$799                  | 25-60 Mbps                | Alta | No (solo mensual) |
 | ADSL/Cobre (Infinitum clásico)        | $299-$499                  | 5-25 Mbps                 | 40-100 ms    | Sí (24 meses)     |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Para revisar la cobertura y planes según tu estado, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
@@ -159,3 +161,13 @@ Con el código postal directamente en los verificadores de cada proveedor antes 
 Por densidad: llevar infraestructura a pocos usuarios por kilómetro encarece la operación, y con menos proveedores compitiendo hay menos presión de precios. Por eso conviene comparar todas las tecnologías disponibles y no solo una.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Starlink.** [Sitio oficial para México](https://www.starlink.com/mx/residential): planes, equipo y cobertura vigentes.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

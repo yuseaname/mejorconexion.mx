@@ -23,7 +23,7 @@ image: "/images/ip-fija-en-mexico/img-1.webp"
 
 ## Respuesta Rápida
 
-**La IP fija residencial prácticamente desapareció en México: Telmex/Infinitum solo la ofrece en planes empresariales, Izzi y Totalplay la reservan a cuentas de negocio, Megacable históricamente fue el más flexible pero con costo. Para el 90% de los usos caseros (cámaras, NAS, escritorio remoto) NO la necesitas: un DNS dinámico gratuito apunta tu hostname a tu IP actual cada vez que cambia, y Tailscale o ZeroTier resuelven mejor y sin abrir puertos.**
+**La IP fija residencial prácticamente desapareció en México: Telmex/Infinitum solo la ofrece en planes empresariales, Izzi y Totalplay la reservan a cuentas de negocio, Megacable históricamente fue el más flexible pero con costo. Para la mayoría de los usos caseros (cámaras, NAS, escritorio remoto) NO la necesitas: un DNS dinámico gratuito apunta tu hostname a tu IP actual cada vez que cambia, y Tailscale o ZeroTier resuelven mejor y sin abrir puertos.**
 
 - **Cámaras desde el celular**: DDNS + un puerto abierto. Gratis o ~$50 MXN/mes.
 - **Entrar a tu red como si estuvieras en casa**: Tailscale o ZeroTier (VPN malla), sin abrir nada.
@@ -58,7 +58,7 @@ Antes de gastar un peso, haz el triage honesto.
 | Cámara IP profesional con NVR remoto para negocio | SÍ recomendado | Plan empresarial con IP fija + monitoreo |
 | Acceso a un DVR local desde fuera sin servicio de nube | SÍ en muchos modelos viejos | IP fija o DDNS (si NO estás en CGNAT) |
 
-**Lectura honesta:** el 70% dice "NO" — sigue leyendo sin comprar nada. El 30% dice "CASI SIEMPRE sí" o "SÍ recomendado" — ahí sí tienes que evaluar.
+**Lectura honesta:** la respuesta suele ser "NO" — sigue leyendo sin comprar nada. El 30% dice "CASI SIEMPRE sí" o "SÍ recomendado" — ahí sí tienes que evaluar.
 
 **Confirma qué tipo de IP tienes hoy:**
 
@@ -69,7 +69,7 @@ Antes de gastar un peso, haz el triage honesto.
 
 ## La Alternativa #1: DNS Dinámico (DDNS) Explicado Sin Tecnicismos
 
-Si NO estás en CGNAT, el DDNS resuelve el 90% de lo que la gente busca cuando pide "IP fija". Y es gratis o cuesta muy poco.
+Si NO estás en CGNAT, el DDNS resuelve la mayor parte de lo que la gente busca cuando pide "IP fija". Y es gratis o cuesta muy poco.
 
 **Qué hace:** un proveedor DDNS te asigna un hostname fijo tipo `tu-casa.ddns.net`. Tu router le avisa al servicio DDNS cada vez que tu IP cambia. Cuando escribes `tu-casa.ddns.net` desde afuera, el servicio te lleva a tu IP actual.
 
@@ -145,6 +145,8 @@ El desglose está en [diferencia entre internet residencial y empresarial en Mé
 | Plan empresarial básico (IP fija + SLA + soporte prioritario) | $1,500–$3,500 MXN | Telmex, Izzi, Totalplay, Megacable |
 | Plan empresarial avanzado (IP fija + IP adicional + soporte 24/7) | $3,500–$8,000 MXN | Varios servicios expuestos |
 | Costo único de instalación / cambio de plan | $0–$1,500 MXN | A veces lo condonan en promoción |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 **Trampas antes de firmar:**
 
@@ -245,3 +247,13 @@ IPv6 sí podría resolver el problema de CGNAT porque cada dispositivo podría t
 **2. Diagrama de capas de CGNAT (casa, capa compartida, internet):** Ilustración técnica limpia, fondo blanco, tres capas horizontales. Capa 1 (casa): ícono de casa con tres dispositivos detrás de un router, etiqueta "Tu LAN 192.168.1.x". Capa 2 (proveedor): caja gris grande con texto "CGNAT — IP compartida 187.190.x.x" y cuatro íconos de casas pequeñas ("múltiples suscriptores"). Capa 3 (internet): globo terráqueo con flecha tachada, etiqueta "tráfico entrante bloqueado". Paleta azul técnico con acentos rojos, 1:1, iconografía plana, sin rostros.
 
 **3. Árbol de decisión visual "¿de verdad necesito IP fija?":** Diagrama de flujo vertical, fondo crema, cinco nodos conectados por flechas. Nodo 1 (verde): "Pregunta 1: ¿para qué la quieres?" con dos ramas. Rama cámaras/NAS (verde) lleva a Nodo 2: "¿estás en CGNAT?". Rama servidor/geolocalización (ámbar) lleva a Nodo 3: "costo por hora caída". Nodo 2 bifurca a Nodo 2a (verde): "DDNS + 1 puerto" y Nodo 2b (ámbar): "app del fabricante o VPN malla". Nodo 3 bifurca a tres niveles de plan empresarial. Cada nodo con ícono pequeño. Paleta verde menta/ámbar/rojo apagado según veredicto. Sans-serif, 9:16, sin rostros, sin logos de proveedores.
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

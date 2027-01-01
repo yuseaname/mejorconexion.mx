@@ -129,7 +129,7 @@ Para comparar, lee [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi
 | Velocidad máxima | 1000 Mbps | 1 Gbps | 1000 Mbps | 500 Mbps |
 | Velocidad de subida | 50-500 Mbps | 50-500 Mbps | 10-100 Mbps | 10-50 Mbps |
 | Estabilidad | Alta | Variable | Media | Media-baja |
-| Latencia | 5-12 ms | 10-30 ms | 20-50 ms | 30-60 ms |
+| Latencia | Baja | Baja-media | Media | Media-alta |
 | Cobertura | Ciudades principales (25%) | Mayor nacional (80%) | Amplia en ciudades (35%) | Ciudades medianas (40%) |
 | Precio base | $349 MXN | $399 MXN | $299 MXN | $250 MXN |
 | Calificación usuarios | 4.7/5 | 3.5/5 | 3.9/5 | 3.2/5 |

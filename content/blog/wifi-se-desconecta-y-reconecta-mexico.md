@@ -18,7 +18,7 @@ keywords:
 
 ## Respuesta Rápida
 
-**Cuando el WiFi se desconecta y se reconecta solo, las causas más comunes son: interferencia de canales, administración de energía del dispositivo (especialmente en Android), driver del adaptador WiFi desactualizado, router con DHCP conflictivo o señal débil. El 80% de los casos se resuelve cambiando el canal WiFi, desactivando el ahorro de batería para la red o acercándose al router. Si solo pasa en un dispositivo, el problema es de ese equipo, no de tu red.**
+**Cuando el WiFi se desconecta y se reconecta solo, las causas más comunes son: interferencia de canales, administración de energía del dispositivo (especialmente en Android), driver del adaptador WiFi desactualizado, router con DHCP conflictivo o señal débil. Muchos casos se resuelven cambiando el canal WiFi, desactivando el ahorro de batería para la red o acercándose al router. Si solo pasa en un dispositivo, el problema es de ese equipo, no de tu red.**
 
 - **Si el WiFi se cae solo en tu celular pero la Smart TV funciona, el problema es del celular, no del router.**
 - **Android y iPhone tienen gestión agresiva de energía que corta el WiFi en reposo; desactivar el ahorro de batería suele resolverlo.**
@@ -90,11 +90,11 @@ Parece obvio, pero muchos usuarios esperan que el WiFi llegue a través de 3 par
 
 | Material | Reducción de señal WiFi |
 |----------|------------------------|
-| Pared de tabique/drywall | 10-20% |
-| Pared de concreto reforzado | 40-60% |
-| Pared con varilla metálica | 50-70% |
-| Espejo grande | 60-80% |
-| Microondas (encendido) | 80-100% en 2.4 GHz |
+| Pared de tabique/drywall | Pérdida leve |
+| Pared de concreto reforzado | Pérdida fuerte |
+| Pared con varilla metálica | Pérdida muy fuerte |
+| Espejo grande | Pérdida muy fuerte |
+| Microondas (encendido) | Interferencia fuerte en 2.4 GHz |
 | Nevera/lavadora (metal) | 40-60% |
 
 **Solución:** mueve el router al centro de la casa, elevado (1.5 m), o instala un [extensor WiFi](/blog/mejor-extensor-wifi-mexico-2026.html).
@@ -158,3 +158,14 @@ El problema es el entorno WiFi, no tu conexión de internet. Cambia el canal del
 {{< faq "¿El WiFi 6 tiene menos desconexiones que el WiFi 5?" >}}
 Sí, con muchos dispositivos. Wi-Fi 6 (802.11ax) usa OFDMA, que maneja mejor múltiples conexiones simultáneas y reduce la latencia. Si tienes 10+ dispositivos, un router Wi-Fi 6 reduce significativamente las desconexiones.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

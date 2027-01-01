@@ -71,7 +71,7 @@ Busca "test de velocidad" en Google y usa cualquiera de las opciones gratuitas. 
 
 | Medida | Qué te dice | Qué buscar |
 |---|---|---:|
-| Descarga (Mbps) | Velocidad para recibir datos | 80%+ de tu plan |
+| Descarga (Mbps) | Velocidad para recibir datos | Cerca de tu plan |
 | Subida (Mbps) | Velocidad para enviar datos | Depende del plan, ideal 10%+ de la descarga |
 | Latencia / Ping (ms) | Tiempo de respuesta de la red | Menos de 50 ms para uso normal |
 | Jitter (ms) | Variación de la latencia | Menos de 10 ms para videollamadas |

@@ -58,6 +58,8 @@ Haz un inventario de todo el equipo que Totalplay te proporcionó:
 | Cables (fibra, coaxial, HDMI) | Varios | Sí | $100-$300 c/u |
 | Adaptador de potencia | Por equipo | Sí | $100-$200 c/u |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 > **Importante:** Si no devuelves el equipo, Totalplay te cobrará estos montos en tu última factura. Guarda todos los recibos de devolución.
 
 ## Cómo cancelar Totalplay paso a paso
@@ -189,3 +191,14 @@ Si no devuelves el modem, decodificadores, controles y cables, Totalplay te cobr
 {{< faq "¿Puedo cancelar Totalplay si me mudo a una zona sin cobertura?" >}}
 Sí, y sin penalización. Si te mudas a una dirección donde Totalplay no tiene cobertura, la empresa no puede cobrarte penalización por cancelación anticipada. Presenta comprobante de tu nueva dirección y solicita la cancelación sin cargo. Para más tips, lee [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

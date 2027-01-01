@@ -120,13 +120,13 @@ Estos son valores típicos de jitter según la tecnología y proveedor:
 
 | Proveedor | Tecnología | Jitter típico | Jitter en horas pico | Ideal para |
 |---|---|---|---|---|
-| Totalplay | Fibra FTTH | 1-5 ms | 3-10 ms | Gaming, streaming, videollamadas |
-| Telmex (fibra) | Fibra FTTH/FTTC | 2-8 ms | 5-15 ms | Gaming, videollamadas |
-| Telmex (cobre VDSL) | Cobre | 10-30 ms | 20-60 ms | Uso básico |
-| Izzi | Cable coaxial | 5-20 ms | 15-50 ms | Uso general |
-| Megacable | Cable coaxial | 10-30 ms | 20-60 ms | Uso básico |
-| Starlink | Satelital | 20-50 ms | 30-80 ms | Zonas rurales |
-| Telcel Hogar | 4G/5G | 15-40 ms | 25-60 ms | Zonas sin fibra |
+| Totalplay | Fibra FTTH | Muy bajo | Baja | Gaming, streaming, videollamadas |
+| Telmex (fibra) | Fibra FTTH/FTTC | Muy bajo | Baja | Gaming, videollamadas |
+| Telmex (cobre VDSL) | Cobre | Medio | Media-alta | Uso básico |
+| Izzi | Cable coaxial | Bajo-medio | Media | Uso general |
+| Megacable | Cable coaxial | Medio | Media-alta | Uso básico |
+| Starlink | Satelital | Medio | Media-alta | Zonas rurales |
+| Telcel Hogar | 4G/5G | Bajo-medio | Medio | Zonas sin fibra |
 
 La fibra óptica es claramente superior para mantener un jitter bajo. Si tienes cobre o coaxial y experimentas jitter alto, considera cambiar a fibra. Para más información, lee [fibra óptica vs cable](/blog/fibra-optica-vs-cable-mexico.html).
 
@@ -166,12 +166,12 @@ Si alguien en casa está descargando un juego de 50 GB mientras tú haces una vi
 
 | Tu necesidad | Mejor opción | Tecnología | Jitter esperado | Precio/mes |
 |---|---|---|---|---|
-| Videollamadas profesionales | Totalplay 300 Mbps | Fibra simétrica | 1-5 ms | $599 |
-| Gaming competitivo | Totalplay 500 Mbps | Fibra simétrica | 1-5 ms | $699 |
-| Uso general + streaming | Telmex 200 Mbps (fibra) | Fibra | 2-8 ms | $499 |
-| Zona sin fibra | Izzi 200 Mbps | Cable coaxial | 5-20 ms | $449 |
-| Zona rural | Starlink | Satelital | 20-50 ms | ~$2,400 |
-| Portátil / temporal | Telcel Hogar | 4G/5G | 15-40 ms | $399-$799 |
+| Videollamadas profesionales | Totalplay 300 Mbps | Fibra simétrica | Bajo | $599 |
+| Gaming competitivo | Totalplay 500 Mbps | Fibra simétrica | Bajo | $699 |
+| Uso general + streaming | Telmex 200 Mbps (fibra) | Fibra | Bajo | $499 |
+| Zona sin fibra | Izzi 200 Mbps | Cable coaxial | Bajo | $449 |
+| Zona rural | Starlink | Satelital | Media | ~$2,400 (precio de lista orientativo) |
+| Portátil / temporal | Telcel Hogar | 4G/5G | Bajo-medio | $399-$799 |
 
 Para más contexto sobre fibra vs cable, lee [fibra óptica vs cable coaxial](/blog/cable-coaxial-vs-fibra-optica.html).
 

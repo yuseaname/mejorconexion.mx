@@ -36,11 +36,11 @@ La elección del proveedor de internet en Guadalajara depende en gran parte de t
 
 ## Precios reales de planes residenciales en 2026
 
-Comparar los precios reales de los planes residenciales en 2026 es clave para evitar sorpresas en el recibo. En el segmento de aproximadamente 200 Mbps, Totalplay ofrece $389 MXN mensuales, Telmex $399, Izzi $449 y Megacable $349. Para planes de cerca de 500 Mbps, las tarifas son: Totalplay $599, Telmex $599, Izzi $649 y Megacable $530 MXN al mes. En velocidades de alrededor de 1000 Mbps, solo Totalplay y Telmex publican planes en $899 MXN mensuales desde sus sitios oficiales. Sin embargo, estas cifras suelen corresponder a promociones de bienvenida que duran entre 6 y 12 meses. Al término de ese periodo, el precio puede incrementarse entre 30% y 50%, por lo que conviene pedir por escrito el costo final antes de firmar el contrato.
+Comparar los precios reales de los planes residenciales en 2026 es clave para evitar sorpresas en el recibo. En el segmento de aproximadamente 200 Mbps, Totalplay ofrece $389 MXN mensuales, Telmex $399, Izzi $449 y Megacable $349. Para planes de cerca de 500 Mbps, las tarifas son: Totalplay $599, Telmex $599, Izzi $649 y Megacable $530 MXN al mes. En velocidades de alrededor de 1000 Mbps, solo Totalplay y Telmex publican planes en $899 MXN mensuales desde sus sitios oficiales. Sin embargo, estas cifras suelen corresponder a promociones de bienvenida que duran entre 6 y 12 meses. Al término de ese periodo, el precio puede incrementarse de forma notable, por lo que conviene pedir por escrito el costo final antes de firmar el contrato.
 
 ## Checklist antes de contratar el servicio
 
-Antes de firmar cualquier contrato de internet en Guadalajara, conviene seguir una lista de verificación que te ayude a comparar opciones con base en hechos y no solo en promociones llamativas. Primero, verifica con tu código postal qué proveedores y tecnologías llegan a tu colonia específica, ya que la cobertura cambia incluso entre calles cercanas dentro de la zona metropolitana. Después, compara si en tu zona hay opción de fibra óptica o solo cable, y revisa el precio real una vez que termine la promoción de bienvenida, que suele subir entre 30% y 50% respecto al precio inicial. También confirma si el contrato tiene plazo forzoso y lee con atención [la cláusula de permanencia](/blog/cancelar-telmex-sin-penalizacion.html) antes de firmar; la mayoría de los contratos permite cancelación con 30 días de aviso, aunque algunos cobran penalización si cancelas antes de los 12 meses.
+Antes de firmar cualquier contrato de internet en Guadalajara, conviene seguir una lista de verificación que te ayude a comparar opciones con base en hechos y no solo en promociones llamativas. Primero, verifica con tu código postal qué proveedores y tecnologías llegan a tu colonia específica, ya que la cobertura cambia incluso entre calles cercanas dentro de la zona metropolitana. Después, compara si en tu zona hay opción de fibra óptica o solo cable, y revisa el precio real una vez que termine la promoción de bienvenida, que suele subir de forma notable respecto al precio inicial. También confirma si el contrato tiene plazo forzoso y lee con atención [la cláusula de permanencia](/blog/cancelar-telmex-sin-penalizacion.html) antes de firmar; la mayoría de los contratos permite cancelación con 30 días de aviso, aunque algunos cobran penalización si cancelas antes de los 12 meses.
 
 ## Aspectos clave a considerar en Guadalajara
 
@@ -51,6 +51,19 @@ En Guadalajara no existe una respuesta única para elegir proveedor de internet.
 - [¿Cuánto cuesta internet en México en 2026?](/blog/cuanto-cuesta-internet-en-mexico-2026.html)
 - [Cuánta velocidad de internet necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html)
 - [Cómo cancelar sin penalización](/blog/cancelar-telmex-sin-penalizacion.html)
+
+## Cobertura móvil en Jalisco (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Jalisco en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Jalisco |
+|---|---|
+| **Telcel 4G** | 93.93% |
+| **AT&T 4G** | 81.10% |
+| **Movistar 4G** | 80.01% |
+| **Telcel 5G garantizada** | 50.66% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
 
 ## Preguntas Frecuentes
 
@@ -63,7 +76,7 @@ La mayoría de la zona metropolitana tiene fibra, pero no todas las colonias. La
 {{< /faq >}}
 
 {{< faq "¿Cuánto sube el precio después de la promoción de bienvenida?" >}}
-Las promociones suelen durar entre 6 y 12 meses, y al terminar el precio puede incrementarse entre 30% y 50%. Pide por escrito el costo final antes de firmar para evitar sorpresas en tu recibo.
+Las promociones suelen durar entre 6 y 12 meses, y al terminar el precio puede incrementarse de forma notable. Pide por escrito el costo final antes de firmar para evitar sorpresas en tu recibo.
 {{< /faq >}}
 
 {{< faq "¿Qué hago si en mi zona sur o Tlajomulco no hay fibra?" >}}
@@ -85,6 +98,8 @@ Guadalajara es una de las ciudades con mejor cobertura de internet en México. L
 | Telmex (Infinitum) | Fibra/cobre | 50-1000 Mbps | $399 MXN/mes |
 | Izzi | Cable/fibra | 300-700 Mbps | $449 MXN/mes |
 | Megacable | Cable/fibra | 200-500 Mbps | $349 MXN/mes |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Los precios y la cobertura cambian por colonia — consulta la tarifa vigente directamente en los sitios oficiales de los proveedores.
 
@@ -180,4 +195,13 @@ Para entender nuestra metodología de comparación, lee cómo [evaluamos proveed
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

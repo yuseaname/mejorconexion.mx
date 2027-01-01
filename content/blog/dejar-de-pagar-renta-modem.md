@@ -46,6 +46,8 @@ Abre tu recibo (en papel o en la app) y busca las líneas con palabras como *ren
 | Renta de extensor o mesh del proveedor | $80–$170 MXN |
 | Renta de decodificador de TV | $80–$180 MXN (no negociable si conservas TV) |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Si la suma total está entre $0 y $60 MXN, probablemente tu proveedor ya te incluye el equipo y este artículo sólo te servirá para entender qué podrías recortar en un próximo cambio de plan. Si está por encima de $150 MXN, sigue leyendo: tienes un ahorro real a la vista.
 
 ## La Tabla de Compatibilidad por Proveedor
@@ -171,3 +173,14 @@ Es válido. En zonas con cobertura de Totalplay o Izzi, moverte de proveedor pue
 **2. Mapa de decisión de compatibilidad por proveedor:** Diagrama de cuatro columnas (Telmex, Izzi, Totalplay, Megacable) con íconos de fibra y coaxial, semáforo verde/amarillo/rojo indicando qué se puede reemplazar, flechas que llevan a un cuadro central "Router detrás del módem = solución universal". Tipografía sans-serif, iconografía plana moderna, fondo blanco, acentos en verde menta, amarillo y rojo apagado. Formato horizontal 16:9, espacio para sobreponer texto corto encima. Sin logos de proveedores, sólo íconos genéricos de módem y router.
 
 **3. Cadena de conexión de red doméstica en casa mexicana:** Ilustración isométrica de una sala con paredes de colores cálidos, mostrando la roseta de fibra en la pared, un ONT/módem del proveedor sobre una repisa, un cable Ethernet saliendo hacia un router neutro moderno sobre una mesa, y tres dispositivos finales: laptop, Smart TV y smartphone con íconos WiFi. Líneas punteadas suaves indican la señal WiFi cubriendo la sala. Paleta cálida con tonos terracota, azul tecnológico y acentos verdes. Composición a tres cuartos, profundidad realista, sin rostros humanos, 4:3 horizontal.
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

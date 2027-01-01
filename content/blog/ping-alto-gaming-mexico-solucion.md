@@ -33,10 +33,10 @@ El ping (latencia) es el tiempo que tarda un paquete de datos en ir y volver del
 | Rango de ping | Experiencia | Aplicable a |
 |---------------|-------------|-------------|
 | **< 30 ms** | Excelente, ventaja competitiva | Servidores en México, same-city |
-| **30-60 ms** | Muy bueno, jugable en ranked | Servidores nacionales y Texas |
-| **60-100 ms** | Aceptable, se nota en FPS competitivos | Servidores EU Este |
-| **100-150 ms** | Notable, difícil en juegos rápidos | Servidores EU Oeste/Brasil |
-| **150-250 ms** | Malo, frustrante | Servidores Europa |
+| Medio | Muy bueno, jugable en ranked | Servidores nacionales y Texas |
+| Alto | Aceptable, se nota en FPS competitivos | Servidores EU Este |
+| Muy alto y variable | Notable, difícil en juegos rápidos | Servidores EU Oeste/Brasil |
+| Muy alto y variable | Malo, frustrante | Servidores Europa |
 | **> 250 ms** | Injugable | Servidores Asia/Oceanía |
 
 **Para juegos competitivos** (Valorant, CS2, League of Legends, Apex), buscas **<50 ms**. Para juegos casuales (Minecraft, FIFA, story mode), **<100 ms** es suficiente.
@@ -51,10 +51,10 @@ Conecta tu consola o PC al router con cable Ethernet Cat5e o superior. La difere
 
 | Conexión | Ping típico a servidor MX | Estabilidad |
 |----------|---------------------------|-------------|
-| WiFi 2.4 GHz | 40-80 ms | Variable |
-| WiFi 5 GHz | 25-50 ms | Mejor pero con picos |
-| WiFi 6 | 20-40 ms | Bueno |
-| Cable Ethernet | **15-25 ms** | **Perfecto** |
+| WiFi 2.4 GHz | Alto | Variable |
+| WiFi 5 GHz | Medio | Mejor pero con picos |
+| WiFi 6 | Medio | Bueno |
+| Cable Ethernet | Bajo-medio | **Perfecto** |
 
 Si no puedes tirar cable desde el router a tu cuarto, usa **powerline adapters** (Powerline AV1000, $600-$900 MXN) que transmiten internet por el cableado eléctrico de la casa. Reducen el ping a 20-30 ms.
 
@@ -100,10 +100,10 @@ El DNS no cambia tu ping de juego directamente, pero **acelera la conexión inic
 
 | DNS | Primario | Secundario | Ping DNS | Notas |
 |-----|----------|------------|----------|-------|
-| Cloudflare | 1.1.1.1 | 1.0.0.1 | 5-10 ms | **Más rápido en México** |
-| Google | 8.8.8.8 | 8.8.4.4 | 8-15 ms | Muy estable |
-| Quad9 | 9.9.9.9 | 149.112.112.112 | 10-20 ms | Con seguridad |
-| Telmex | 200.33.146.241 | 200.33.146.245 | 5-15 ms | Variable según zona |
+| Cloudflare | 1.1.1.1 | 1.0.0.1 | Bajo | Suele responder muy rápido |
+| Google | 8.8.8.8 | 8.8.4.4 | Bajo | Muy estable |
+| Quad9 | 9.9.9.9 | 149.112.112.112 | Bajo-medio | Con seguridad |
+| Telmex | 200.33.146.241 | 200.33.146.245 | Bajo | Variable según zona |
 
 **Cómo cambiar DNS en Windows:**
 1. Panel de control → Redes e Internet → Conexiones de red
@@ -199,3 +199,13 @@ Sí, en juegos competitivos. Con 20 ms reaccionas 3 veces más rápido que con 8
 {{< faq "¿Cómo mido mi ping real al servidor del juego?" >}}
 Usa PingPlotter (PC, gratis) o haz ping desde CMD: `ping [IP_del_servidor] -t`. Para saber la IP del servidor, busca en Google "[juego] server IPs". También puedes usar cmd `tracert [IP]` para ver cada salto y detectar dónde está el cuello de botella.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

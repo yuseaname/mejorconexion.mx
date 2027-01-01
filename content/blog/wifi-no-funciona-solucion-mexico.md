@@ -20,17 +20,17 @@ image: "/images/cat-wifi-router.webp"
 
 **Si tu WiFi no funciona: 1) Reinicia el módem (apaga 60 segundos, enciende), 2) Verifica que los cables estén firmes, 3) Revisa si las luces del módem están normales (verde = OK, rojo = problema). Si después de 3 reinicios no funciona, el problema es del proveedor — llama a soporte.**
 
-- **Causa #1 (60%)**: Módem saturado (se soluciona reiniciando)
+- **Causa #1**: Módem saturado (se soluciona reiniciando)
 - **Causa #2 (20%)**: Cortes del proveedor en tu zona
 - **Causa #3 (15%)**: Cable flojo o dañado
 - **Causa #4 (5%)**: Falla de hardware (módem/router)
 
-Cuando el WiFi se cae, la mayoría de la gente entra en pánico: no puede trabajar, estudiar ni entretenerse. La buena noticia es que el 80% de los problemas se solucionan en menos de 10 minutos sin llamar a un técnico. Esta guía te lleva paso a paso por el diagnóstico y solución de los problemas más comunes, específicamente adaptada a los proveedores mexicanos (Telmex, Totalplay, Izzi, Megacable).
+Cuando el WiFi se cae, la mayoría de la gente entra en pánico: no puede trabajar, estudiar ni entretenerse. La buena noticia es que la mayoría de los problemas se solucionan en menos de 10 minutos sin llamar a un técnico. Esta guía te lleva paso a paso por el diagnóstico y solución de los problemas más comunes, específicamente adaptada a los proveedores mexicanos (Telmex, Totalplay, Izzi, Megacable).
 
 
 ## Diagnóstico en 5 pasos
 
-### Paso 1: Reinicia el módem (resuelve el 60% de los casos)
+### Paso 1: Reinicia el módem (resuelve muchos casos)
 
 Suena simple, pero reiniciar el módem es la solución más efectiva. Los módems se saturan con el tiempo: memoria llena, conexiones acumuladas, caché desbordada.
 
@@ -229,3 +229,8 @@ Sí, especialmente si tienes cobre (Telmex) o cable coaxial (Izzi, Megacable). L
 {{< faq "¿Por qué mi internet es más lento en la noche?" >}}
 Por la saturación del nodo. Entre 19:00 y 23:00, cuando todos en tu zona se conectan a ver Netflix, YouTube o jugar, el nodo compartido se satura y la velocidad cae. Esto es especialmente común en cable coaxial (Izzi, Megacable). La fibra óptica sufre menos este problema. Lee [internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html).
 {{< /faq >}}
+
+## Fuentes
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

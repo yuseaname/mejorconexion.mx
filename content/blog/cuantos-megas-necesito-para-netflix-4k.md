@@ -191,5 +191,5 @@ Sí, pero con advertencias. El cable coaxial de Izzi y Megacable puede sufrir sa
 {{< /faq >}}
 
 {{< faq "¿Necesito conexión por cable o basta con WiFi?" >}}
-Para 4K estable, cable Ethernet es muy recomendable. El WiFi pierde 30-70% de velocidad con distancia y paredes, especialmente en la banda 2.4 GHz. Si tu TV está lejos del router, conecta por cable o usa un adaptador Powerline. Si debes usar WiFi, asegúrate de conectar en banda 5 GHz y de que el router esté cerca del TV.
+Para 4K estable, cable Ethernet es muy recomendable. El WiFi pierde bastante velocidad con distancia y paredes, especialmente en la banda 2.4 GHz. Si tu TV está lejos del router, conecta por cable o usa un adaptador Powerline. Si debes usar WiFi, asegúrate de conectar en banda 5 GHz y de que el router esté cerca del TV.
 {{< /faq >}}

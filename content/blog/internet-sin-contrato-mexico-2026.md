@@ -128,6 +128,8 @@ Aunque no es una opción \"oficial\", muchas personas comparten el costo del int
 | Starlink | $2,300 | $1,100 | 50-250 Mbps |
 | Infinitum Básico | $0 | $389 | 20 Mbps |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Si tu prioridad es flexibilidad total, revisa qué otras alternativas hay en nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
 ## Preguntas Frecuentes
@@ -165,3 +167,14 @@ El internet **sin contrato en México** es posible pero limitado. Las mejores op
 -   **Infinitum básico sin promociones:** Una alternativa subestimada si solo necesitas navegar
 
 **Recomendación:** Si tu presupuesto es ajustado y no necesitas streaming 4K, **AT&T Unefon prepago + un módem 4G** te da internet funcional por \$299/mes sin contratos ni historial crediticio.
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

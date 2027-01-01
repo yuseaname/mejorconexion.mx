@@ -193,7 +193,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: Los precios suelen subir de forma notable después del periodo promocional
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan, especialmente en horas pico
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad

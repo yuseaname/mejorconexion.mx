@@ -77,6 +77,8 @@ Lee más en [velocidad para streaming 4K](/blog/velocidad-necesaria-para-streami
 | 500 Mbps simétrico | 500/500 Mbps | $549/mes | Creador serio, streaming 1080p |
 | 1 Gbps simétrico | 1000/1000 Mbps | $899/mes | Creador pro, streaming 4K |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Infinitum fibra
 
 **Por qué:** Cobertura amplia, fibra decente.
@@ -155,3 +157,14 @@ Un router WiFi 6 gaming como ASUS RT-AX86U ($3,000-$4,500 MXN) o un router pro c
 {{< faq "¿Necesito internet empresarial como creador?" >}}
 No para la mayoría de creadores. Los planes residenciales de fibra simétrica de Totalplay (200-500 Mbps) son suficientes. Solo considera planes empresariales con SLA si eres un canal grande con equipo de producción y múltiples personas dependiendo del internet.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Netflix.** [Velocidades recomendadas](https://help.netflix.com/es/node/306) (consultadas en enero de 2027): 3 Mb/s 720p, 5 Mb/s 1080p, 15 Mb/s 4K.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

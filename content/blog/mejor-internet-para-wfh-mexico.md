@@ -36,7 +36,7 @@ Para más contexto, lee nuestra guía de [internet para oficina en casa](/blog/i
 | Velocidad de bajada | Hasta 500+ Mbps | Hasta 200 Mbps | Hasta 200+ Mbps | Hasta 100+ Mbps |
 | Velocidad de subida | Simétrica | 10-50% de bajada | 10-20% de bajada | 10-20% de bajada |
 | Latencia típica | La más baja y estable | Baja en fibra, más alta en cobre | Media, variable en horas pico | Más alta y variable |
-| Jitter | 1-5 ms | 2-15 ms | 5-30 ms | 10-40 ms |
+| Jitter | Bajo | Bajo | Bajo | Bajo-medio |
 | Estabilidad en horas pico | Excelente | Buena (fibra) | Aceptable | Variable |
 | Plan recomendado WFH | 300 Mbps | 100 Mbps fibra | 200 Mbps | 100 Mbps |
 | Precio | $599/mes | $399/mes | $449/mes | $299/mes |

@@ -70,12 +70,12 @@ El que tenga menor tiempo de respuesta (ms) es el más rápido para ti.
 
 | DNS | Primario | Secundario | Latencia desde CDMX | Notas |
 |-----|----------|------------|---------------------|-------|
-| **Cloudflare** | 1.1.1.1 | 1.0.0.1 | **5-10 ms** | Más rápido, con privacidad |
-| **Google** | 8.8.8.8 | 8.8.4.4 | 8-15 ms | Muy estable, universal |
-| **Quad9** | 9.9.9.9 | 149.112.112.112 | 10-20 ms | Bloquea malware automáticamente |
-| **OpenDNS** | 208.67.222.222 | 208.67.220.220 | 15-25 ms | Con filtros opcionales |
-| **Telmex** | 200.33.146.241 | 200.33.146.245 | 5-15 ms | Variable según zona |
-| **Totalplay** | 200.57.236.2 | 200.57.236.3 | 5-10 ms | Funcional pero con caídas |
+| **Cloudflare** | 1.1.1.1 | 1.0.0.1 | Bajo | Suele responder muy rápido, con privacidad |
+| **Google** | 8.8.8.8 | 8.8.4.4 | Bajo | Suele ser estable, universal |
+| **Quad9** | 9.9.9.9 | 149.112.112.112 | Bajo-medio | Bloquea malware automáticamente |
+| **OpenDNS** | 208.67.222.222 | 208.67.220.220 | Bajo-medio | Con filtros opcionales |
+| **Telmex** | 200.33.146.241 | 200.33.146.245 | Bajo | Variable según zona |
+| **Totalplay** | 200.57.236.2 | 200.57.236.3 | Bajo | Variable |
 
 **Recomendación principal:** Cloudflare (1.1.1.1) para la mayoría de usuarios. Es el más rápido en México y respeta tu privacidad.
 

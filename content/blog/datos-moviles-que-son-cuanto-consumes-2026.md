@@ -23,7 +23,7 @@ keywords:
 **Los datos móviles en México cuestan $199-$799/mes por paquetes de 5-30 GB (Telcel, AT&T, Movistar, Bait); un mexicano promedio consume 8-15 GB al mes, principalmente TikTok, YouTube e Instagram. Plan Telcel Plus 20 cuesta $599/mes con 20 GB, redes libres y llamadas.**
 
 - **Consumo referencia**: 1 hora TikTok = 0.7 GB, 1 hora YouTube HD = 2.5 GB
-- **Acción**: activa WiFi cuando estés en casa; ahorras 60-80% del paquete móvil
+- **Acción**: activa WiFi cuando estés en casa; ahorras buena parte del paquete móvil
 
 Para más detalle, consulta [/blog/internet-telcel-hogar-mexico-2026/](/blog/internet-telcel-hogar-mexico-2026.html).
 
@@ -148,4 +148,16 @@ Para elegir el plan correcto, lee [mejores planes móviles en México](/planes-m
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telcel** — [planes pospago](https://www.telcel.com/personas/planes-de-renta) oficiales (precio vigente y cobertura).
+-   **AT&T** — [planes pospago](https://www.att.com.mx/planes/pospago/) oficiales (precio vigente y cobertura).
+-   **Movistar** — [planes pospago](https://www.movistar.com.mx/planes/) oficiales (precio vigente y cobertura).
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

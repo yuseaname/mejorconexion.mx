@@ -109,6 +109,8 @@ Para más diagnóstico, lee [velocidad necesaria para videollamadas](/blog/veloc
 | Plan móvil con hotspot | $150-$300 MXN/mes | Variable | Emergencias o uso muy ligero |
 | WiFi de la escuela | $0 | Variable | Estudio en campus |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para más opciones, lee [internet para estudiantes en México](/internet-en-casa/internet-para-estudiantes-mexico.html).
 
 
@@ -142,4 +144,12 @@ Para más sobre esto, lee [cómo mejorar el Wi-Fi en casa](/internet-en-casa/com
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

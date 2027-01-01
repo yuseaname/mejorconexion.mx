@@ -139,7 +139,7 @@ Totalplay suele ganar en zonas con fibra nueva por su velocidad simétrica, dond
 {{< /faq >}}
 
 {{< faq "¿Qué pasa con el precio después del periodo promocional?" >}}
-Muchos planes suben entre 30% y 50% después de la promoción. Calcula el costo total de 12 meses y exige precio fijo por escrito antes de firmar. Ese es el dato que de verdad define si la oferta conviene.
+Muchos planes suelen subir de forma notable después de la promoción. Calcula el costo total de 12 meses y exige precio fijo por escrito antes de firmar. Ese es el dato que de verdad define si la oferta conviene.
 {{< /faq >}}
 
 

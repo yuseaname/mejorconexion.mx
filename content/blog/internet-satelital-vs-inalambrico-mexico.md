@@ -35,8 +35,8 @@ Para más contexto sobre opciones rurales, lee [mejor internet rural](/blog/mejo
 | Tecnología | Satélites en órbita baja (LEO) | Radio desde torre terrestre |
 | Velocidad de bajada | 100-300 Mbps | 20-100 Mbps |
 | Velocidad de subida | 10-40 Mbps | 5-20 Mbps |
-| Latencia | 30-80 ms | 10-40 ms |
-| Jitter | 20-50 ms | 5-15 ms |
+| Latencia | Medio | Bajo-medio |
+| Jitter | Alto | Bajo |
 | Precio mensual | $1,100/mes | $399-$599/mes |
 | Costo de equipo | $5,000 MXN (antena) | $0-$2,000 MXN (antena receptora) |
 | Instalación | Autoinstalación | Requiere técnico |
@@ -116,11 +116,11 @@ El internet inalámbrico fijo (WISP — Wireless Internet Service Provider) usa 
 
 | Opción | Precio mensual | Costo equipo | Velocidad | Latencia | Instalación |
 |---|---|---|---|---|---|
-| Starlink Estándar | $1,100/mes | $5,000 MXN | 100-300 Mbps | 30-80 ms | Autoinstalación |
-| Starlink Mini (portátil) | $1,100/mes | $7,000 MXN | 100-200 Mbps | 30-80 ms | Autoinstalación |
-| WISP regional (promedio) | $399-$599/mes | $0-$2,000 MXN | 20-100 Mbps | 10-40 ms | Técnico incluido |
-| Telmex (fibra, referencia) | $399/mes | $0 | 100 Mbps | 10-30 ms | Técnico incluido |
-| Totalplay (fibra, referencia) | $599/mes | $0 | 300 Mbps | 5-12 ms | Técnico incluido |
+| Starlink Estándar | $1,100/mes | $5,000 MXN | 100-300 Mbps | Medio | Autoinstalación |
+| Starlink Mini (portátil) | $1,100/mes | $7,000 MXN | 100-200 Mbps | Medio | Autoinstalación |
+| WISP regional (promedio) | $399-$599/mes | $0-$2,000 MXN | 20-100 Mbps | Bajo-medio | Técnico incluido |
+| Telmex (fibra, referencia) | $399/mes | $0 | 100 Mbps | Baja-media | Técnico incluido |
+| Totalplay (fibra, referencia) | $599/mes | $0 | 300 Mbps | Baja | Técnico incluido |
 
 Para más contexto, lee [cuánto cuesta el internet en México](/blog/cuanto-cuesta-internet-en-mexico-2026.html).
 

@@ -161,3 +161,12 @@ Un sistema Wi-Fi Mesh usa varios nodos que se comunican entre sí para crear una
 La guía recomienda usar servicios de DNS que bloqueen sitios maliciosos, instalar antivirus silencioso y crear una cuenta de usuario estándar para evitar que instale programas no deseados. También configurar el router con funciones de seguridad para filtrar publicidad engañosa. Y enseñarle que ningún banco pide claves por WhatsApp.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

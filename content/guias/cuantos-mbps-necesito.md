@@ -134,3 +134,6 @@ Pasos reales para mejorar señal en casa.
 
 **Última actualización:** 27 de diciembre de 2025 • [Metodología](/metodologia.html)
 
+## Fuentes
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

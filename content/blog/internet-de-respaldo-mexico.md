@@ -51,6 +51,8 @@ Antes de gastar un peso, triage.
 | Streamer / creador | Alto: audiencia + patrocinios | Segundo proveedor por otra tecnología + UPS | $400–700 MXN |
 | Negocio chico con TPV / cámaras | Crítico: ventas paradas | Dual-WAN o Starlink respaldo + UPS | $800–1,500 MXN |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Si caes en la fila 2 o más, sigue leyendo. Si caes en la 1, mejor optimiza tu plan con [cómo ahorrar internet en México](/blog/como-ahorrar-internet-mexico.html).
 
 ## Opción 1: Tu Celular Como Respaldo (La Que Ya Tienes)
@@ -223,7 +225,7 @@ Sí. Una hora de hotspot con uso intensivo drena 15–25% de batería. Por eso t
 Técnicamente sí donde hay cobertura. Si tu hora caída vale más que el costo prorrateado, vale. Si vale menos, hay opciones terrestres más baratas.
 
 **¿Vale la pena un plan empresarial para tener SLA y respaldo?**
-Depende de cuánto te cuesta cada hora caída y cuántos empleados dependen del enlace. Un plan empresarial con SLA del 99.5% en México cuesta desde $1,500 MXN/mes e incluye segundo enlace, IP fija y soporte prioritario. Se justifica en negocios con TPV, clínicas o estudios. Para un freelancer solo, un segundo proveedor residencial te da 90% del beneficio a 30% del costo. El desglose completo está en [diferencia internet residencial y empresarial México](/blog/internet-negocios-mexico-2026.html).
+Depende de cuánto te cuesta cada hora caída y cuántos empleados dependen del enlace. Un plan empresarial con SLA del 99.5% en México cuesta desde $1,500 MXN/mes e incluye segundo enlace, IP fija y soporte prioritario. Se justifica en negocios con TPV, clínicas o estudios. Para un freelancer solo, un segundo proveedor residencial te da la mayor parte del beneficio por mucho menos costo. El desglose completo está en [diferencia internet residencial y empresarial México](/blog/internet-negocios-mexico-2026.html).
 
 **¿Mi módem del proveedor puede hacer failover solo?**
 Generalmente no. Los módems/ONT de Telmex, Izzi, Totalplay y Megacable están cerrados: terminan la conexión pero no tienen interfaz de configuración de failover. Para failover automático necesitas tu propio router entre el módem del proveedor y tus dispositivos.
@@ -237,3 +239,13 @@ Generalmente no. Los módems/ONT de Telmex, Izzi, Totalplay y Megacable están c
 **2. Casa mexicana con dos tecnologías entrando por separado:** Vista isométrica de casa de dos pisos con techo de teja. Por la fachada izquierda entra cable de fibra óptica pegado a la pared hasta ONT genérico. Por la derecha entra cable coaxial con conector roscado hasta módem DOCSIS genérico, sin compartir ducto ni poste. Ambos módems se conectan por Ethernet a un router dual-WAN central sobre una mesa, con líneas WiFi punteadas hacia laptop, Smart TV y smartphone. Etiquetas: "Fibra" y "Cable". Paleta cálida mexicana con azul y verde tecnológicos, 1:1 cuadrado, sin rostros.
 
 **3. Tarjeta imprimible del plan de contingencia de 15 minutos:** Diseño plano tipo infografía sobre fondo crema, tres bloques verticales bajo encabezado "PLAN DE CONTINGENCIA — 15 MIN". Bloque "ANTES" con cinco checks. Bloque "DURANTE (5 min)" con cinco checks. Bloque "DESPUÉS" con cuatro checks. Iconografía plana, acentos en verde menta para checks y rojo apagado para alertas. Tipografía sans-serif, formato vertical 9:16 apto para imprimir en media carta, sin rostros ni marcas.
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -178,7 +178,7 @@ Solo necesitas 1 Gbps si:
 - Trabajas con archivos grandes (video, diseño 3D)
 - Tienes un servidor doméstico (NAS, Plex)
 
-Para el 90% de los hogares mexicanos, 100-300 Mbps es más que suficiente.
+Para la gran mayoría de los hogares mexicanos, 100-300 Mbps es más que suficiente.
 
 
 ## Preguntas Frecuentes

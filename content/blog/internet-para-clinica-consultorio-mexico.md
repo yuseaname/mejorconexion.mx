@@ -78,6 +78,8 @@ Para entender el consumo, lee [cuánta velocidad de internet necesitas](/blog/cu
 | Totalplay Empresas 500 | 500/500 Mbps con SLA | $1,200-$1,800/mes | Clínica mediana-crítica |
 | Totalplay Empresas 1 Gbps | 1 Gbps simétrico con SLA | $2,000-$3,000/mes | Clínica grande, hospital |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Telmex Negocios (planes empresariales)
 
 **Por qué:** Cobertura amplia, enlaces dedicados, ideal para zonas donde Totalplay no llega.
@@ -166,3 +168,13 @@ Solo con configuración adecuada: WPA3 Enterprise, VLAN separada, VPN para acces
 {{< faq "¿Qué pasa si se cae el internet en mi clínica?" >}}
 No podrás acceder a expedientes electrónicos ni PACS, las videollamadas se cortarán, el TPV no procesará pagos. Ten un hotspot celular de respaldo para mantener operaciones críticas (TPV y ECE básico) durante cortes.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

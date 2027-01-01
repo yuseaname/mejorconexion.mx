@@ -160,8 +160,8 @@ No publicamos una tabla de "velocidad real" por plan: no hacemos mediciones de c
 |---------------|----------------------|---------------------------------|
 | Velocidad de bajada | 20-150 Mbps | 200-1000 Mbps |
 | Velocidad de subida | 5-50 Mbps | 50-1000 Mbps (Totalplay simétrico) |
-| Latencia | 40-80 ms | 10-25 ms |
-| Jitter | 10-40 ms | 1-5 ms |
+| Latencia | Alto | Bajo-medio |
+| Jitter | Bajo-medio | Bajo |
 | Estabilidad | Variable (depende de torre) | Excelente |
 | Instalación | Instantánea | 3-7 días (requiere técnico) |
 | Portabilidad | Sí (dentro de México) | No (fija) |

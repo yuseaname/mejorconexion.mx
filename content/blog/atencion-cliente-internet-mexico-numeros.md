@@ -184,7 +184,7 @@ Los agentes de soporte manejan cientos de llamadas al día. Para que te tomen en
 
 El mercado de internet en México ha cambiado significativamente en los últimos años. La fibra óptica se ha expandido a más ciudades, Totalplay ha consolidado su posición como líder en velocidad, y la competencia ha bajado los precios de entrada. Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: Los precios suelen subir de forma notable al terminar el periodo promocional
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad
@@ -215,3 +215,8 @@ El Instituto Federal de Telecomunicaciones (IFT) regula a los proveedores. Puede
 {{< faq "¿Puedo cambiar de proveedor si el actual no responde?" >}}
 Sí. Si tu periodo de permanencia terminó, puedes cambiar sin costo. Si estás dentro del periodo pero el proveedor incumple el servicio (velocidad insuficiente o cortes frecuentes documentados), puedes cancelar por incumplimiento sin penalización. Lee [cómo cambiar de proveedor sin cortes](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 {{< /faq >}}
+
+## Fuentes
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

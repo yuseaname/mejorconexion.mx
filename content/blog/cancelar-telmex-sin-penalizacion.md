@@ -56,6 +56,8 @@ Telmex no procesa cancelaciones si tienes facturas pendientes. Revisa tu estado 
 | Cable telefónico / Ethernet | Sí | $50-$100 |
 | Filtro DSL (si tienes cobre) | Sí | $50-$100 |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 > **Nota:** Algunos clientes conservan el modem si lo compraron (no en comodato). Revisa tu contrato para confirmar.
 
 ## Cómo cancelar Telmex paso a paso
@@ -217,3 +219,14 @@ Si no devuelves el modem/router, Telmex te cobrará entre $800 y $1,500 en tu ú
 {{< faq "¿Telmex cobra pena patrimonial como Izzi?" >}}
 No, Telmex generalmente no usa plazo forzado ni pena patrimonial en sus planes residenciales. Solo en casos excepcionales (planes promocionales con equipo premium o planes de negocio) puede haber penalización. Confirma llamando al 800 123 2222 antes de cancelar. Para más contexto, lee cómo cancelar [Totalplay](/blog/cancelar-totalplay-sin-cargos.html) e [Izzi](/blog/cancelar-izzi-sin-cargos.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

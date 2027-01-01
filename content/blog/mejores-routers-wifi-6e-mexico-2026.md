@@ -26,7 +26,7 @@ Los **mejores routers WiFi 6E México 2026** ya están disponibles y representan
 -   El **Netgear Nighthawk R9000P** es el mejor router WiFi 6E para Totalplay e Izzi con planes de 1 Gbps, gracias a su compatibilidad con modems DOCSIS 3.1 y puertos 2.5 Gbps.
 -   El **ASUS ROG Rapture GT-AXE11000** destaca para Infinitum (Telmex) si usas su router combo, pero requiere configuración en modo puente para desbloquear toda su potencia.
 -   Para Megacable, el **TP-Link Archer AXE750** es ideal por su soporte nativo para DOCSIS 3.1 y optimización para redes con many dispositivos simultáneos.
--   Si buscas una opción económica y realista, el **Atherton Jetstream AX5400** ofrece \~90% del rendimiento WiFi 6E a un 40% menos de precio y es compatible con Virgin Mobile y planes entry-level de Dish.
+-   Si buscas una opción económica y realista, el **Atherton Jetstream AX5400** ofrece casi todo el rendimiento WiFi 6E por menos precio y es compatible con Virgin Mobile y planes entry-level de Dish.
 
 ## ¿Por qué el WiFi 6E es vital en México en 2026?
 
@@ -88,7 +88,7 @@ No basta con comprar el mejor router WiFi 6E México 2026: debes configurarlo co
 
 ### ¿El WiFi 6E es compatible con mis dispositivos actuales en México?
 
-Sí, pero con matices. Los routers WiFi 6E emiten en 2.4, 5 y 6 GHz. Tus dispositivos antiguos (WiFi 4 o 5) se conectarán en las bandas tradicionales sin problema. Solo los dispositivos con **\_chip WiFi 6E\_** (como iPhone 15 Pro, Samsung Galaxy S24 Ultra, laptops nuevas) podrán usar la banda de 6 GHz y obtener sus beneficios. En 2026, más del 60% de los nuevos dispositivos vendidos en México ya incluyen WiFi 6E.
+Sí, pero con matices. Los routers WiFi 6E emiten en 2.4, 5 y 6 GHz. Tus dispositivos antiguos (WiFi 4 o 5) se conectarán en las bandas tradicionales sin problema. Solo los dispositivos con **\_chip WiFi 6E\_** (como iPhone 15 Pro, Samsung Galaxy S24 Ultra, laptops nuevas) podrán usar la banda de 6 GHz y obtener sus beneficios. En 2026, cada vez más dispositivos nuevos ya incluyen WiFi 6E.
 
 ### ¿Vale la pena el WiFi 6E si mi internet es de 300 Mbps?
 
@@ -100,7 +100,7 @@ Sí, pero Dish usa satélite (no cable ni fibra), por lo que la latencia es alta
 
 ### ¿El WiFi 6E consume más energía que el WiFi 6?
 
-Un poco más, pero no significativo. Según pruebas en México con routers en uso promedio (12 hrs/día), el consumo extra es de \~12 W más al día: unos \$1.50 MXN mensuales en tu luz. Los routers modernos (como el Nighthawk R9000P) tienen modo de bajo consumo automático que reduce el gasto.
+Un poco más, pero no significativo. Un router WiFi 6E consume algo más que uno básico ---del orden de unos pocos vatios más al día---; en la factura eso son unos pocos pesos al mes. Para calcularlo: vatios extra × horas al día × 30 ÷ 1000 × tu tarifa por kWh. Los routers modernos (como el Nighthawk R9000P) tienen modo de bajo consumo automático que reduce el gasto.
 
 ## Conclusión
 
@@ -148,3 +148,13 @@ No necesariamente. Si tienes un plan bajo, un router WiFi 6 o WiFi 5 actualizado
 Añade la banda de 6 GHz, una vía exclusiva y sin interferencias: nada de microondas, Bluetooth ni vecinos con redes WiFi saturadas. Eso permite velocidades reales cercanas a las contratadas y latencias bajo 10 ms para gaming y streaming 8K.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

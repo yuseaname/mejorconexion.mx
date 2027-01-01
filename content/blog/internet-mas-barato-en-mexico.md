@@ -101,6 +101,8 @@ A continuación, presentamos una tabla comparativa rápida para que visualices l
 | **Megacable** | $349 MXN | 80 Mbps | 12 meses | $0 - $299 MXN |
 | **CFE Internet** | $450 MXN* | 30-50 Mbps | 12 meses | $0 |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 *Precios sujetos a cambio según promoción vigente en 2026.
 
 ## Opciones de Internet Satelital y Rural (Starlink y CFE)
@@ -231,3 +233,13 @@ En resumen, encontrar el **Internet Más Barato en México** en 2026 requiere mi
 *   Es fundamental comparar los **costos de instalación, equipos y permanencia** antes de elegir el plan más barato, ya que estos costos ocultos pueden duplicar tu inversión inicial.
 
 La tecnología avanza y con ella la competencia. Mantente informado, compara siempre y no tengas miedo de negociar. Tu conexión a internet es una herramienta vital, y merece la pena invertir el tiempo para asegurar que estás pagando lo justo por lo que recibes. ¡Conéctate inteligente!
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

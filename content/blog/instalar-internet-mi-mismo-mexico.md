@@ -28,6 +28,8 @@ image: "/images/cat-instalacion.webp"
 | Telcel Hogar | **Sí** (router SIM) | $0 | Inmediato | 4G/5G |
 | Starlink | **Sí** (auto-instalación) | Equipo ~$3,500 | Inmediato | Satelital |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 La pregunta "¿puedo instalar internet yo mismo?" es común entre personas que quieren ahorrar dinero, evitar esperas o simplemente tener control sobre el proceso. En México, la respuesta corta es: casi nunca con los proveedores tradicionales, pero sí con opciones como Telcel Hogar y Starlink. Esta guía explica exactamente qué puedes hacer tú, qué requiere un técnico y cómo prepararte para la instalación profesional.
 
 
@@ -136,7 +138,7 @@ Si el inquilino anterior tenía el mismo proveedor, la instalación puede ser mu
 |-----------|-------------------|-----------------|-----------------|
 | Telmex | $200-$500 | Gratis primeros 3 meses | Router Wi-Fi |
 | Totalplay | $0-$400 | Gratis con planes 12 meses | Router Wi-Fi 5/6 |
-| Izzi | $300-$800 | 50% descuento promo | Router + decodificador TV |
+| Izzi | $300-$800 | descuento promocional (variable) | Router + decodificador TV |
 | Megacable | $200-$500 | Gratis con bundle TV | Router básico |
 | Telcel Hogar | $0 | Siempre gratis | Router 4G/5G |
 | Starlink | ~$3,500 (equipo) | Sin promoción habitual | Antena + router |
@@ -174,7 +176,7 @@ Si tu proveedor requiere técnico, prepárate así:
 
 El mercado de internet en México ha cambiado significativamente en los últimos años. La fibra óptica se ha expandido a más ciudades, Totalplay ha consolidado su posición como líder en velocidad, y la competencia ha bajado los precios de entrada. Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: Los precios suelen subir de forma notable al terminar el periodo promocional
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad
@@ -205,3 +207,14 @@ Sí, dentro de lo razonable. El técnico intenta acomodarse a tu preferencia, pe
 {{< faq "¿Telcel Hogar funciona tan bien como fibra?" >}}
 No, pero es mejor que no tener internet. Telcel Hogar da 20-150 Mbps con latencia de 40-80 ms, suficiente para navegación, streaming HD y trabajo remoto básico. No es ideal para gaming competitivo ni para streaming 4K en múltiples pantallas. Si tienes opción de fibra (Totalplay, Telmex fibra), casi siempre conviene más.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

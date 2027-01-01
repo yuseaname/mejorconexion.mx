@@ -22,7 +22,7 @@ keywords:
 
 - **Un switch no administrable de 5 puertos Gigabit cuesta $200-$300 MXN y dura años. Es de las mejores inversiones para tu red.**
 - **No uses switch Fast Ethernet (100 Mbps): busca siempre "Gigabit" (10/100/1000 Mbps).**
-- **Para 90% de los hogares: switch no administrable de 5 u 8 puertos. Para usuarios técnicos: administrable.**
+- **Para la mayoría de los hogares: switch no administrable de 5 u 8 puertos. Para usuarios técnicos: administrable.**
 
 Relacionado: [mejor cable Ethernet](/blog/mejor-cable-ethernet-mexico.html) y [mejores routers Wi-Fi 6](/blog/mejores-routers-wifi-6-mexico-2026.html).
 
@@ -56,7 +56,7 @@ Tu router tiene **4 puertos Ethernet**. Si quieres conectar por cable:
 
 ### 1. Switch no administrable (Unmanaged)
 
-**Lo conectas y funciona.** Sin configuración, sin panel web. Perfecto para el 90% de los hogares.
+**Lo conectas y funciona.** Sin configuración, sin panel web. Perfecto para la mayoría de los hogares.
 
 - **Precio:** $200-$500 MXN (5-8 puertos Gigabit)
 - **Configuración:** cero, plug-and-play
@@ -201,6 +201,8 @@ PC gaming, consola, un access point WiFi dedicado para la zona. Un switch no adm
 | TP-Link TL-SG1005P | 5 (4 PoE) | PoE no administrable | $800-$1,100 | Cámaras |
 | TP-Link TL-SG2210P | 10 (8 PoE) | PoE administrable | $1,500-$2,000 | Pro setup |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Cómo conectar un switch a tu red
 
 ### Setup básico (switch no administrable)
@@ -249,7 +251,7 @@ No, si es Gigabit (10/100/1000 Mbps) y tu plan es de 1 Gbps o menos. El switch p
 {{< /faq >}}
 
 {{< faq "¿Necesito un switch administrable para casa?" >}}
-Para el 90% de los hogares, no. Un switch no administrable de $200-$400 MXN es suficiente para conectar Smart TV, consola, PC y NAS. Solo necesitas uno administrable si quieres configurar VLANs (redes separadas), QoS avanzado o monitorear tráfico.
+Para la mayoría de los hogares, no. Un switch no administrable de $200-$400 MXN es suficiente para conectar Smart TV, consola, PC y NAS. Solo necesitas uno administrable si quieres configurar VLANs (redes separadas), QoS avanzado o monitorear tráfico.
 {{< /faq >}}
 
 {{< faq "¿Puedo conectar dos switches en cascada?" >}}
@@ -263,3 +265,14 @@ Si tus cámaras son PoE (Power over Ethernet), necesitas un switch PoE como el T
 {{< faq "¿Un switch necesita configuración de internet?" >}}
 No. Los switch no administrables son plug-and-play: los conectas y funcionan. No tienen IP propia, no configuras nada. Son "transparentes" a la red. Los switch administrables sí se configuran pero solo si quieres funciones avanzadas.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

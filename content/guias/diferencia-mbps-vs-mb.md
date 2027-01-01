@@ -155,4 +155,6 @@ No. Los "GB" de tu plan móvil son de almacenamiento/consumo de datos, no de vel
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

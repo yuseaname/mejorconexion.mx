@@ -38,6 +38,8 @@ Chihuahua capital es la ciudad más grande del norte México. Su infraestructura
 | Megacable | Cable coaxial | Colonias populares, oriente, norte | 50 Mbps - 300 Mbps | $299 MXN/mes |
 | Telcel Hogar | Fibra/4G fijo | Selecta, creciente en periferia | 100 Mbps - 500 Mbps | $449 MXN/mes |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Internet por zona de Chihuahua
 
 ### San Felipe y Distrito 1 (zona residencial norte)
@@ -98,13 +100,26 @@ Chihuahua tiene veranos calurosos (40°C+) e inviernos fríos (bajo cero). Estos
 
 1. **Verifica cobertura por código postal**: la disponibilidad cambia por cuadra. Nunca asumas que porque un vecino tiene un proveedor, tú también.
 2. **Prefiere fibra sobre cable coaxial**: la fibra de Totalplay o Infinitum fibra es más estable que el cable de Izzi/Megacable.
-3. **Pregunta el precio regular**: las promociones de 6 meses terminan y el precio puede subir 30-50%.
+3. **Pregunta el precio regular**: las promociones de 6 meses terminan y el precio puede subir de forma notable.
 4. **Verifica si hay plazo forzoso**: algunos planes te amarran 12-24 meses con penalización por cancelación.
 5. **Mide la velocidad real después de instalar**: si de forma consistente no llegas cerca de lo contratado (por ejemplo, menos del 80%), reporta.
 
 ### Atención al cliente
 
 PROFECO recibe quejas frecuentes de Izzi y Megacable en Chihuahua. Totalplay tiene mejor reputación en soporte. Para quejarte, lee [cómo quejarse en PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html).
+
+## Cobertura móvil en Chihuahua (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Chihuahua en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Chihuahua |
+|---|---|
+| **Telcel 4G** | 92.88% |
+| **AT&T 4G** | 79.91% |
+| **Movistar 4G** | 79.91% |
+| **Telcel 5G garantizada** | 77.39% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
 
 ## Preguntas Frecuentes
 
@@ -127,3 +142,14 @@ Sí en zonas con fibra de Totalplay (20-35 ms a servidores mexicanos, 40-60 ms a
 {{< faq "¿El clima extremo de Chihuahua afecta el internet?" >}}
 Sí. Los veranos calurosos (40°C+) pueden sobrecalentar routers y módems. Los inviernos fríos pueden afectar cables exteriores. Ubica tu equipo en lugares ventilados y verifica el estado del cableado exterior.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

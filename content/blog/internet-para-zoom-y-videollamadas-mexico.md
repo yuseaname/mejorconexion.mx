@@ -98,10 +98,12 @@ Si te conectas por Wi-Fi y hay muchos dispositivos conectados, la señal se repa
 
 | Proveedor | Tecnología | Plan recomendado | Precio | Latencia típica | Veredicto |
 |---|---|---|---|---|---|
-| Totalplay | Fibra FTTH | 300 Mbps simétrico | $599/mes | 5-12 ms | ⭐ Mejor opción |
-| Telmex Infinitum | Fibra/Cobre | 100 Mbps | $399/mes | 10-30 ms | Buena cobertura |
-| Izzi | Cable/Fibra | 200 Mbps | $449/mes | 20-50 ms | Aceptable |
-| Megacable | Cable/Fibra | 100 Mbps | $299/mes | 30-80 ms | Variable |
+| Totalplay | Fibra FTTH | 300 Mbps simétrico | $599/mes | Baja | ⭐ Mejor opción |
+| Telmex Infinitum | Fibra/Cobre | 100 Mbps | $399/mes | Baja-media | Buena cobertura |
+| Izzi | Cable/Fibra | 200 Mbps | $449/mes | Media | Aceptable |
+| Megacable | Cable/Fibra | 100 Mbps | $299/mes | Medio | Variable |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 ### Por qué Totalplay gana para videollamadas
 
@@ -172,3 +174,14 @@ Totalplay es generalmente mejor para videollamadas porque ofrece fibra simétric
 {{< faq "¿Compartir pantalla consume muchos datos en Zoom?" >}}
 Compartir pantalla consume aproximadamente 60-80 MB por hora extra. Si compartes pantalla con video optimizado, el consumo sube a 150-300 MB/hora. No es excesivo, pero si tu plan tiene límite de datos, tómalo en cuenta en reuniones largas.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Zoom.** [Requisitos de ancho de banda](https://support.zoom.com/hc/es/article?id=zm_kb&sysparm_article=KB0060748) (consultados en enero de 2027): 600 kbps para videollamada 1:1, 1.2 Mbps 720p, 3 Mbps 1080p.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

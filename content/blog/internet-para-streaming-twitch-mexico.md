@@ -154,7 +154,9 @@ Si tu conexión pierde paquetes, el stream se pixelará o cortará. Un packet lo
 | Streamer regular (1080p60) | Totalplay 200 simétrico | $399 | Subida 200 Mbps, fibra estable |
 | Streamer serio (1080p60 + gaming) | Totalplay 500 simétrico | $699 | Subida 500 Mbps, sin lag |
 | Streamer profesional (4K) | Totalplay 1 Gbps simétrico | $1,499 | Subida 1 Gbps |
-| Zona sin fibra | Starlink | ~$2,400 | Subida 10-40 Mbps, 25-35 ms |
+| Zona sin fibra | Starlink | ~$2,400 | Subida variable (decenas de Mbps), latencia de decenas de ms |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 **Para la mayoría de streamers**: Totalplay 200 Mbps simétrico ($399/mes) es el mejor punto de precio/rendimiento. Te da 200 Mbps de subida, más que suficiente para 1080p60 y permite jugar mientras transmites.
 
@@ -180,7 +182,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: Los precios suelen subir de forma notable al terminar el periodo promocional
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan, especialmente de subida
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad
@@ -207,5 +209,17 @@ No, para streaming personal y semi-profesional. Un plan residencial de fibra sim
 {{< /faq >}}
 
 {{< faq "¿Starlink sirve para streaming en Twitch?" >}}
-Sí, pero con limitaciones. Starlink da 10-40 Mbps de subida con latencia de 25-35 ms, suficiente para 720p60 o 1080p30. Sin embargo, la latencia es mayor que la fibra (25-35 ms vs 10-25 ms) y puede haber caídas breves cuando cambia de satélite. Para zonas rurales sin fibra, Starlink es la mejor opción. Para zonas urbanas, prefiere Totalplay.
+Sí, pero con limitaciones. Starlink da una subida de decenas de Mbps con latencia de decenas de ms, suficiente para 720p60 o 1080p30. Sin embargo, la latencia suele ser mayor que la de la fibra y puede haber caídas breves cuando cambia de satélite. Para zonas rurales sin fibra, Starlink es la mejor opción. Para zonas urbanas, prefiere Totalplay.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Starlink.** [Sitio oficial para México](https://www.starlink.com/mx/residential): planes, equipo y cobertura vigentes.
+-   **Netflix.** [Velocidades recomendadas](https://help.netflix.com/es/node/306) (consultadas en enero de 2027): 3 Mb/s 720p, 5 Mb/s 1080p, 15 Mb/s 4K.
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
