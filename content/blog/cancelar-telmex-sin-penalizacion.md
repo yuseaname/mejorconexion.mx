@@ -12,6 +12,7 @@ keywords:
   - "cancelar infinitum"
   - "penalizacion telmex"
   - "devolver modem telmex"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cancelar-telmex-sin-penalizacion-mexico.webp"
 ---

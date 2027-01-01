@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Si tu módem de internet parpadea en rojo, hay un problema de conexión. Aquí están las causas comunes y cómo resolverlo con Telmex, Totalplay, Izzi y Megacable."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-router-vs-modem.webp"
 keywords:

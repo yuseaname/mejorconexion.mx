@@ -7,6 +7,7 @@ author_bio: "Editor y único autor de Mejor Conexión, una publicación independ
 author_slug: "edgar-rangel"
 slug: "que-internet-falla-menos-en-mexico-ranking-2026"
 image: "/images/cat-proveedores.webp"
+lastmod: 2027-01-01
 draft: false
 ---
 

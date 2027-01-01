@@ -12,6 +12,7 @@ keywords:
   - "test velocidad internet"
   - "medir internet correctamente"
   - "comprobar velocidad internet"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-velocidad.webp"
 ---

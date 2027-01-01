@@ -9,6 +9,7 @@ keywords:
   - "que significa mbps"
   - "diccionario internet mexico"
   - "terminos wifi fibra optica"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 type: "glossary"

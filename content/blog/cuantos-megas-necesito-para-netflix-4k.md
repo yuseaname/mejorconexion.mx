@@ -12,6 +12,7 @@ keywords:
   - "internet para netflix"
   - "cuantos mbps netflix"
   - "streaming netflix mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

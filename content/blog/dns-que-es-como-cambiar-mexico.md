@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Qué es el DNS, por qué cambiarlo puede hacer que tus páginas abran más rápido y cómo configurarlo en tu router o celular en México. Gratis y en 5 minutos."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-dns.webp"
 keywords:

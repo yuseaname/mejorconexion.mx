@@ -9,6 +9,7 @@ keywords:
   - "wifi no funciona"
   - "reparar conexion internet"
   - "diagnostico internet"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 type: "pillar"

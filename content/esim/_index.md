@@ -4,6 +4,7 @@ date: 2026-01-01
 description: "Guías de eSIM en México: cómo activarla, celulares compatibles y comparativa de planes de Telcel, AT&T, Movistar y Airalo con precios."
 aliases:
   - "/internet-en-casa/esim-mexico-2026.html"
+lastmod: 2027-01-01
 draft: false
 ---
 

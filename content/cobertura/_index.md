@@ -3,6 +3,7 @@ title: "Cobertura por ciudad"
 date: 2026-01-01
 image: "/images/generated/m5-mapa-cobertura.webp"
 description: "Guías de internet por ciudad en México: panorama local, tecnología disponible (fibra, cable o inalámbrico) y qué conviene elegir según tu colonia."
+lastmod: 2027-01-01
 draft: false
 ---
 

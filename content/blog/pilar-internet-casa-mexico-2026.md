@@ -13,6 +13,7 @@ keywords:
   - "proveedores internet mexico"
   - "instalar internet casa"
   - "fibra optica mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 type: "pillar"
@@ -98,7 +99,7 @@ La cobertura es el factor decisivo. Antes de comparar precios, verifica qué pro
 
 ### CDMX y Área Metropolitana
 
-En CDMX los cuatro grandes compiten fuerte. Totalplay domina en zonas nuevas (Polanco, Santa Fe, Interlomas); Izzi es fuerte en colonias tradicionales (Roma, Condesa, Del Valle); Telmex llega a casi todo. Para detalle por delegación, consulta [mejores opciones en Guadalajara](/blog/internet-guadalajara-mejores-opciones-2026.html) como referencia de cómo se estructura el análisis por ciudad.
+En CDMX los cuatro grandes compiten fuerte. Totalplay domina en zonas nuevas (Polanco, Santa Fe, Interlomas); Izzi es fuerte en colonias tradicionales (Roma, Condesa, Del Valle); Telmex llega a casi todo. Para detalle por delegación, consulta [mejores opciones en Guadalajara](/cobertura/guadalajara.html) como referencia de cómo se estructura el análisis por ciudad.
 
 ### Guadalajara y Monterrey
 

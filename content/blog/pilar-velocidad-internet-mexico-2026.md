@@ -13,6 +13,7 @@ keywords:
   - "internet lento mexico"
   - "ping y latencia"
   - "internet simetrico mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-velocidad.webp"
 type: "pillar"

@@ -3,6 +3,7 @@ title: "Internet en casa en México"
 date: 2026-01-01
 description: "Guías para elegir internet en casa en México: comparativas de Telmex, Totalplay, Izzi y Megacable, routers, Wi-Fi mesh y soluciones a problemas."
 image: "/assets/images/generated/hub-elegir-internet.webp"
+lastmod: 2027-01-01
 draft: false
 ---
 

@@ -4,6 +4,7 @@ slug: "transparencia"
 aliases: ["/transparencia/"]
 description: "Cómo se financia Mejor Conexión y qué significan nuestros vínculos comerciales."
 date: 2026-08-14
+lastmod: 2027-01-01
 draft: false
 ---
 

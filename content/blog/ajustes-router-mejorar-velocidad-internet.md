@@ -8,6 +8,7 @@ author_bio: "Editor y único autor de Mejor Conexión, una publicación independ
 author_slug: "edgar-rangel"
 aliases:
   - "/blog/ajustes-router-mejorar-velocidad-2026.html"
+lastmod: 2027-01-01
 draft: false
 image: "/images/topic-router-wifi.webp"
 keywords:

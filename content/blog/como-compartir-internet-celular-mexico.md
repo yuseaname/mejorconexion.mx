@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Cómo activar hotspot en iPhone y Android para compartir internet en México. Límites de datos, velocidad, cuándo sirve y cómo evitar consumir todo tu plan."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/guide-compartir-internet-celular.webp"
 keywords:

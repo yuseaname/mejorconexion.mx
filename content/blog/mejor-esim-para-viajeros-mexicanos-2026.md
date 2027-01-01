@@ -11,6 +11,7 @@ keywords:
   - "eSIM viajar México"
   - "eSIM Holafly vs Airalo"
   - "eSIM para viajar USA"
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/mejorconexion-mx-esim-index-html-hero-d8a4b5e8.webp"
 ---

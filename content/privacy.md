@@ -3,6 +3,7 @@ title: "Privacidad"
 slug: "privacy"
 date: 2026-01-01
 description: "Privacidad de Mejor Conexión: qué datos se recopilan, cómo se usan y cómo contactarnos sobre tu información."
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

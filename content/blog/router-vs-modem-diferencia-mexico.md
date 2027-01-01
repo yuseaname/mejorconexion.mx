@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Cuál es la diferencia entre router y módem: qué hace cada uno, por qué tu proveedor te entrega ambos (o uno combinado) y cuándo cambiarlos."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-router-vs-modem.webp"
 keywords:

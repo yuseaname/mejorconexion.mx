@@ -4,6 +4,7 @@ slug: "metodologia"
 aliases: ["/metodologia/"]
 description: "Cómo investigamos, comparamos y actualizamos la información sobre internet y datos móviles en México."
 date: 2026-08-14
+lastmod: 2027-01-01
 draft: false
 ---
 

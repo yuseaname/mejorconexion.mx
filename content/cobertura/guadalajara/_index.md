@@ -1,7 +1,11 @@
 ---
 title: "Internet en Guadalajara: qué conviene por zona (2026)"
+aliases: ["/blog/internet-guadalajara-mejores-opciones-2026.html"]
+author: "Edgar Rangel"
+author_slug: "edgar-rangel"
 date: 2026-01-01
 description: "Mejor internet en Guadalajara 2026: proveedores por zona (Zapopan, Tlaquepaque, Tonalá), fibra vs cable, precios y recomendaciones reales."
+lastmod: 2027-01-01
 draft: false
 ---
 
@@ -13,7 +17,7 @@ draft: false
 - **Totalplay:** mejor velocidad simétrica donde hay fibra nueva
 - **Izzi:** buen precio con TV incluida, velocidad estable en zonas consolidadas
 
-Para una comparación detallada de estos tres proveedores, consulta [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html). Si quieres opciones específicas para Guadalajara, revisa [internet en Guadalajara: mejores opciones](/blog/internet-guadalajara-mejores-opciones-2026.html).
+Para una comparación detallada de estos tres proveedores, consulta [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html). Si quieres opciones específicas para Guadalajara, revisa [internet en Guadalajara: mejores opciones](/cobertura/guadalajara.html).
 ## Panorama local en Guadalajara
 
 Guadalajara y su zona metropolitana tienen una mezcla amplia de tecnologías. En zonas consolidadas suele haber buena infraestructura, mientras que en desarrollos nuevos la disponibilidad puede cambiar de una calle a otra.
@@ -85,6 +89,37 @@ La clave es medir y comparar. No elijas por precio, elige por estabilidad real.
 La forma más confiable es preguntar a vecinos con uso similar. No basta con "sí tengo internet", pregunta por estabilidad en la noche.
 
 Si hay administración en tu edificio, suele tener referencias claras.
+
+## Cobertura móvil en Jalisco (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Jalisco en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Jalisco |
+|---|---|
+| **Telcel 4G** | 93.93% |
+| **AT&T 4G** | 81.10% |
+| **Movistar 4G** | 80.01% |
+| **Telcel 5G garantizada** | 50.66% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
+
+## Precios reales de planes residenciales en 2026
+
+Comparar los precios reales de los planes residenciales en 2026 es clave para evitar sorpresas en el recibo. En el segmento de aproximadamente 200 Mbps, Totalplay ofrece $389 MXN mensuales, Telmex $399, Izzi $449 y Megacable $349. Para planes de cerca de 500 Mbps, las tarifas son: Totalplay $599, Telmex $599, Izzi $649 y Megacable $530 MXN al mes. En velocidades de alrededor de 1000 Mbps, solo Totalplay y Telmex publican planes en $899 MXN mensuales desde sus sitios oficiales. Sin embargo, estas cifras suelen corresponder a promociones de bienvenida que duran entre 6 y 12 meses. Al término de ese periodo, el precio puede incrementarse de forma notable, por lo que conviene pedir por escrito el costo final antes de firmar el contrato.
+
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+
 ## Preguntas frecuentes
 
 ### ¿La fibra es la mejor opción en Guadalajara?

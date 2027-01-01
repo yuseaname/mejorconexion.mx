@@ -12,6 +12,7 @@ keywords:
   - "velocidad trabajo remoto"
   - "internet para teletrabajo"
   - "plan internet wfh"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-oficina-en-casa-mexico.webp"
 ---

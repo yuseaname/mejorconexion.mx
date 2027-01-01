@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Internet en México por menos de $300 MXN al mes: opciones reales de prepago, 4G fijo, WISP y planes básicos. Qué esperar de cada una y qué evitar."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
 keywords:

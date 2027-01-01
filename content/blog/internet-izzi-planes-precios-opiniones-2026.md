@@ -7,6 +7,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Izzi en 2026: planes disponibles, precios en MXN, fibra vs cable, cobertura, opiniones reales y qué revisar antes de contratar. Guía sin humo."
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-precios.webp"
 keywords:

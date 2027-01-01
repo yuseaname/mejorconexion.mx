@@ -1,6 +1,7 @@
 ---
 title: "Internet Más Barato en México: Guía 2026"
 description: "Internet más barato en México 2026: opciones reales sin trampas. Compara planes económicos con precios en MXN."
+lastmod: 2027-01-01
 date: 2026-03-17
 author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."

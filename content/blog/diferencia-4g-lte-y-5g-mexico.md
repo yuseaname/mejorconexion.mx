@@ -12,6 +12,7 @@ keywords:
   - "cobertura 5g mexico"
   - "5g telcel att"
   - "velocidad 5g mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/4g-lte-vs-5g-mexico.webp"
 ---

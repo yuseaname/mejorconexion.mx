@@ -10,6 +10,7 @@ keywords:
   - "totalplay toluca"
   - "izzi toluca cobertura"
   - "fibra optica edomex"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-toluca-proveedores.webp"
 ---

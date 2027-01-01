@@ -3,6 +3,7 @@ title: "Política de correcciones"
 slug: "corrections"
 description: "Cómo corregimos errores en las guías de Mejor Conexión, con registro de cambios."
 date: 2026-08-14
+lastmod: 2027-01-01
 draft: false
 ---
 

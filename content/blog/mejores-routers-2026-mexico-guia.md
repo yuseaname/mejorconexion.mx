@@ -11,6 +11,7 @@ keywords:
   - "router wifi 6 Mexico"
   - "router compatible Telmex"
   - "router wifi 7 recomendacion"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-wifi-router.webp"
 ---

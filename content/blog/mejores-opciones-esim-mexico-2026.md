@@ -6,6 +6,7 @@ date: 2026-01-01
 author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
+lastmod: 2027-01-01
 draft: false
 image: "/images/esim-mexico-2026-hero.webp"
 keywords:

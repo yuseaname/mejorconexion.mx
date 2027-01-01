@@ -1,10 +1,12 @@
 ---
 title: "Mejor internet en CDMX: cómo elegir por zona (2026)"
+aliases: ["/blog/internet-en-cdmx-por-colonia-2026.html"]
 slug: "mejor-internet-cdmx"
 date: 2026-01-01
 author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/mejorconexion-mx-cobertura-cdmx-mejor-internet-cdmx-index-html-hero-378e2b52.webp"
 description: "Cómo elegir internet en CDMX por colonia y edificio: compara fibra, cable e inalámbrico, prueba estabilidad y evita promociones engañosas."
@@ -41,6 +43,48 @@ En la CDMX la cobertura cambia por colonia y hasta por edificio, así que más a
 
 Para aterrizar tu decisión por proveedor y zona, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
+
+
+## Cobertura móvil en la Ciudad de México (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para la Ciudad de México en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en la Ciudad de México |
+|---|---|
+| **Telcel 4G** | 99.87% |
+| **AT&T 4G** | 99.20% |
+| **Movistar 4G** | 99.31% |
+| **Telcel 5G garantizada** | 37.74% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
+
+## Comparativa de precios en CDMX
+
+| Proveedor | Plan | Precio | Tecnología | Notas |
+|---|---|---|---|---|
+| Totalplay | 300 Mbps | $599/mes | Fibra FTTH | Simétrico, ideal para home office |
+| Totalplay | 500 Mbps | $899/mes | Fibra FTTH | Para casas grandes y smart homes |
+| Telmex Infinitum | 100 Mbps | $399/mes | Fibra/cobre | Mejor cobertura universal |
+| Telmex Infinitum | 200 Mbps | $599/mes | Fibra | Donde hay fibra instalada |
+| Izzi | 200 Mbps | $449/mes | Cable/fibra | Buen paquete con TV |
+| Megacable | 100 Mbps | $299/mes | Cable/fibra | Opción más económica |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
+Para comparar más proveedores, lee [Izzi vs Totalplay vs Telmex](/blog/izzi-vs-totalplay-vs-telmex-2026.html).
+
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)).
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
 
 ## Preguntas Frecuentes
 

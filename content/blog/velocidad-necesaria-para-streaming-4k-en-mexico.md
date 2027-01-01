@@ -7,6 +7,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Descubre cuál es el velocidad necesaria para streaming 4k en mexico en 2026. Comparativa con precios reales, velocidades y cobertura."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
 keywords:

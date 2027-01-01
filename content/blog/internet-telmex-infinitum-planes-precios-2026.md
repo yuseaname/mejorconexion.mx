@@ -7,6 +7,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Telmex Infinitum en 2026: planes disponibles, precios en MXN, fibra vs cobre, cobertura, cómo contratar y qué revisar antes de firmar. Sin humo."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-internet-telmex.webp"
 keywords:

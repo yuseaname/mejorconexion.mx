@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Comparativa 2026 entre Telmex, Izzi y Totalplay con enfoque en uso real: estabilidad, subida, latencia, contrato y costo total. Guía clara y sin humo."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-telcel-att-movistar.webp"
 aliases:

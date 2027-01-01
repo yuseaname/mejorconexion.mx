@@ -10,6 +10,7 @@ keywords:
   - "fibra optica escuela"
   - "mejor internet escuela"
   - "internet institucion educativa"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-escuela-colegio-mexico.webp"
 ---

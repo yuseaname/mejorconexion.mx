@@ -12,6 +12,7 @@ keywords:
   - "comparativa proveedores internet"
   - "mejor internet mexico 2026"
   - "comparativa totalplay telmex izzi"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

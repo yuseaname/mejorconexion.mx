@@ -17,6 +17,7 @@ keywords:
   - "ip publica dinamica residencial"
   - "ip fija empresarial mexico"
   - "acceder camaras desde fuera casa mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/ip-fija-en-mexico/img-1.webp"
 ---

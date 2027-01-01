@@ -12,6 +12,7 @@ keywords:
   - "como se agota internet"
   - "consumo ancho de banda"
   - "bandwidth mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/ancho-de-banda-internet-mexico.webp"
 ---

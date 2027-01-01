@@ -12,6 +12,7 @@ keywords:
   - "telefono totalplay"
   - "telefono izzi"
   - "soporte tecnico internet"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

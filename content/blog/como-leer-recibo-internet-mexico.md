@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Tu recibo de internet tiene cargos ocultos: renta de equipo, servicios no solicitados, impuestos. Aprende a leerlo y a identificar cobros de más en México."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/planes-comparacion-mexico.webp"
 keywords:

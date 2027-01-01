@@ -10,6 +10,7 @@ keywords:
   - "fibra optica hotel"
   - "mejor internet hotel"
   - "internet hotel boutique"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-hotel-mexico.webp"
 ---

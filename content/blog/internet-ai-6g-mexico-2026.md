@@ -11,6 +11,7 @@ keywords:
   - "futuro internet mexico"
   - "tendencias telecomunicaciones 2026"
   - "nueva tecnologia internet"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

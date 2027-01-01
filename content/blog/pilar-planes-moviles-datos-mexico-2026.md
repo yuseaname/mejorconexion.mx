@@ -9,6 +9,7 @@ keywords:
   - "mejor plan celular mexico"
   - "prepago vs pospago"
   - "cobertura 5g mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-moviles.webp"
 type: "pillar"

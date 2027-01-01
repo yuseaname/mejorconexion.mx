@@ -12,6 +12,7 @@ keywords:
   - "consumo datos netflix"
   - "netflix 4k gigas"
   - "datos netflix mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cuanto-consume-netflix-gb-mexico.webp"
 ---

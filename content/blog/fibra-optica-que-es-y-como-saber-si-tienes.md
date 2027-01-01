@@ -12,6 +12,7 @@ keywords:
   - "fibra optica mexico"
   - "fibra vs cobre"
   - "fibra optica ventajas"
+lastmod: 2027-01-01
 draft: false
 image: "/images/fibra-optica-como-saber-mexico.webp"
 ---

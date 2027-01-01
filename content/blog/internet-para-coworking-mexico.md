@@ -10,6 +10,7 @@ keywords:
   - "wifi coworking"
   - "mejor internet coworking"
   - "internet redundante negocio"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-coworking-mexico.webp"
 ---

@@ -12,6 +12,7 @@ keywords:
   - "acelerar internet telmex"
   - "por que telmex es lento"
   - "mejorar internet telmex"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-velocidad.webp"
 ---

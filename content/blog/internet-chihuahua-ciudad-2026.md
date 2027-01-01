@@ -10,6 +10,7 @@ keywords:
   - "totalplay chihuahua"
   - "izzi chihuahua cobertura"
   - "fibra optica chihuahua"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-chihuahua-proveedores.webp"
 ---

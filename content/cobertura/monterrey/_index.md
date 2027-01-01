@@ -1,7 +1,11 @@
 ---
 title: "Internet en Monterrey: qué conviene por zona (2026)"
+aliases: ["/blog/internet-en-monterrey-mejores-opciones-2026.html", "/blog/internet-monterrey-mejores-opciones-2026.html"]
+author: "Edgar Rangel"
+author_slug: "edgar-rangel"
 date: 2026-01-01
 description: "Mejor internet en Monterrey 2026: proveedores por zona (San Pedro, Cumbres, Centro), fibra vs cable, precios y cobertura real."
+lastmod: 2027-01-01
 draft: false
 ---
 
@@ -100,6 +104,49 @@ La clave es medir y no asumir por marketing.
 Habla con vecinos de tu edificio o cuadra. Pregunta por estabilidad real y tiempos de respuesta cuando hay fallas.
 
 La experiencia local suele ser la referencia más confiable.
+
+## Cobertura móvil en Nuevo León (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Nuevo León en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Nuevo León |
+|---|---|
+| **Telcel 4G** | 79.16% |
+| **AT&T 4G** | 93.25% |
+| **Movistar 4G** | 94.18% |
+| **Telcel 5G garantizada** | 45.38% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
+
+## Comparativa de precios en Monterrey
+
+| Proveedor | Plan | Precio | Tecnología | Notas |
+|---|---|---|---|---|
+| Totalplay | 300 Mbps | $599/mes | Fibra FTTH | Simétrico, ideal para home office |
+| Totalplay | 500 Mbps | $899/mes | Fibra FTTH | Para casas grandes |
+| Telmex Infinitum | 100 Mbps | $399/mes | Fibra/cobre | Mejor cobertura universal |
+| Telmex Infinitum | 200 Mbps | $599/mes | Fibra | Donde hay fibra instalada |
+| Izzi | 200 Mbps | $449/mes | Cable/fibra | Buen paquete con TV |
+| Megacable | 100 Mbps | $299/mes | Cable/fibra | Opción más económica |
+| Starlink | 100-300 Mbps | $1,100/mes | Satelital | Zonas sin fibra |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
+Para comparar más proveedores, lee [Izzi vs Totalplay](/blog/izzi-vs-totalplay-2026.html).
+
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+
 ## Preguntas frecuentes
 
 ### ¿La fibra siempre es mejor?

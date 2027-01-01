@@ -10,6 +10,7 @@ keywords:
   - "streaming musica gym"
   - "mejor internet gimnasio"
   - "fibra optica gym"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-gym-gimnasio-mexico.webp"
 ---

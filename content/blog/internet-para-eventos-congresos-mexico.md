@@ -10,6 +10,7 @@ keywords:
   - "wifi eventos"
   - "internet movil mexico"
   - "fibra temporal evento"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-eventos-congresos-mexico.webp"
 ---

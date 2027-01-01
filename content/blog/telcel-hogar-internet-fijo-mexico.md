@@ -12,6 +12,7 @@ keywords:
   - "telcel internet casa"
   - "internet inalambrico telcel"
   - "telcel 5g hogar"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-moviles.webp"
 ---

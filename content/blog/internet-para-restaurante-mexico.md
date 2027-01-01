@@ -10,6 +10,7 @@ keywords:
   - "internet tpv"
   - "internet negocio mexico"
   - "mejor internet restaurante"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-restaurante-mexico.webp"
 ---

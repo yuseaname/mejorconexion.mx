@@ -7,6 +7,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Totalplay en 2026: planes, precios en MXN, cobertura de fibra, ventajas, desventajas y qué revisar antes de contratar. Guía completa sin humo."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-internet-totalplay.webp"
 keywords:

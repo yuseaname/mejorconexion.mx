@@ -12,6 +12,7 @@ keywords:
   - "internet gaming"
   - "velocidad internet familia"
   - "cuántos megas necesito"
+lastmod: 2027-01-01
 draft: false
 image: "/images/15-cuanta-velocidad-internet-necesitas-2026/15-cuanta-velocidad-internet-necesitas-2026-hero.webp"
 ---

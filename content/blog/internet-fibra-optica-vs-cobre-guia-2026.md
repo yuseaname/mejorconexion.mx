@@ -11,6 +11,7 @@ keywords:
   - "internet fibra optica Mexico"
   - "diferencia fibra y cable"
   - "que es fibra al hogar FTTH"
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mexico-index-html-hero-575bb60a.webp"
 ---

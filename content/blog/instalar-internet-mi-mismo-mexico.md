@@ -11,6 +11,7 @@ keywords:
   - "auto instalacion internet"
   - "instalacion internet sin tecnico"
   - "configurar internet casa"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-instalacion.webp"
 ---

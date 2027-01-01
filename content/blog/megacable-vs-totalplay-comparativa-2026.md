@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Megacable vs Totalplay en México 2026: comparativa de tecnología, velocidad, precios, estabilidad y cobertura. Cuál elegir según tu zona y uso real."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-megacable-vs-totalplay.webp"
 aliases:

@@ -12,6 +12,7 @@ keywords:
   - "se cayo el wifi"
   - "internet no carga"
   - "solucionar wifi"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-wifi-router.webp"
 ---

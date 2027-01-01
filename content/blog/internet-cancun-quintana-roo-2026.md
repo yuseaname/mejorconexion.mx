@@ -10,6 +10,7 @@ keywords:
   - "totalplay cancun"
   - "izzi cancun cobertura"
   - "fibra optica cancun"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-cancun-proveedores.webp"
 ---

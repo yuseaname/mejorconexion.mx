@@ -12,6 +12,7 @@ keywords:
   - "totalplay home office"
   - "fibra simetrica mexico"
   - "comparativa internet wfh"
+lastmod: 2027-01-01
 draft: false
 image: "/images/mejor-internet-wfh-mexico-2026.webp"
 ---

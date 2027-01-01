@@ -1,7 +1,11 @@
 ---
 title: "Internet en Querétaro: qué conviene por zona (2026)"
+aliases: ["/blog/internet-queretaro-mejores-opciones-2026.html"]
+author: "Edgar Rangel"
+author_slug: "edgar-rangel"
 date: 2026-01-01
 description: "Internet en Querétaro 2026: proveedores por zona, fibra vs cable, precios y velocidad real para elegir el mejor plan según tu colonia."
+lastmod: 2027-01-01
 draft: false
 ---
 
@@ -93,6 +97,36 @@ Si no hay fibra, el coaxial suele ser la mejor opción. Si tampoco hay, el inal�
 
 La experiencia local es clave. Pregunta por estabilidad y tiempos de respuesta ante fallas.
 
+
+
+## Cobertura móvil en Querétaro (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para Querétaro en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en Querétaro |
+|---|---|
+| **Telcel 4G** | 91.54% |
+| **AT&T 4G** | 70.58% |
+| **Movistar 4G** | 71.71% |
+| **Telcel 5G garantizada** | 54.12% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
+
+## Precios y planes vigentes en 2026
+Los planes de internet en Querétaro para 2026 arrancan desde $299 MXN/mes y llegan hasta $899 en los paquetes premium con fibra simétrica, aunque casi todas las tarifas mostradas son con [promoción de 6 a 12 meses](/blog/cuanto-cuesta-internet-en-mexico-2026.html), por lo que conviene preguntar el precio regular antes de firmar. Totalplay ofrece fibra óptica simétrica en tres niveles: 200/200 Mbps por $399, 500/500 Mbps por $549 y 1 Gbps por $899 al mes. Izzi arranca en $449 con 300/10 Mbps, sube a 500/20 Mbps por $549 y cierra con 1 Gbps en $899, aunque su subida es asimétrica salvo en el plan premium. Infinitum maneja fibra desde $389 por 100/50 Mbps, $499 por 200/100 Mbps y $899 por 1 Gbps simétrico. Megacable es la opción más accesible: $299 por 50 Mbps, $349 por 100 Mbps y $449 por 300 Mbps, todo por cable coaxial. La diferencia clave entre ellos no está solo en el precio, sino en la tecnología detrás: la fibra simétrica de Totalplay e Infinitum supera en estabilidad y latencia al cable coaxial de Izzi y Megacable, sobre todo en horas pico.
+
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf))
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
 
 ## Preguntas frecuentes
 

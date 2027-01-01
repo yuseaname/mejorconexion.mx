@@ -5,6 +5,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 visual_audit_date: 2026-03-16
+lastmod: 2027-01-01
 draft: false
 aliases: ["/blog/por-que-internet-esta-caro-mexico.html"]
 slug: "cuanto-cuesta-internet-en-mexico-2026"
@@ -258,8 +259,8 @@ Para la mayoría de los usuarios, sí. La fibra óptica (disponible en Telmex y 
 
 ## Sigue leyendo
 
-- [Internet en Guadalajara: mejores opciones (2026)](/blog/internet-guadalajara-mejores-opciones-2026.html)
-- [Internet en Querétaro: mejor proveedor por zona (2026)](/blog/internet-queretaro-mejores-opciones-2026.html)
+- [Internet en Guadalajara: mejores opciones (2026)](/cobertura/guadalajara.html)
+- [Internet en Querétaro: mejor proveedor por zona (2026)](/cobertura/queretaro.html)
 - [Internet en Veracruz: mejor proveedor y cobertura (2026)](/blog/internet-veracruz-puerto-2026.html)
 
 ## Fuentes y fecha de los precios

@@ -13,6 +13,7 @@ keywords:
   - "cuanto es un mbps"
   - "convertir mbps a mb"
   - "megas vs megabits"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-velocidad.webp"
 ---

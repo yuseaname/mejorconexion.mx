@@ -2,6 +2,7 @@
 title: "Ciudades: cobertura y opciones por zona en México"
 date: 2026-01-01
 description: "Cobertura y opciones de internet por ciudad en México: qué proveedor conviene según tu zona y colonia, con datos reales de velocidad y precio."
+lastmod: 2027-01-01
 draft: false
 ---
 
@@ -63,11 +64,6 @@ Directorio completo con todas las guías locales disponibles.
 
 ## Guías por ciudad (con datos oficiales de cobertura móvil 2T 2026)
 
-- [Internet en CDMX por zona: las mejores opciones por alcaldía (2026)](/blog/internet-en-cdmx-por-colonia-2026.html)
-- [Internet en Guadalajara: mejores opciones (2026)](/blog/internet-guadalajara-mejores-opciones-2026.html)
-- [Internet en Monterrey: mejor proveedor por zona (2026)](/blog/internet-en-monterrey-mejores-opciones-2026.html)
-- [Internet en Puebla: mejores opciones por zona (2026)](/blog/internet-puebla-mejores-opciones-2026.html)
-- [Internet en Querétaro: mejor proveedor por zona (2026)](/blog/internet-queretaro-mejores-opciones-2026.html)
 - [Internet en Tijuana: proveedores y cobertura (2026)](/blog/internet-tijuana-proveedores-2026.html)
 - [Internet en León Guanajuato: proveedores y cobertura (2026)](/blog/internet-leon-guanajuato-2026.html)
 - [Internet en Culiacán Sinaloa: proveedores y cobertura (2026)](/blog/internet-culiacan-sinaloa-2026.html)

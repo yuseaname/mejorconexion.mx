@@ -3,6 +3,7 @@ title: "Acerca de Mejor Conexión"
 slug: "about"
 date: 2026-01-01
 description: "Acerca de Mejor Conexión: una guía clara y confiable para elegir internet en casa, planes móviles y eSIM en México, con tono mexicano y sin rodeos."
+lastmod: 2027-01-01
 draft: false
 image: "/assets/images/generated/about-hero.webp"
 ---

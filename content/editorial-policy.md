@@ -3,6 +3,7 @@ title: "Política editorial"
 slug: "editorial-policy"
 description: "Quién escribe en Mejor Conexión y bajo qué estándares."
 date: 2026-08-14
+lastmod: 2027-01-01
 draft: false
 ---
 

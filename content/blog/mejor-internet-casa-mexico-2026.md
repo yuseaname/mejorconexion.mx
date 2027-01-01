@@ -12,6 +12,7 @@ keywords:
   - "internet fibra optica mexico"
   - "izzi totalplay telmex comparativa"
   - "cuanto cuesta internet en mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/hero-mejor-internet-casa-2026.webp"
 aliases:

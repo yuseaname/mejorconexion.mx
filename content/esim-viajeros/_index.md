@@ -2,6 +2,7 @@
 title: "eSIM y conectividad para viajar"
 date: 2026-01-01
 description: "eSIM para viajar a México o desde México: comparativas de Airalo, Holafly y planes locales, precios en pesos y compatibilidad de equipos."
+lastmod: 2027-01-01
 draft: false
 ---
 

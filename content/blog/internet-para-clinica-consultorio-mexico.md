@@ -10,6 +10,7 @@ keywords:
   - "internet videollamadas medicas"
   - "mejor internet clinica"
   - "fibra optica consultorio"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-clinica-mexico.webp"
 ---

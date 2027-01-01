@@ -7,6 +7,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Cómo proteger tu WiFi en casa en México: cambiar contraseña, cifrado WPA2/WPA3, ocultar red, filtrar dispositivos y evitar que vecinos usen tu internet."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/hero-seguridad-wifi.webp"
 keywords:

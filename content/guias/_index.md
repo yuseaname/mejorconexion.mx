@@ -2,6 +2,7 @@
 title: "Guías de conectividad y datos"
 date: 2026-01-01
 description: "Guías claras de internet en México: cuántos Mbps necesitas, cómo medir la velocidad real, la diferencia entre Mbps y MB y qué hacer si va lento."
+lastmod: 2027-01-01
 draft: false
 ---
 

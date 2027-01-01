@@ -12,6 +12,7 @@ keywords:
   - "consumo datos tiktok"
   - "internet para instagram"
   - "redes sociales sin lag"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-tiktok-redes-sociales-mexico.webp"
 ---

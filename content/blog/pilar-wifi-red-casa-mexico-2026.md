@@ -13,6 +13,7 @@ keywords:
   - "mesh wifi mexico"
   - "wifi 6 mexico"
   - "seguridad wifi mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/topic-router-wifi.webp"
 type: "pillar"

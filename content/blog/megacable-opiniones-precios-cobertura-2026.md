@@ -12,6 +12,7 @@ keywords:
   - "megacable precios"
   - "megacable cobertura"
   - "megacable internet"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-precios.webp"
 ---

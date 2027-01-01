@@ -12,6 +12,7 @@ keywords:
   - "internet rural mexico"
   - "internet sin cable"
   - "wireless internet mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-satelital-vs-inalambrico-mexico.webp"
 ---

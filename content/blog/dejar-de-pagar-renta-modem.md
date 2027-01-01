@@ -14,6 +14,7 @@ keywords:
   - "ahorrar renta de equipo internet"
   - "modem propio megacable"
   - "router detras del modem del proveedor"
+lastmod: 2027-01-01
 draft: false
 image: "/images/dejar-de-pagar-renta-modem/img-1.webp"
 ---

@@ -9,6 +9,7 @@ author_slug: "edgar-rangel"
 aliases:
   - "/blog/mejor-internet-2026.html"
   - "/internet-en-casa/comparativa-de-proveedores-de-internet-en-mexico-2026.html"
+lastmod: 2027-01-01
 draft: false
 image: "/images/hero-mejor-internet-mexico.webp"
 keywords:

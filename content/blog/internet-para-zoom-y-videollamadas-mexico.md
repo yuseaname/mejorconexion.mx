@@ -13,6 +13,7 @@ keywords:
   - "mbps para zoom mexico"
   - "internet trabajo remoto"
   - "videollamadas sin cortes"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-videollamadas-zoom-mexico.webp"
 ---

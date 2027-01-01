@@ -10,6 +10,7 @@ keywords:
   - "totalplay leon"
   - "izzi leon cobertura"
   - "fibra optica leon"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-leon-proveedores.webp"
 ---

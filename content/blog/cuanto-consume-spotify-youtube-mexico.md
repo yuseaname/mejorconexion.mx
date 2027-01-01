@@ -12,6 +12,7 @@ keywords:
   - "consumo gb tiktok"
   - "cuanto consume netflix gb"
   - "consumo apps mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

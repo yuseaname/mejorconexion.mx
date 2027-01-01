@@ -10,6 +10,7 @@ keywords:
   - "totalplay tijuana"
   - "izzi tijuana cobertura"
   - "fibra optica tijuana"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-tijuana-proveedores.webp"
 ---

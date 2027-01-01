@@ -5,6 +5,7 @@ name: Edgar Rangel
 role: Editor y autor de Mejor Conexión
 bio: "Consolido información pública verificable (IFT, CRT, PROFECO y los sitios oficiales de los proveedores) y la traduzco a decisiones claras para hogares mexicanos."
 aliases: ["/authors/equipo.html", "/authors/roberto-mendoza.html", "/authors/daniel-cruz.html", "/authors/patricia-nunez.html"]
+lastmod: 2027-01-01
 draft: false
 ---
 

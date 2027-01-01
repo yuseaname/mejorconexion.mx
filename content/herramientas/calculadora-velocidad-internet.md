@@ -11,6 +11,7 @@ keywords:
   - "cuantos mbps necesito"
   - "calculadora internet mexico"
   - "cuanta velocidad internet necesito"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-velocidad.webp"
 type: "tool"

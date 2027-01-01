@@ -10,6 +10,7 @@ keywords:
   - "wifi clientes tienda"
   - "mejor internet negocio"
   - "fibra optica negocio"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-tienda-retail-mexico.webp"
 ---

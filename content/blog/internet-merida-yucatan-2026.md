@@ -10,6 +10,7 @@ keywords:
   - "totalplay merida"
   - "izzi merida cobertura"
   - "fibra optica merida"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-merida-proveedores.webp"
 ---

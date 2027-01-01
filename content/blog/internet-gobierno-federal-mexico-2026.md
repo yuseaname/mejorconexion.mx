@@ -12,6 +12,7 @@ keywords:
   - "cfE internet para todos"
   - "internet gratis escuelas"
   - "mexico conectado"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

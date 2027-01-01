@@ -11,6 +11,7 @@ keywords:
   - "wifi debil soluciones"
   - "mejor sistema mesh Mexico"
   - "como mejorar cobertura wifi casa"
+lastmod: 2027-01-01
 draft: false
 image: "/images/topic-router-wifi.webp"
 ---

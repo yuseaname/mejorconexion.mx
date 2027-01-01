@@ -12,6 +12,7 @@ keywords:
   - "izzi cancelacion"
   - "pena patrimonial izzi"
   - "cancelar izzi sin cargos"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cancelar-izzi-sin-cargos-mexico.webp"
 ---

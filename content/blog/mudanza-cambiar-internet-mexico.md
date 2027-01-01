@@ -12,6 +12,7 @@ keywords:
   - "reubicar internet"
   - "mudanza proveedor internet"
   - "cambio domicilio internet"
+lastmod: 2027-01-01
 draft: false
 image: "/images/cat-proveedores.webp"
 ---

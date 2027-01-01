@@ -12,6 +12,7 @@ keywords:
   - "jitter alto"
   - "reducir jitter"
   - "jitter mexico"
+lastmod: 2027-01-01
 draft: false
 image: "/images/jitter-internet-explicacion-mexico.webp"
 ---

@@ -12,7 +12,7 @@ keywords:
   - "fibra optica veracruz"
 draft: false
 image: "/images/internet-veracruz-proveedores.webp"
-lastmod: 2026-08-14
+lastmod: 2027-01-01
 ---
 
 <h2 id="respuesta-rapida">Respuesta rápida</h2>

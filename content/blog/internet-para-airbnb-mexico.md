@@ -10,6 +10,7 @@ keywords:
   - "mejor internet airbnb"
   - "internet hospedaje mexico"
   - "velocidad internet airbnb"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-airbnb-mexico.webp"
 ---

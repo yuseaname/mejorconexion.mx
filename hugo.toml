@@ -42,6 +42,10 @@ uglyURLs = true
     instance_url = 'https://app.rybbit.io'
     site_id = '095d6520421b'
 
+# Sitemap lastmod: use git commit time when available (local), else the explicit `lastmod` front-matter field (CI shallow clone).
+[frontmatter]
+  lastmod = [":git", "lastmod", "date", "publishDate"]
+
 [sitemap]
   changefreq = 'weekly'
   filename = 'sitemap.xml'

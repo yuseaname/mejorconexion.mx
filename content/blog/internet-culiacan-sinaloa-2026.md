@@ -10,6 +10,7 @@ keywords:
   - "totalplay culiacan"
   - "izzi culiacan cobertura"
   - "fibra optica culiacan"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-culiacan-proveedores.webp"
 ---

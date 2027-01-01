@@ -17,6 +17,7 @@ keywords:
   - "tethering respaldo internet"
   - "ups para modem y router mexico"
   - "internet de respaldo home office"
+lastmod: 2027-01-01
 draft: false
 image: "/images/internet-de-respaldo-mexico/img-1.webp"
 ---

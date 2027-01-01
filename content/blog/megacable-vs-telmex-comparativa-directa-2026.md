@@ -6,6 +6,7 @@ author: "Edgar Rangel"
 author_bio: "Editor y único autor de Mejor Conexión, una publicación independiente sobre internet en México escrita y revisada por una sola persona, con asistencia de IA declarada en la política editorial."
 author_slug: "edgar-rangel"
 description: "Megacable vs Telmex en México 2026: tecnología, velocidad, estabilidad, precios en MXN, cobertura y cuál elegir según tu zona. Comparativa directa."
+lastmod: 2027-01-01
 draft: false
 image: "/images/generated/guide-megacable-vs-telmex.webp"
 aliases: ["/internet-en-casa/megacable-vs-telmex-comparativa.html", "/blog/telmex-vs-megacable-2026-comparativa.html"]
