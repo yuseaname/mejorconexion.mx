@@ -107,7 +107,7 @@
 - Homepage `<title>` = "Mejor Conexión | Mejor Conexión", no meta description. 46 real pages without description; 48 pages printing literal `{rel=…}`/`{style=…}`/`{slot-id=…}` text; 4 titles with raw markdown links.
 - Traffic: **unreadable** — Rybbit site `095d6520421b` lives in another Rybbit account (404 under the portfolio key). Last known: Aug 18 (18–25 sessions/day, Bing/AI-led surge, 80.8% bounce).
 
-### Changes (local commits `e1abbf3`, `580659d` — push pending)
+### Changes (commits `e1abbf3`, `580659d`, `e7462c7` — **pushed 2027-01-01 on owner go; Actions run `53177702941` green, all 9 steps incl. the new ratchets + rsync**)
 1. Revert of `f9c034b` (partials, slots, ads.txt, loader, CSS, footer disclosure).
 2. 116 inline attribute blocks stripped (49 files) + `layouts/_default/_markup/render-link.html` (Amazon → `rel=sponsored nofollow noopener`, external → `nofollow noopener`, internal untouched).
 3. 43 meta descriptions written from each article's Respuesta Rápida; `head.html` description fallback (page → parent section → site) + `params.home_title`.
@@ -118,8 +118,11 @@
 ### Verified (fresh build `/tmp/mcx-fix`, 319 html / 262 sitemap URLs unchanged)
 CI artifact checks PASS · FAQPage 221 ≥ 200 · 503 JSON-LD blocks parse · 0 attr leaks · 0 no-desc · 0 trust pages with any ad code · Amazon 6 → 6, all `rel=sponsored` · 15,105 internal anchors, 0 with target.
 
+### Live after deploy (cache-busted curl, 2027-01-01 18:05 GMT; `last-modified` = deploy time, edge `DYNAMIC`)
+Homepage title/description/`google-adsense-account` + loader + 1 slot · `ads.txt` intact · `internet-lento-en-la-noche-solucion`: 0 `{…}` leaks, 2 external anchors `rel="nofollow noopener"`, 3 slots · `ciudades.html`: 0 `slot-id` leaks · Amazon anchors `rel="sponsored nofollow noopener"`, `&tag=litwd-20` clean · privacy: DART + adssettings + policies links, 0 ads · fixed titles live · new description live on router page · telcel 0 literal `**` · www→apex 301 · 262 sitemap URLs. Caveat: the un-busted homepage still served the pre-deploy edge copy (`cache-control: max-age=3600`) — self-expires within the hour; other spot-checked pages were already fresh.
+
 ### Open items (priority order — next waves)
-1. **Push go** (owner) → deploy → live re-verify (cache-busted: homepage title, 0 `{rel=` on the 9 blog pages, privacy section, ads still on).
+1. ~~Push go~~ **DONE 2027-01-01** — deployed and live-verified (see above). Re-check the homepage title un-busted after the 1 h edge expiry.
 2. **AdSense account state** (owner read, D1): is mejorconexion.mx listed as a site and what status? Do not submit for review until items 3–5 clear.
 3. Duplicate-topic clusters (~15, title jaccard ≥ 0.5): `guias/diferencia-mbps-vs-mb` ≡ `blog/diferencia-mbps-mbps-guia-facil-mexico`; Telmex-vs-Megacable ×2; Totalplay-Izzi-Telmex ×2; internet-barato ×4; cambiar-proveedor ×4; fibra-vs-coaxial/cable, fibra-vs-inalámbrico/satelital; clases-en-linea ×2; videollamadas ×2; `cobertura/<city>` vs `blog/internet-<city>-mejores-opciones` ×4 cities → pick canonical, 301 or differentiate intent.
 4. 36 alias refresh-stubs serve 200 (`blog/mejor-internet-2026.html`, `blog.html`, `contact.html`, `/page/1/`) — add `static/.htaccess` 301s + drop frontmatter aliases + CI stub drop.
