@@ -72,6 +72,12 @@ Calculadora detallada: [cuántos GB necesitas al mes](/blog/cuantos-gb-necesitas
 - [Internet para TikTok y redes sociales](/blog/internet-para-tiktok-y-redes-sociales.html)
 
 
+## Guías relacionadas
+
+- [Internet para TikTok y redes sociales](/blog/internet-para-tiktok-y-redes-sociales.html)
+- [Cuánto consume Spotify y YouTube](/blog/cuanto-consume-spotify-youtube-mexico.html)
+- [Mejor eSIM para viajeros mexicanos](/blog/mejor-esim-para-viajeros-mexicanos-2026.html)
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor plan móvil en México?" >}}

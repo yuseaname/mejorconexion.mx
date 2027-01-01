@@ -61,9 +61,25 @@ Recomendaciones por fraccionamiento y tipo de vivienda.
 ### [Cobertura por ciudad](/cobertura.html) {#cobertura}
 Directorio completo con todas las guías locales disponibles.
 
+## Guías por ciudad (con datos oficiales de cobertura móvil 2T 2026)
+
+- [Internet en CDMX por zona: las mejores opciones por alcaldía (2026)](/blog/internet-en-cdmx-por-colonia-2026.html)
+- [Internet en Guadalajara: mejores opciones (2026)](/blog/internet-guadalajara-mejores-opciones-2026.html)
+- [Internet en Monterrey: mejor proveedor por zona (2026)](/blog/internet-en-monterrey-mejores-opciones-2026.html)
+- [Internet en Puebla: mejores opciones por zona (2026)](/blog/internet-puebla-mejores-opciones-2026.html)
+- [Internet en Querétaro: mejor proveedor por zona (2026)](/blog/internet-queretaro-mejores-opciones-2026.html)
+- [Internet en Tijuana: proveedores y cobertura (2026)](/blog/internet-tijuana-proveedores-2026.html)
+- [Internet en León Guanajuato: proveedores y cobertura (2026)](/blog/internet-leon-guanajuato-2026.html)
+- [Internet en Culiacán Sinaloa: proveedores y cobertura (2026)](/blog/internet-culiacan-sinaloa-2026.html)
+- [Internet en Mérida Yucatán: opciones y precios (2026)](/blog/internet-merida-yucatan-2026.html)
+- [Internet en Toluca y Estado de México: mejores opciones (2026)](/blog/internet-toluca-estado-mexico-2026.html)
+- [Internet en Cancún: mejor proveedor para zona hotelera y residencial (2026)](/blog/internet-cancun-quintana-roo-2026.html)
+- [Internet en Veracruz: mejor proveedor y cobertura (2026)](/blog/internet-veracruz-puerto-2026.html)
+- [Internet en Chihuahua: proveedores y precios (2026)](/blog/internet-chihuahua-ciudad-2026.html)
+
 ## Antes de contratar en cualquier ciudad
 
-**Regla de oro:** valida con vecinos y prueba en horario pico. En serio, eso te evita el 80% de malas decisiones.
+**Regla de oro:** valida con vecinos y prueba en horario pico. En serio, eso evita muchas malas decisiones.
 
 Lecturas clave: [mejor internet en casa](/blog/mejor-internet-casa-mexico-2026.html) y [cuántos Mbps necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html).
 

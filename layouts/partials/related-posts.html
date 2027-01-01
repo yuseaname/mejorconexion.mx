@@ -1,29 +1,46 @@
-{{- /* related-posts.html — topic-aware: same section first, then fallback */ -}}
-{{ $current := . }}
-{{ $sectionPages := where .Site.RegularPages "Section" .Section }}
-{{ $sameSection := where $sectionPages "Permalink" "!=" $current.Permalink | first 2 }}
-{{ $fallback := where .Site.RegularPages "Permalink" "!=" $current.Permalink | first (sub 3 (len $sameSection)) }}
-{{ $related := $sameSection | append $fallback }}
-
-{{ if gt (len $related) 0 }}
+{{- /* related-posts.html — topic-aware: keyword overlap first, then a deterministic per-pair hash so every article
+      gets three DISTINCT contextual links (the old `first 2` linked every article to the same two oldest pages). */ -}}
+{{- $cur := . -}}
+{{- $kw := $cur.Params.keywords | default slice -}}
+{{- define "score" -}}
+{{- /* args: dict p=page cands=candidate pages */ -}}
+{{- end -}}
+{{- $scored := slice -}}
+{{- range where .Site.RegularPages "Section" .Section -}}
+  {{- if ne .Permalink $cur.Permalink -}}
+    {{- $s := 0 -}}
+    {{- range .Params.keywords -}}{{- if in $kw . -}}{{- $s = add $s 1 -}}{{- end -}}{{- end -}}
+    {{- $scored = $scored | append (dict "p" . "k" (printf "%02d-%s" (sub 30 $s) (md5 (printf "%s|%s" $cur.RelPermalink .RelPermalink)))) -}}
+  {{- end -}}
+{{- end -}}
+{{- $related := sort $scored "k" "asc" | first 3 -}}
+{{- if lt (len $related) 3 -}}
+  {{- $rest := slice -}}
+  {{- range where .Site.RegularPages "Section" "!=" .Section -}}
+    {{- $rest = $rest | append (dict "p" . "k" (md5 (printf "%s|%s" $cur.RelPermalink .RelPermalink))) -}}
+  {{- end -}}
+  {{- $related = $related | append (sort $rest "k" "asc" | first (sub 3 (len $related))) -}}
+{{- end -}}
+{{- if gt (len $related) 0 -}}
   <section class="related-section" aria-label="Artículos relacionados">
     <h2 class="related-title">Artículos relacionados</h2>
     <div class="related-grid">
-      {{ range $related }}
+      {{- range $related -}}
+        {{- $p := .p -}}
         <article class="related-card group">
-          <a href="{{ .RelPermalink }}" class="related-link">
-            {{ with .Params.image }}
+          <a href="{{ $p.RelPermalink }}" class="related-link">
+            {{- with $p.Params.image -}}
               <div class="related-image">
-                <img src="{{ . }}" alt="{{ $.Title }}" loading="lazy" decoding="async" width="400" height="225">
+                <img src="{{ . }}" alt="{{ $p.Title }}" loading="lazy" decoding="async" width="400" height="225">
               </div>
-            {{ end }}
+            {{- end -}}
             <div class="related-card-body">
-              <h3 class="related-card-title">{{ .Title }}</h3>
-              {{ with .Date }}<time datetime="{{ .Format "2006-01-02" }}" class="related-card-date">{{ .Format "2 Jan 2006" }}</time>{{ end }}
+              <h3 class="related-card-title">{{ $p.Title }}</h3>
+              {{- with $p.Date -}}<time datetime="{{ .Format "2006-01-02" }}" class="related-card-date">{{ .Format "2 Jan 2006" }}</time>{{- end -}}
             </div>
           </a>
         </article>
-      {{ end }}
+      {{- end -}}
     </div>
   </section>
-{{ end }}
+{{- end -}}

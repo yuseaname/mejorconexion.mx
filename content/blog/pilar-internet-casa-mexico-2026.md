@@ -270,6 +270,16 @@ Esta guía pilar es el centro de un cluster. Estos son los artículos que profun
 19. [Mejor internet para casa 2026](/blog/mejor-internet-para-casa-2026.html) — recomendación general.
 20. [Velocidad de internet en México (pilar)](/blog/pilar-velocidad-internet-mexico-2026.html) — pilar complementario.
 
+## Guías relacionadas
+
+- [Fibra óptica vs cobre](/blog/internet-fibra-optica-vs-cobre-guia-2026.html)
+- [Internet del gobierno federal (CFE Telecomunicaciones)](/blog/internet-gobierno-federal-mexico-2026.html)
+- [Mudanza: cómo cambiar o mover tu internet](/blog/mudanza-cambiar-internet-mexico.html)
+- [Instalar internet yo mismo](/blog/instalar-internet-mi-mismo-mexico.html)
+- [Solucionar problemas de internet (pilar)](/blog/pilar-solucionar-problemas-internet-mexico.html)
+- [Planes móviles y datos (pilar)](/blog/pilar-planes-moviles-datos-mexico-2026.html)
+- [Internet para negocios (pilar)](/blog/pilar-internet-negocios-mexico-2026.html)
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor internet para casa en México en 2026?" >}}

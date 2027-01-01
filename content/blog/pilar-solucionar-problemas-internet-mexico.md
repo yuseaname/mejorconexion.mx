@@ -49,6 +49,7 @@ Guarda fecha y hora de cada medición, el resultado por cable, el número de rep
 
 ### Velocidad y rendimiento
 - [Cómo aumentar velocidad de internet](/blog/como-aumentar-velocidad-internet-mexico.html)
+- [Por qué se cortan las llamadas por WiFi](/blog/internet-corta-llamadas-wifi-mexico.html)
 - [Por qué no me llega la velocidad contratada](/blog/velocidad-contratada-no-me-llega-mexico.html)
 - [Internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html)
 - [Cómo medir tu velocidad correctamente](/guias/como-medir-velocidad-real-internet.html)
@@ -65,6 +66,7 @@ Guarda fecha y hora de cada medición, el resultado por cable, el número de rep
 
 ### DNS y configuración
 - [Cómo cambiar DNS](/blog/dns-que-es-como-cambiar-mexico.html)
+- [DNS lento: cómo cambiarlo y qué esperar](/blog/dns-lento-mexico-cambiar.html)
 - [DNS seguro y filtros de malware](/blog/dns-seguro-filtros-malware-mexico.html)
 
 ### Reclamos y derechos
@@ -74,6 +76,8 @@ Guarda fecha y hora de cada medición, el resultado por cable, el número de rep
 
 ### Módem y equipo
 - [Router vs módem: diferencia](/blog/router-vs-modem-diferencia.html)
+- [Por qué internet Telmex es lento](/blog/por-que-internet-telmex-es-lento.html)
+- [Instalar internet yo mismo: qué sí y qué no](/blog/instalar-internet-mi-mismo-mexico.html)
 - [Módem parpadea en rojo](/blog/modem-parpadea-rojo-solucion.html)
 - [Powerline: red eléctrica](/blog/powerline-adaptador-red-electrica-mexico.html)
 

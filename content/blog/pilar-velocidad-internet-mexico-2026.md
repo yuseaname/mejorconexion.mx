@@ -274,6 +274,12 @@ Esta guía pilar es el centro de un cluster sobre velocidad. Profundiza en cada 
 16. [Fibra óptica vs cable](/blog/fibra-optica-vs-cable-mexico.html) — impacto en velocidad.
 17. [Internet para casa (pilar)](/blog/pilar-internet-casa-mexico-2026.html) — pilar complementario.
 
+## Guías relacionadas
+
+- [Internet 6G en México: lo que viene](/blog/internet-ai-6g-mexico-2026.html)
+- [Glosario de términos de internet y telecomunicaciones](/blog/glosario-internet-telecomunicaciones.html)
+- [Diferencia entre Mbps y MB](/blog/diferencia-mbps-mbps-guia-facil-mexico.html)
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuántos Mbps necesito para una casa promedio en México?" >}}
