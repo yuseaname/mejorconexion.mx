@@ -26,7 +26,7 @@ Esta guía está diseñada para ayudarte a elegir con criterio real, no con mark
 
 También enlazamos el cluster estratégico para que tomes decisiones más precisas:
 
-- Comparativa específica por marca: [Izzi vs Totalplay vs Telmex en 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
+- Comparativa específica por marca: [Izzi vs Totalplay vs Telmex en 2026](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html)
 - Costo real y letra chiquita: [Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)
 
 ## Empieza por tu situación
@@ -296,7 +296,7 @@ Si tomas la decisión con este método, reduces riesgos, evitas pagar de más y 
 
 Para continuar con la decisión final:
 
-- Comparativa directa: [Izzi vs Totalplay vs Telmex en 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
+- Comparativa directa: [Izzi vs Totalplay vs Telmex en 2026](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html)
 - Costos detallados: [Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)
 
 ---

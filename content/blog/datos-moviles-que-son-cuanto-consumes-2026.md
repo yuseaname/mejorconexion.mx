@@ -25,7 +25,7 @@ keywords:
 - **Consumo referencia**: 1 hora TikTok = 0.7 GB, 1 hora YouTube HD = 2.5 GB
 - **Acción**: activa WiFi cuando estés en casa; ahorras buena parte del paquete móvil
 
-Para más detalle, consulta [/blog/internet-telcel-hogar-mexico-2026/](/blog/internet-telcel-hogar-mexico-2026.html).
+Para más detalle, consulta [Internet Telcel Hogar: planes, precios y cobertura (2026)](/blog/internet-telcel-hogar-mexico-2026.html).
 
 
 ## Preguntas Frecuentes

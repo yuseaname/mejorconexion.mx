@@ -1,5 +1,6 @@
 ---
 title: "Guía completa: cambiar de proveedor de internet sin cortes 2026"
+aliases: ["/internet-en-casa/como-cambiar-proveedor-internet-mexico.html"]
 slug: "cambiar-de-proveedor-de-internet-sin-cortes"
 description: "Solicita la portabilidad con 10 días hábiles de anticipación; el nuevo ISP activa tu servicio primero y luego se cancela el anterior, evitando quedart…"
 date: 2026-05-29
@@ -25,7 +26,7 @@ keywords:
 - **Plazo legal**: 10 días hábiles según el Instituto Federal de Telecomunicaciones
 - **Acción**: confirma fecha de instalación antes de solicitar la baja del viejo
 
-Para más detalle, consulta [/blog/cambiar-proveedor-internet-sin-perder-número/](/blog/cambiar-proveedor-internet-sin-perder-n%C3%BAmero.html).
+Para más detalle, consulta [Cómo cambiar de proveedor de internet sin perder tu número: Guía completa para hogares en México](/blog/cambiar-proveedor-internet-sin-perder-n%C3%BAmero.html).
 
 ¿Quieres **cambiar de proveedor de internet sin cortes** en 2026? La respuesta corta es: sí, es totalmente posible --- y más fácil que nunca --- gracias a los nuevos procesos de portabilidad establecidos por la Federal Telecom Commission (IFT) y la mejora en la infraestructura de múltiples operadores. En esta guía, te mostramos cómo **migrar de Infinitum a Totalplay**, de Megacable a Izzi o de cualquier proveedor a otro **sin perder conexión ni pagar penales ocultos**. Cubriremos los pasos legales, los plazos reales, los costos que debes anticipar y las estrategias clave que usan los técnicos para evitar interrupciones. También compararemos precios reales de los seis principales proveedores en México para que tomes una decisión informada.
 
@@ -91,7 +92,7 @@ María, de Cancún, tenía un plan de Infinitum de \$599/mes con contrato de 24 
 -   **Paso 4:** A las 6:00 pm, llamó a Infinitum y canceló su servicio. Le confirmaron que no le cobraron penalización por el acuerdo con Totalplay.
 -   **Paso 5:** Devolvió el router de Infinitum en OXXO al día siguiente (recibió comprobante por WhatsApp).
 
-Resultado: 0 segundos sin internet. Si quieres ver otro caso similar, te recomendamos leer nuestro artículo detallado sobre [cómo decidir entre Izzi y Totalplay en 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+Resultado: 0 segundos sin internet. Si quieres ver otro caso similar, te recomendamos leer nuestro artículo detallado sobre [cómo decidir entre Izzi y Totalplay en 2026](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 
 ## ¿Cómo negocia un experto un cambio de proveedor sin pagar penales?
 
@@ -142,7 +143,7 @@ Empieza hoy mismo: consulta tu cobertura y compara los planes reales. No dejes q
 Si quieres profundizar en cómo funciona la portabilidad de internet en México, te recomendamos leer nuestros artículos:
 
 -   [¿Cuál es el mejor internet para casa en 2026? Comparativa completa](/blog/mejor-internet-casa-mexico-2026.html)
--   [Izzi vs Totalplay: ¿cuál conviene más en 2026?](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
+-   [Izzi vs Totalplay: ¿cuál conviene más en 2026?](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html)
 -   Guía paso a paso para cambiar de Infinitum a Totalplay sin cortes
 -   Portabilidad de internet: derechos del usuario en 2026
 
@@ -163,7 +164,7 @@ Especialista en telecomunicaciones con más de 5 años analizando proveedores de
 ## Artículos relacionados {#artículos-relacionados style="font-size: 20px; margin-bottom: 16px;"}
 
 -   [→ Mejor internet para casa 2026](/blog/mejor-internet-casa-mexico-2026.html)
--   [→ Izzi vs Totalplay 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
+-   [→ Izzi vs Totalplay 2026](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html)
 -   [→ ¿Cuál es el mejor internet en México 2026?](/blog/cual-es-el-mejor-internet-en-mexico-2026.html)
 
 ## Comparativa de condiciones al cambiar de proveedor
@@ -197,3 +198,13 @@ Pide un hotspot 4G o 5G temporal, que Totalplay, Virgin Mobile y Dish dan gratis
 Negocia con tu proveedor actual pidiendo un plan mensual sin contrato o una oferta de retención. También verifica si tu nuevo proveedor cubre la penalización, como Totalplay, que la cancela hasta $999 en promociones de bienvenida.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

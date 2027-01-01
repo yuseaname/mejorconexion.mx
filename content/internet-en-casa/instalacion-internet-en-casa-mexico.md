@@ -26,7 +26,7 @@ Una instalación estándar de internet en casa en México tarda entre **2 y 4 ho
 - La instalación suele ser **gratis** con planes desde $399 MXN/mes; algunos proveedores cobran $500-$1,500 MXN en promociones.
 - Antes de que se vaya, pide una **prueba de velocidad por cable** y por Wi-Fi desde tu recámara principal.
 
-Para más detalle, consulta [cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) de internet](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+Para más detalle, consulta [cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) de internet](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 Para saber qué esperar el día de la instalación según el proveedor y tu tipo de vivienda, revisa nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).

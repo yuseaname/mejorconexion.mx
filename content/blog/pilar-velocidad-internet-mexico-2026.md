@@ -85,7 +85,7 @@ La velocidad necesaria no es un número fijo: depende de cuántos dispositivos y
 
 ### Uso básico (1–3 dispositivos)
 
-WhatsApp, correo, YouTube, redes sociales. **50–100 Mbps bastan**. Si solo tienes un par de celulares y una smart TV para Netflix HD, no necesitas más. Revisa [internet barato](/blog/internet-barato-mexico-2026.html) para opciones.
+WhatsApp, correo, YouTube, redes sociales. **50–100 Mbps bastan**. Si solo tienes un par de celulares y una smart TV para Netflix HD, no necesitas más. Revisa [internet barato](/blog/internet-mas-barato-en-mexico.html) para opciones.
 
 ### Hogar familiar (4–6 dispositivos)
 
@@ -124,7 +124,7 @@ Esta tabla suma actividades para que calcules tu necesidad real.
 | Streaming en Twitch | 6–10 | **Subida** |
 | Backup a la nube | Variable | **Subida** |
 
-**Ejemplo de cálculo:** una familia con Netflix 4K (25) + dos celulares en TikTok (10) + una videollamada (4) + una descarga de juego (50) = **~89 Mbps** simultáneos. Un plan de 200 Mbps sobra. Para más detalle por actividad, revisa [velocidad para streaming 4K](/blog/velocidad-necesaria-para-streaming-4k-en-mexico.html), [velocidad para videollamadas](/blog/velocidad-necesaria-videollamadas-mexico-2026.html) y [internet para Netflix](/blog/internet-para-netflix-mexico-2026.html).
+**Ejemplo de cálculo:** una familia con Netflix 4K (25) + dos celulares en TikTok (10) + una videollamada (4) + una descarga de juego (50) = **~89 Mbps** simultáneos. Un plan de 200 Mbps sobra. Para más detalle por actividad, revisa [velocidad para streaming 4K](/blog/velocidad-necesaria-para-streaming-4k-en-mexico.html), [velocidad para videollamadas](/blog/internet-para-zoom-y-videollamadas-mexico.html) y [internet para Netflix](/blog/internet-para-netflix-mexico-2026.html).
 
 ## Cómo medir tu velocidad real
 
@@ -150,7 +150,7 @@ El router del operador tiene cobertura limitada. Si mides 250 Mbps por cable per
 
 ### 2. Saturación en horas pico (15 %)
 
-El nodo compartido del proveedor se satura entre 19:00 y 23:00. Común en coaxial (Izzi, Megacable). Síntomas: durante el día va bien, en la noche se desploma. Soluciones: migrar a fibra, plan superior o reporte formal. Guías: [internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html) y [solución a lentitud nocturna](/blog/internet-lento-en-la-noche-solucion.html).
+El nodo compartido del proveedor se satura entre 19:00 y 23:00. Común en coaxial (Izzi, Megacable). Síntomas: durante el día va bien, en la noche se desploma. Soluciones: migrar a fibra, plan superior o reporte formal. Guías: [internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html) y [solución a lentitud nocturna](/blog/internet-lento-en-la-noche-solucion.html).
 
 ### 3. Plan insuficiente (8 %)
 
@@ -173,10 +173,10 @@ Antes de llamar al proveedor, usa esta tabla para identificar la causa.
 | Síntoma | Causa probable | Acción inmediata | Guía detallada |
 |---------|----------------|------------------|----------------|
 | Lento solo por Wi-Fi | Cobertura deficiente | Reubica router / mesh | [Mejorar Wi-Fi](/blog/como-mejorar-wifi-en-casa-guia-2026.html) |
-| Lento en la noche | Saturación del nodo | Reporta / migrar a fibra | [Lento en la noche](/blog/internet-lento-noche-mexico-2026.html) |
+| Lento en la noche | Saturación del nodo | Reporta / migrar a fibra | [Lento en la noche](/blog/internet-lento-en-la-noche-solucion.html) |
 | Lento siempre, todo dispositivo | Plan o proveedor | Mide por cable y compara | [No me llega la velocidad](/blog/velocidad-contratada-no-me-llega-mexico.html) |
 | Ping alto, gaming imposible | Latencia del medio | Ethernet / DNS / fibra | [Qué es el ping](/blog/que-es-el-ping.html) |
-| Cortes en videollamada | Jitter / pérdida de paquetes | Ethernet / priorización QoS | [Videollamadas](/blog/velocidad-necesaria-videollamadas-mexico-2026.html) |
+| Cortes en videollamada | Jitter / pérdida de paquetes | Ethernet / priorización QoS | [Videollamadas](/blog/internet-para-zoom-y-videollamadas-mexico.html) |
 | Módem parpadea rojo | Falla del proveedor | Reporta a soporte | [Módem rojo](/blog/modem-parpadea-rojo-solucion.html) |
 
 ## Velocidad de subida: el gran olvidado en México
@@ -260,14 +260,14 @@ Esta guía pilar es el centro de un cluster sobre velocidad. Profundiza en cada 
 2. [Diferencia entre Mbps y MB](/blog/cuanta-velocidad-internet-necesitas-2026.html) — unidades explicadas.
 3. [Cómo medir la velocidad real del internet](/guias/como-medir-velocidad-real-internet.html) — método correcto.
 4. [Velocidad contratada no me llega](/blog/velocidad-contratada-no-me-llega-mexico.html) — diagnóstico.
-5. [Internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html) — saturación en horas pico.
+5. [Internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html) — saturación en horas pico.
 6. [Cuánta velocidad necesitas 2026](/blog/cuanta-velocidad-internet-necesitas-2026.html) — perfiles de uso.
 7. [Qué es el ping](/blog/que-es-el-ping.html) — latencia explicada.
 8. [Qué es el internet simétrico](/blog/fibra-optica-que-es-y-como-saber-si-tienes.html) — subida = bajada.
 9. [Velocidad de subida: importancia](/blog/velocidad-de-subida-importancia.html) — el gran olvidado.
 10. [Por qué hay lag con internet rápido](/blog/por-que-hay-lag-internet-rapido.html) — jitter y paquetes.
 11. [Velocidad para streaming 4K](/blog/velocidad-necesaria-para-streaming-4k-en-mexico.html) — Netflix, Disney+.
-12. [Velocidad para videollamadas](/blog/velocidad-necesaria-videollamadas-mexico-2026.html) — Zoom, Meet.
+12. [Velocidad para videollamadas](/blog/internet-para-zoom-y-videollamadas-mexico.html) — Zoom, Meet.
 13. [Cómo aumentar la velocidad del internet](/blog/como-aumentar-velocidad-internet-mexico.html) — optimización.
 14. [Ajustes de router para más velocidad](/blog/ajustes-router-mejorar-velocidad-internet.html) — configuración.
 15. [Qué hacer si el internet va lento](/guias/que-hacer-si-internet-lento.html) — solución paso a paso.
@@ -297,5 +297,5 @@ Sí si eres creador de contenido, haces trabajo remoto con videollamadas pesadas
 {{< /faq >}}
 
 {{< faq "¿Por qué mi internet va lento solo en la noche?" >}}
-Es **saturación del nodo** en horas pico (19:00–23:00), común en planes coaxiales (Izzi, Megacable). El proveedor comparte el ancho de banda entre muchos hogares y cuando todos se conectan, la velocidad cae. Soluciones: migrar a fibra, plan superior o reporte formal. Guía: [internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html).
+Es **saturación del nodo** en horas pico (19:00–23:00), común en planes coaxiales (Izzi, Megacable). El proveedor comparte el ancho de banda entre muchos hogares y cuando todos se conectan, la velocidad cae. Soluciones: migrar a fibra, plan superior o reporte formal. Guía: [internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html).
 {{< /faq >}}

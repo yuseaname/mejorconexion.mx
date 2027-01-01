@@ -32,7 +32,7 @@ Estas guías funcionan como base para los hubs de internet en casa, planes móvi
 ## [¿Cuántos Mbps necesito?](/guias/cuantos-mbps-necesito.html) {#cuántos-mbps-necesito style="margin:0 0 8px"}
 La guía práctica para casa, trabajo y streaming.
 
-## [Diferencia entre Mbps y MB](/guias/diferencia-mbps-vs-mb.html) {#diferencia-entre-mbps-y-mb style="margin:0 0 8px"}
+## [Diferencia entre Mbps y MB](/blog/diferencia-mbps-mbps-guia-facil-mexico.html) {#diferencia-entre-mbps-y-mb style="margin:0 0 8px"}
 La confusión más común en velocidad vs tamaño de archivo, aclarada.
 
 ## [Cómo medir tu velocidad real](/guias/como-medir-velocidad-real-internet.html) {#cómo-medir-tu-velocidad-real style="margin:0 0 8px"}

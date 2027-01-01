@@ -148,7 +148,7 @@ Los routers viejos (más de 3-4 años) o económicos no manejan bien múltiples 
 
 En horas pico (7-11 PM), tu proveedor reparte ancho de banda entre miles de usuarios. Esto aumenta el jitter, especialmente en cable coaxial.
 
-**Solución:** No mucho que puedas hacer excepto cambiar de proveedor. La fibra óptica es menos susceptible a la congestión. Para más información, lee [por qué el internet es lento de noche](/blog/internet-lento-en-la-noche-2026.html).
+**Solución:** No mucho que puedas hacer excepto cambiar de proveedor. La fibra óptica es menos susceptible a la congestión. Para más información, lee [por qué el internet es lento de noche](/blog/internet-lento-en-la-noche-solucion.html).
 
 ### 4. Cable coaxial o cobre
 

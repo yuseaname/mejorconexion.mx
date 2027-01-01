@@ -26,7 +26,7 @@ keywords:
 - **Top combo**: Telmex Infinitum 100 Mbps + llamadas = $599/mes
 - **Acción**: compara contra contratar internet solo y OXXO celular ($30/mes)
 
-Para más detalle, consulta [/blog/internet-telmex-infinitum-planes-precios-2026/](/blog/internet-telmex-infinitum-planes-precios-2026.html).
+Para más detalle, consulta [Internet Telmex Infinitum: planes, precios y cobertura (2026)](/blog/internet-telmex-infinitum-planes-precios-2026.html).
 
 En la era de la hiperconectividad, donde WhatsApp y las llamadas de celular dominan nuestra comunicación, surge una duda razonable para muchos hogares mexicanos: **¿Sigue teniendo sentido pagar por un plan de internet con teléfono fijo incluido?**
 

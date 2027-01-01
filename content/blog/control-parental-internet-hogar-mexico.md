@@ -25,7 +25,7 @@ keywords:
 - **Cobertura típica**: 1-10 dispositivos por familia, filtros de 0-18 años
 - **Acción**: crea perfil independiente para menores de 12 años con horario 7am-9pm
 
-Para más detalle, consulta [/blog/dns-seguro-filtros-malware-mexico/](/blog/dns-seguro-filtros-malware-mexico.html).
+Para más detalle, consulta [DNS seguro y filtros de malware en México: guía 2026](/blog/dns-seguro-filtros-malware-mexico.html).
 
 
 Una red segura y bien configurada también ayuda con el control parental, pero si la velocidad no alcanza para toda la familia, conviene revisar si tu plan es el adecuado; en nuestra [comparativa por uso real](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) puedes comparar opciones.
@@ -324,7 +324,7 @@ WPA3, contrasenas, firmware y buenas practicas para proteger tu red.
 ### [Pilar de seguridad de red en casa](/blog/pilar-seguridad-red-hogar-mexico.html) {#pilar-seguridad-red-hogar-mexico}
 Mapa completo de guias para mantener tu red segura.
 
-### [Internet para estudiantes en Mexico](/internet-en-casa/internet-para-estudiantes-mexico.html) {#internet-para-estudiantes-mexico}
+### [Internet para estudiantes en Mexico](/blog/mejor-internet-estudiantes-mexico.html) {#internet-para-estudiantes-mexico}
 Recomendaciones para clases, tareas y presupuesto familiar.
 
 ### [Cuantos Mbps necesito](/blog/cuanta-velocidad-internet-necesitas-2026.html) {#cuanta-velocidad-internet-necesitas-2026}

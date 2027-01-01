@@ -25,7 +25,7 @@ keywords:
 - **Consumo referencia**: 1 hora Netflix HD = 3 GB, Zoom = 1.5 GB, TikTok = 0.7 GB
 - **Acción**: revisa consumo en la app de tu operador al final del ciclo
 
-Para más detalle, consulta [/blog/datos-moviles-que-son-cuanto-consumes-2026/](/blog/datos-moviles-que-son-cuanto-consumes-2026.html).
+Para más detalle, consulta [Datos móviles: qué son y cuánto consumes en México (2026)](/blog/datos-moviles-que-son-cuanto-consumes-2026.html).
 
 
 ## La idea clave

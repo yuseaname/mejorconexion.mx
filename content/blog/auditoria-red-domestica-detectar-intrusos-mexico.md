@@ -25,7 +25,7 @@ keywords:
 - **Riesgo típico**: 2-5 equipos desconocidos consumen entre 20 y 80 GB/mes sin que lo notes
 - **Acción**: usa apps como Fing (gratis) o revisa la tabla DHCP del router
 
-Para más detalle, consulta [/blog/control-parental-internet-hogar-mexico/](/blog/control-parental-internet-hogar-mexico.html).
+Para más detalle, consulta [Control parental en el router y dispositivos en Mexico](/blog/control-parental-internet-hogar-mexico.html).
 
 
 ## Qué es una auditoría de red doméstica

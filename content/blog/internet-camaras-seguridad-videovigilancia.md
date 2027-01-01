@@ -25,7 +25,7 @@ keywords:
 - **Consumo por cámara**: 5-15 GB/día grabando en HD 24/7
 - **Acción**: prefiere cámaras con almacenamiento microSD para no depender de la nube
 
-Para más detalle, consulta [/blog/internet-casa-inteligente-mexico-2026/](/blog/internet-casa-inteligente-mexico-2026.html).
+Para más detalle, consulta [Internet para casa inteligente en México: lo que necesitas (2026)](/blog/internet-casa-inteligente-mexico-2026.html).
 
 
 ## Preguntas Frecuentes

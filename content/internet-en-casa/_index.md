@@ -68,10 +68,10 @@ Pasos que sí funcionan antes de pagar un plan más caro.
 ### [Wi-Fi Mesh y cobertura total](/internet-en-casa/wifi-mesh-cobertura-total.html) {#wi-fi-mesh-y-cobertura-total style="margin:0 0 8px"}
 Malla Wi-Fi para eliminar zonas muertas en casa.
 
-### [Internet para estudiantes](/internet-en-casa/internet-para-estudiantes-mexico.html) {#internet-para-estudiantes style="margin:0 0 8px"}
+### [Internet para estudiantes](/blog/mejor-internet-estudiantes-mexico.html) {#internet-para-estudiantes style="margin:0 0 8px"}
 Clases en línea, tareas y presupuesto: qué conviene.
 
-### [Cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html) {#cómo-cambiar-de-proveedor style="margin:0 0 8px"}
+### [Cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) {#cómo-cambiar-de-proveedor style="margin:0 0 8px"}
 Pasos para cambiar sin quedarte sin servicio.
 
 ### [Red doméstica pro](/internet-en-casa/red-domestica-ethernet-qos-wifi-6.html) {#red-doméstica-pro style="margin:0 0 8px"}

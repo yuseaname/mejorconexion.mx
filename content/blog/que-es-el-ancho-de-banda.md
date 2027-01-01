@@ -126,7 +126,7 @@ Estas apps pueden consumir 20-50 Mbps en segundo plano sin que te des cuenta.
 
 ### 3. Uso intensivo en horas pico
 
-Entre 7 y 11 PM, tu proveedor reparte ancho de banda entre miles de usuarios. Si tienes cable coaxial, tu ancho de banda puede reducirse justo cuando más lo necesitas. Para más información, lee [por qué el internet es lento de noche](/blog/internet-lento-en-la-noche-2026.html).
+Entre 7 y 11 PM, tu proveedor reparte ancho de banda entre miles de usuarios. Si tienes cable coaxial, tu ancho de banda puede reducirse justo cuando más lo necesitas. Para más información, lee [por qué el internet es lento de noche](/blog/internet-lento-en-la-noche-solucion.html).
 
 ## Cómo saber si tu ancho de banda está saturado
 

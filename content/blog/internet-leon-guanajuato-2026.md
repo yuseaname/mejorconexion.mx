@@ -116,7 +116,7 @@ León tiene un clima semiárido con veranos calurosos y lluvias torrenciales en 
 4. **Agenda instalación**: la mayoría de proveedores instalan en 3-7 días hábiles.
 5. **Verifica la velocidad real**: tras la instalación, mide con speedtest.net. Si de forma consistente no llegas cerca de lo contratado (por ejemplo, menos del 80%), reporta.
 
-Para una guía detallada, lee [cómo contratar internet en México](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+Para una guía detallada, lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 ## Cobertura móvil en Guanajuato (datos oficiales CRT, 2T 2026)
 

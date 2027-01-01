@@ -199,7 +199,7 @@ Red de invitados IoT está en [red de invitados IoT segura en México](/blog/red
 
 1. **Cámara WiFi con contraseña default** (admin/admin) abierta al público vía puerto 80. El atacante la encuentra con un escaneo masivo en menos de una hora.
 2. **NAS Synology accesible por QuickConnect** pero sin 2FA. Llega ransomware que cifra todos los archivos.
-3. **Router del proveedor con interfaz de administración expuesta** porque alguien abrió el puerto 80 "para ver las cámaras". El atacante entra al router, cambia el DNS, te redirige a phishing. Las guías de [cambiar contraseña WiFi Telmex/Izzi/Totalplay](/blog/cambiar-contraseña-wifi-telmex-izzi-totalplay.html) y de [proteger tu red de casa contra hackers en México](/blog/proteger-red-casa-hackers-mexico.html) son obligatorias antes de seguir.
+3. **Router del proveedor con interfaz de administración expuesta** porque alguien abrió el puerto 80 "para ver las cámaras". El atacante entra al router, cambia el DNS, te redirige a phishing. Las guías de [cambiar contraseña WiFi Telmex/Izzi/Totalplay](/blog/cambiar-contrase%C3%B1a-wifi-telmex-izzi-totalplay.html) y de [proteger tu red de casa contra hackers en México](/blog/seguridad-wifi-casa-proteger-2026.html) son obligatorias antes de seguir.
 
 Es lo que pasa cuando se abre la puerta de la casa sin cambiar la chapa.
 

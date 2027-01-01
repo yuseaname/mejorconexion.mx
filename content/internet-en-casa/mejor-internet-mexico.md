@@ -104,7 +104,7 @@ Cable coaxial y fibra según la zona. Buenos combos de internet + TV. En cable, 
 
 Cable y fibra según la zona. Precios competitivos, pero la calidad varía mucho según la localidad.
 
-Para una comparación completa, lee [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) o [Izzi vs Totalplay vs Telmex vs Megacable](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+Para una comparación completa, lee [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) o [Izzi vs Totalplay vs Telmex vs Megacable](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 
 
 ## Cómo elegir según tu uso
@@ -143,7 +143,7 @@ Suma los dispositivos que se conectan a la vez. Una familia de 4-5 con streaming
 6. Checa qué equipo entregan.
 7. Mide tu consumo actual antes de elegir velocidad.
 
-Para una guía paso a paso de cambio, lee [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+Para una guía paso a paso de cambio, lee [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 ## Preguntas frecuentes
@@ -163,7 +163,7 @@ Solo si tu uso lo requiere. Si eres una persona que navega y ve YouTube, 50 Mbps
 
 ## Sigue aprendiendo
 
-- Para comparar los cuatro grandes, checa [Izzi vs Totalplay vs Telmex vs Megacable](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+- Para comparar los cuatro grandes, checa [Izzi vs Totalplay vs Telmex vs Megacable](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 - Para entender las tecnologías, lee [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
 - Si vives en zona rural, revisa [internet satelital y opciones rurales](/internet-en-casa/internet-satelital-rural-mexico.html).
 

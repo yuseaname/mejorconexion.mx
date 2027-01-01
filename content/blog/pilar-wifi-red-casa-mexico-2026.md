@@ -141,7 +141,7 @@ El router del operador es suficiente para hogares pequeños con pocos dispositiv
 | Mesh medio | TP-Link Deco X50 (2-pack) | $2,500–$3,500 | Wi-Fi 6 | Casa 100–150 m² |
 | Mesh premium | Eero Pro 6E / Netgear Orbi 6 | $5,000–$9,000 | Wi-Fi 6E | Casa grande premium |
 
-Para detalle por modelo, abre [mejores routers 2026](/blog/mejores-routers-2026-mexico-guia.html), [routers Wi-Fi 6](/blog/mejores-routers-wifi-6-mexico-2026.html) y [routers Wi-Fi 6E](/blog/mejores-routers-wifi-6e-m%C3%A9xico-2026.html).
+Para detalle por modelo, abre [mejores routers 2026](/blog/mejores-routers-2026-mexico-guia.html), [routers Wi-Fi 6](/blog/mejores-routers-wifi-6-mexico-2026.html) y [Guía completa: mejores routers WiFi 6E México 2026 2026](/blog/mejores-routers-wifi-6e-m%C3%A9xico-2026.html).
 
 ## Wi-Fi 5 vs Wi-Fi 6 vs Wi-Fi 6E vs Wi-Fi 7
 
@@ -250,7 +250,7 @@ Para gaming, el **ping y la estabilidad importan más que los Mbps**. Usa Ethern
 
 ### Trabajo remoto
 
-Para videollamadas pesadas y estabilidad, prioriza el tráfico del equipo de trabajo con QoS y, si es posible, Ethernet. Guías: [internet para trabajo remoto](/blog/internet-trabajo-remoto-2026.html) y [red estable para home office](/blog/red-estable-home-office-mexico.html).
+Para videollamadas pesadas y estabilidad, prioriza el tráfico del equipo de trabajo con QoS y, si es posible, Ethernet. Guías: [internet para trabajo remoto](/blog/mejor-internet-para-trabajo-remoto-en-mexico-2026.html) y [red estable para home office](/blog/red-estable-home-office-mexico.html).
 
 ## Dónde comprar routers y mesh en México
 
@@ -295,7 +295,7 @@ Las videollamadas (Zoom, Meet, Teams) son sensibles al **jitter y la pérdida de
 - Activa **QoS** para priorizar el tráfico de la app de video.
 - Sube de plan si tu **subida** es menor a 5 Mbps (causa que te vean pixelado).
 
-Para estabilidad total en home office, revisa [red estable para home office](/blog/red-estable-home-office-mexico.html) e [internet para trabajo remoto](/blog/internet-trabajo-remoto-2026.html).
+Para estabilidad total en home office, revisa [red estable para home office](/blog/red-estable-home-office-mexico.html) e [internet para trabajo remoto](/blog/mejor-internet-para-trabajo-remoto-en-mexico-2026.html).
 
 ## Cluster de Guías Relacionadas
 
@@ -310,7 +310,7 @@ Esta guía pilar es el centro del cluster de Wi-Fi y red. Profundiza en cada sub
 7. [Red de invitados e IoT segura](/blog/red-invitados-iot-segura-mexico.html) — segmentación.
 8. [Cómo elegir router para casa](/blog/como-elegir-router-wifi-casa-mexico.html) — decisión de compra.
 9. [Routers Wi-Fi 6 México](/blog/mejores-routers-wifi-6-mexico-2026.html) — modelos específicos.
-10. [Routers Wi-Fi 6E México](/blog/mejores-routers-wifi-6e-m%C3%A9xico-2026.html) — banda 6 GHz.
+10. [Guía completa: mejores routers WiFi 6E México 2026 2026](/blog/mejores-routers-wifi-6e-m%C3%A9xico-2026.html) — banda 6 GHz.
 11. [Router vs módem](/blog/router-vs-modem-diferencia.html) — conceptos básicos.
 12. [Router con módem integrado](/blog/router-modem-integrado-mexico.html) — equipos todo en uno.
 13. [Powerline: red por cable eléctrico](/blog/powerline-adaptador-red-electrica-mexico.html) — alternativa al mesh.

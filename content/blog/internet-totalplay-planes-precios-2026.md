@@ -154,7 +154,7 @@ Antes de firmar con Totalplay, verifica estos puntos:
 7. **Verifica qué incluye el bundle**: ¿Netflix? ¿Disney+? ¿TV? ¿Por cuánto tiempo?
 8. **Pregunta por la instalación**: ¿tiene costo? ¿en cuántos días?
 9. **Pide todo por escrito** (precio, plazo, servicios incluidos).
-10. Lee [cómo contratar internet paso a paso](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+10. Lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 
 ## Cómo quejarse de Totalplay si hay problemas

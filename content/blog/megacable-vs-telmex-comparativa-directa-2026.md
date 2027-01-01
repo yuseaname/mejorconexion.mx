@@ -142,7 +142,7 @@ Si tienes fibra de Megacable, sí. En cable coaxial, la latencia y el jitter pue
 
 - Para comparar todos los proveedores, checa [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html).
 - Para entender fibra vs cable, lee [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
-- Si vas a cambiar, revisa [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Si vas a cambiar, revisa [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)

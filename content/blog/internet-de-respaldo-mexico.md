@@ -53,7 +53,7 @@ Antes de gastar un peso, triage.
 
 *Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
-Si caes en la fila 2 o más, sigue leyendo. Si caes en la 1, mejor optimiza tu plan con [cómo ahorrar internet en México](/blog/como-ahorrar-internet-mexico.html).
+Si caes en la fila 2 o más, sigue leyendo. Si caes en la 1, mejor optimiza tu plan con [cómo ahorrar internet en México](/blog/internet-mas-barato-en-mexico.html).
 
 ## Opción 1: Tu Celular Como Respaldo (La Que Ya Tienes)
 
@@ -95,7 +95,7 @@ Aquí es donde la mayoría se equivoca. Compran un segundo plan de fibra de otro
 
 **Qué comprar:** plan **mínimo, sin contrato** y sin paquete de TV. Los planes sin contrato de Izzi, Totalplay y operadores regionales rondan $350–500 MXN/mes por 50–100 Mbps. Suficiente para una videollamada y correo; no esperes streaming 4K.
 
-Las guías de [internet sin contrato México 2026](/blog/internet-sin-contrato-mexico-2026.html) y [internet barato México 2026](/blog/internet-barato-mexico-2026.html) aterrizan los planes disponibles.
+Las guías de [internet sin contrato México 2026](/blog/internet-sin-contrato-mexico-2026.html) y [internet barato México 2026](/blog/internet-mas-barato-en-mexico.html) aterrizan los planes disponibles.
 
 **Cómo tener ambos activos sin pagar de más:** el segundo proveedor lo pagas barato, lo tienes encendido todo el tiempo, pero tu red usa el principal para tráfico normal. El segundo sólo entra cuando el primero cae. Eso es failover automático y lo cubrimos en la siguiente sección.
 

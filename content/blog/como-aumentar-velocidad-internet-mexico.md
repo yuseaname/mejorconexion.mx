@@ -25,7 +25,7 @@ keywords:
 - **Truco #1 con impacto medible**: cable Ethernet = la mejora más fiable de velocidad estable
 - **Acción**: reinicia el router cada 30 días y borra dispositivos que no uses
 
-Para más detalle, consulta [/blog/como-mejorar-wifi-en-casa-guia-2026/](/blog/como-mejorar-wifi-en-casa-guia-2026.html).
+Para más detalle, consulta [Cómo Mejorar la Señal Wi-Fi en Casa: Guía Completa 2026](/blog/como-mejorar-wifi-en-casa-guia-2026.html).
 
 
 ## Preguntas Frecuentes

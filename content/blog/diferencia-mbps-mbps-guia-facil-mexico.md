@@ -1,5 +1,6 @@
 ---
 title: "Diferencia entre Mbps y MB: explicación fácil (México, 2026)"
+aliases: ["/guias/diferencia-mbps-vs-mb.html"]
 slug: "diferencia-mbps-mbps-guia-facil-mexico"
 date: 2026-08-10
 author: "Edgar Rangel"

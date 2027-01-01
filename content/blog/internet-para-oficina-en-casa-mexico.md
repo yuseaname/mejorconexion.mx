@@ -26,7 +26,7 @@ image: "/images/internet-oficina-en-casa-mexico.webp"
 - **Equipos múltiples + smart office:** 500+ Mbps fibra simétrica
 - **Regla de oro:** la velocidad de subida importa tanto como la de bajada
 
-Para más contexto, lee [internet para trabajo remoto](/blog/internet-trabajo-remoto-2026.html).
+Para más contexto, lee [internet para trabajo remoto](/blog/mejor-internet-para-trabajo-remoto-en-mexico-2026.html).
 
 ## Qué velocidad necesitas según tu tipo de trabajo
 

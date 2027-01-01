@@ -22,7 +22,7 @@ image: "/images/topic-router-wifi.webp"
 - **Inversión**: $0 a $1,500 MXN para Mesh si la casa pasa 80 m² o tiene muros gruesos
 - **Acción**: cambia el SSID a `TuRed_5G` para separar bandas y conecta ahí tus equipos
 
-Para más detalle, consulta [/blog/como-configurar-router-mexico-2026/](/blog/como-configurar-router-mexico-2026.html).
+Para más detalle, consulta [Cómo configurar tu router paso a paso (México, 2026)](/blog/como-configurar-router-mexico-2026.html).
 
 Tienes internet de 500 Mbps pero en tu cuarto solo llegan 50 Mbps. O peor: la señal desaparece cuando te alejas del router. Este es uno de los problemas más comunes en hogares mexicanos y la solución no siempre es contratar un plan más caro.
 

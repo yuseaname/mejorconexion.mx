@@ -1,6 +1,7 @@
 ---
 title: "Cómo elegir router Wi-Fi para tu casa (México, 2026)"
 description: "Cómo elegir un router Wi-Fi 6 para tu casa en México: doble banda, puertos Gigabit y modelos TP-Link y ASUS de $1,200 a $2,200 MXN que rinden con fibra."
+aliases: ["/blog/cuantos-dispositivos-conectar-router-mexico.html"]
 slug: "como-elegir-router-wifi-mexico"
 date: 2026-01-01
 author: "Edgar Rangel"
@@ -29,6 +30,10 @@ Elige un router Wi-Fi con **WiFi 6** (AX), doble banda simultánea y al menos **
 
 Para más detalle, consulta [cómo [mejorar tu Wi-Fi](/blog/como-mejorar-wifi-en-casa-guia-2026.html) en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html).
 
+
+## ¿Cuántos dispositivos aguanta un router?
+
+No hay un número fijo: depende del router, de cuántos dispositivos transmiten a la vez (no solo de cuántos están conectados) y del uso ---pesan mucho más las videollamadas y el streaming en 4K que una bombilla inteligente---. Las señales de que tu router va corto son claras: todo se pone lento cuando llegan más dispositivos, algunos equipos se desconectan solos, tienes que reiniciar seguido y las videollamadas se cortan. Un router básico incluido por el proveedor suele ir justo en casas con muchas pantallas; un router Wi-Fi 6 propio, o un sistema mesh en casas grandes, reparte mejor la carga. Antes de subir el plan de velocidad, prueba por cable Ethernet: si por cable va bien, el cuello de botella es el Wi-Fi, no la velocidad contratada ([conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/)).
 
 ## Preguntas Frecuentes
 
@@ -158,4 +163,9 @@ No. El router mejora la distribución del Wi-Fi dentro de tu casa. La velocidad 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -25,7 +25,7 @@ keywords:
 - **Requisito**: evidencia —varias pruebas de velocidad por cable, en distintos horarios y con fecha— que muestren que recibes bastante menos de lo contratado
 - **Acción**: guarda screenshots con fecha y número de ticket
 
-Para más detalle, consulta [/blog/cancelar-servicio-internet-mexico/](/blog/cancelar-servicio-internet-mexico.html).
+Para más detalle, consulta [Guía Definitiva para Cancelar Servicio de Internet en México: Evita Complicaciones y Cargos Innecesarios](/blog/cancelar-servicio-internet-mexico.html).
 
 
 ## Preguntas Frecuentes

@@ -161,7 +161,7 @@ Sí, si tienes datos (velocidad real vs contratada, horario del problema). Sin d
 
 ### ¿Puedo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) si tengo contrato?
 
-Sí, pero revisa las condiciones de cancelación. Algunos cobran penalización. Lee [cómo cambiar de proveedor de internet en México](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+Sí, pero revisa las condiciones de cancelación. Algunos cobran penalización. Lee [cómo cambiar de proveedor de internet en México](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 ## Sigue aprendiendo

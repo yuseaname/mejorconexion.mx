@@ -117,7 +117,7 @@ Número único que identifica tu conexión en internet. Las IPs fijas son import
 Televisión por internet. Usada por Totalplay y Telmex para ofrecer TV sin antena.
 
 ### Izzi
-Proveedor de internet por cable coaxial, subsidiaria de Grupo Televisa. Ver [Izzi todo lo que necesitas saber](/blog/izzi-todo-lo-que-necesitas-saber.html).
+Proveedor de internet por cable coaxial, subsidiaria de Grupo Televisa. Ver [Izzi todo lo que necesitas saber](/blog/internet-izzi-planes-precios-opiniones-2026.html).
 
 ## J
 
@@ -171,7 +171,7 @@ Cuando datos se pierden en tránsito entre tu dispositivo y el servidor. Causa l
 Igual que latencia. Tiempo de ida y vuelta de un dato. Menor ping = mejor para gaming. Ver [qué es el ping](/blog/que-es-el-ping.html).
 
 ### Portabilidad numérica
-Proceso de cambiar de compañía telefónica sin perder tu número. Derecho regulado por el IFT. Ver [portabilidad numérica](/blog/portabilidad-numeraria-mexico-2026.html).
+Proceso de cambiar de compañía telefónica sin perder tu número. Derecho regulado por el IFT. Ver [portabilidad numérica](/blog/cambiar-proveedor-internet-sin-perder-n%C3%BAmero.html).
 
 ### PROFECO
 Procuraduría Federal del Consumidor. Órgano que protege los derechos de los consumidores mexicanos. Puedes quejarte de tu proveedor de internet ante PROFECO. Ver [cómo quejarse en PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html).
@@ -204,7 +204,7 @@ Servicio de internet satelital de SpaceX. Ofrece 100-300 Mbps con antena. Ver [S
 Tarjeta que identifica tu línea telefónica. La eSIM es la versión digital. Ver [qué es una eSIM](/blog/que-es-una-esim.html).
 
 ### Symmetric (simétrico)
-Conexión con la misma velocidad de subida y bajada. Característica de la fibra óptica de Totalplay. Ver [internet simétrico](/blog/que-es-internet-sim%C3%A9trico.html).
+Conexión con la misma velocidad de subida y bajada. Característica de la fibra óptica de Totalplay. Ver [¿Qué es internet simétrico? La guía definitiva para mejorar tu conexión en casa](/blog/que-es-internet-sim%C3%A9trico.html).
 
 ## T
 
@@ -234,7 +234,7 @@ Conexión inalámbrica a internet. Estándares actuales: WiFi 5, WiFi 6, WiFi 6E
 Estándar de WiFi que ofrece hasta 40% más rendimiento con múltiples dispositivos. Recomendado para 10+ dispositivos conectados.
 
 ### WiFi 6E
-WiFi 6 con banda adicional de 6 GHz. Menos interferencia y más velocidad. Ver [mejores routers WiFi 6E](/blog/mejores-routers-wifi-6e-m%C3%A9xico-2026.html).
+WiFi 6 con banda adicional de 6 GHz. Menos interferencia y más velocidad. Ver [Guía completa: mejores routers WiFi 6E México 2026 2026](/blog/mejores-routers-wifi-6e-m%C3%A9xico-2026.html).
 
 ### WiFi 7 (802.11be)
 Próximo estándar de WiFi. Aún no disponible comercialmente en México (2026). Ver [WiFi 7 en México](/blog/wifi-7-mexico-disponibilidad-2026.html).

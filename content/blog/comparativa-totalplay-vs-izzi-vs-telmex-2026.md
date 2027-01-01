@@ -1,5 +1,6 @@
 ---
 title: "Totalplay vs Izzi vs Telmex: comparativa real 2026 (con datos)"
+aliases: ["/blog/izzi-vs-totalplay-telmex-megacable-2026.html", "/blog/izzi-vs-totalplay-telmex-megacable-comparativa-2026.html", "/blog/izzi-vs-totalplay-2026.html", "/blog/izzi-vs-totalplay-vs-telmex-2026.html", "/internet-en-casa/izzi-vs-totalplay-2026-comparativa.html"]
 slug: "comparativa-totalplay-vs-izzi-vs-telmex-2026"
 date: 2026-08-10
 author: "Edgar Rangel"
@@ -122,7 +123,7 @@ Si tu prioridad es el precio más bajo posible:
 | CFE Telecom | Social | $0-$199 | 10-50 Mbps |
 | Izzi | 100 Mbps | $349 | 100 Mbps |
 
-Lee [internet barato](/blog/internet-barato-mexico-2026.html) para más opciones económicas.
+Lee [internet barato](/blog/internet-mas-barato-en-mexico.html) para más opciones económicas.
 
 
 ## Comparativa de planes equivalentes (2026)

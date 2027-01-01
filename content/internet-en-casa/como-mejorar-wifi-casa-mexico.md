@@ -175,7 +175,7 @@ Antes de pagar por más megas o [cambiar de proveedor](/blog/cambiar-de-proveedo
 
 - Si quieres optimizar a fondo, checa [cómo ajustar tu router para mejorar la velocidad](/blog/ajustes-router-mejorar-velocidad-internet.html).
 - Para saber si el problema es tu conexión, lee [cómo medir la velocidad real de tu internet](/guias/como-medir-velocidad-real-internet.html).
-- Si decides cambiar de proveedor, revisa [cómo cambiar de proveedor de internet en México](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Si decides cambiar de proveedor, revisa [cómo cambiar de proveedor de internet en México](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)

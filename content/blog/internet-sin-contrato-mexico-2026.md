@@ -25,7 +25,7 @@ keywords:
 - **Top sin contrato**: Izzi 100 Mbps $399 mes a mes, Totalplay 50 Mbps $349
 - **Acción**: confirma cobertura primero, luego pide modalidad sin contrato al llamar
 
-Para más detalle, consulta [/blog/internet-barato-mexico-2026/](/blog/internet-barato-mexico-2026.html).
+Para más detalle, consulta [Internet Más Barato en México: Guía 2026](/blog/internet-mas-barato-en-mexico.html).
 
 [Inicio](/) / [Blog](/blog/)
 

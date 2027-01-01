@@ -26,7 +26,7 @@ aliases: ["/blog/internet-para-dispositivos-iot-casa-inteligente.html"]
 - **Consumo datos**: ~50-200 GB/mes en automatización doméstica estándar
 - **Acción**: separa red IoT de la principal y usa VLAN si tu router lo permite
 
-Para más detalle, consulta [/blog/internet-para-casas-inteligentes-en-m%C3%A9xico/](/blog/internet-para-casas-inteligentes-en-m%C3%A9xico.html).
+Para más detalle, consulta [Guía completa: internet para casas inteligentes en México 2026](/blog/internet-para-casas-inteligentes-en-m%C3%A9xico.html).
 
 
 ## Preguntas Frecuentes

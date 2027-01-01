@@ -171,7 +171,7 @@ Para comparar con otros proveedores, lee [Telmex vs Izzi vs Totalplay](/planes-i
 9. Verifica qué equipo entregan (modelo de módem/router).
 10. **Prueba la velocidad antes de firmar el acta de instalación.**
 
-Para la guía completa de contratación, lee [cómo contratar internet paso a paso](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+Para la guía completa de contratación, lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 
 ## Cómo quejarse de Telmex si hay problemas

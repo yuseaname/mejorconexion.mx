@@ -64,7 +64,7 @@ Blog
 
 Para clases en línea lo que manda es la estabilidad: videollamadas sin cortes, audio claro y subida constante. Aquí va qué revisar (plan + Wi‑Fi) para México en 2026.
 
-[Internet para estudiantes](/internet-en-casa/internet-para-estudiantes-mexico.html) [Medir tu velocidad real](/guias/como-medir-velocidad-real-internet.html)
+[Internet para estudiantes](/blog/mejor-internet-estudiantes-mexico.html) [Medir tu velocidad real](/guias/como-medir-velocidad-real-internet.html)
 
 ## Tabla de contenidos
 
@@ -145,7 +145,7 @@ Si hay zonas muertas o muchas paredes, sí. Guía: [Wi‑Fi mesh y cobertura tot
 
 ## Lecturas relacionadas
 
-### [Internet para estudiantes](/internet-en-casa/internet-para-estudiantes-mexico.html) {#internet-para-estudiantes-mexico}
+### [Internet para estudiantes](/blog/mejor-internet-estudiantes-mexico.html) {#internet-para-estudiantes-mexico}
 Opciones y criterios con presupuesto en mente.
 
 ### [Cómo [medir tu velocidad](/guias/como-medir-velocidad-real-internet.html) real](/guias/como-medir-velocidad-real-internet.html)

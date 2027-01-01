@@ -164,7 +164,7 @@ Guía relacionada: [internet sin contrato en México](/internet-en-casa/internet
 
 Para tareas y videollamadas, lo clave es una subida decente y estabilidad. No necesitas un plan enorme si el uso es moderado.
 
-Guía útil: [internet para estudiantes](/internet-en-casa/internet-para-estudiantes-mexico.html).
+Guía útil: [internet para estudiantes](/blog/mejor-internet-estudiantes-mexico.html).
 
 ### Home office básico
 

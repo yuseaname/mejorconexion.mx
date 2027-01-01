@@ -25,7 +25,7 @@ keywords:
 - **Mejor plan Telcel Hogar**: 100 GB a $599/mes con router Huawei 4G incluido
 - **Acción**: chequea cobertura 5G en tu CP en https://www.telcel.com antes de contratar
 
-Para más detalle, consulta [/blog/internet-residencial-vs-datos-m%C3%B3viles/](/blog/internet-residencial-vs-datos-m%C3%B3viles.html).
+Para más detalle, consulta [Internet Residencial vs. Datos Móviles: Guía Completa para Elegir la Mejor Conectividad en tu Hogar](/blog/internet-residencial-vs-datos-m%C3%B3viles.html).
 
 
 ## Preguntas Frecuentes
@@ -113,7 +113,7 @@ Para comparar todas las opciones, lee [mejor internet en México](/internet-en-c
 3. **Revisa si hay límite de datos.**
 4. **Pregunta por el plazo forzoso.**
 5. **Mide la velocidad** después de instalar para confirmar que cumple.
-6. Lee [cómo contratar internet paso a paso](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+6. Lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 
 ## Preguntas frecuentes

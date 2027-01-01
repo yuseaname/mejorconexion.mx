@@ -26,7 +26,7 @@ keywords:
 - **Izzi**: cobertura concentrada en las ciudades grandes; planes desde alrededor de $449/mes (precio de lista, verifica el vigente)
 - **Acción**: compara ambas redes en tu código postal antes de firmar 12 meses
 
-Para más detalle, consulta [/blog/izzi-vs-totalplay-telmex-megacable-2026/](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+Para más detalle, consulta [Totalplay vs Izzi vs Telmex: comparativa real 2026 (con datos)](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 
 [Inicio](/) / [Blog](/blog/)
 

@@ -25,7 +25,7 @@ keywords:
 - **Dispositivos típicos**: Roku Express $899, Fire TV Stick 4K $1,099 en México
 - **Acción**: conecta Roku/Fire por ethernet (con adaptador) para evitar lag en 4K
 
-Para más detalle, consulta [/blog/internet-para-netflix-mexico-2026/](/blog/internet-para-netflix-mexico-2026.html).
+Para más detalle, consulta [Internet para Netflix en México: qué velocidad necesitas (2026)](/blog/internet-para-netflix-mexico-2026.html).
 
 
 ## Preguntas Frecuentes

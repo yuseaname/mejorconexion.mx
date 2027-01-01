@@ -25,7 +25,7 @@ keywords:
 - **Telmex Infinitum: la app "Mi Telmex" permite cambiar la contraseña desde el celular sin entrar al panel.**
 - **Izzi y Totalplay también tienen apps para gestionar el WiFi.**
 
-Relacionado: [cómo proteger tu red de hackers](/blog/proteger-red-casa-hackers-mexico.html) y [router lento](/blog/router-lento-reiniciar-mexico.html).
+Relacionado: [cómo proteger tu red de hackers](/blog/seguridad-wifi-casa-proteger-2026.html) y [router lento](/blog/router-lento-reiniciar-mexico.html).
 
 ## Cómo cambiar la contraseña WiFi en Telmex Infinitum
 
@@ -230,7 +230,7 @@ Aprovecha para cambiar también el **nombre de la red WiFi**:
 - [ ] Cambié la contraseña WiFi (16+ caracteres)
 - [ ] Cambié el nombre de la red (sin info personal)
 - [ ] Cambié la contraseña del panel admin del router
-- [ ] Desactivé WPS (lee [cómo proteger tu red](/blog/proteger-red-casa-hackers-mexico.html))
+- [ ] Desactivé WPS (lee [cómo proteger tu red](/blog/seguridad-wifi-casa-proteger-2026.html))
 - [ ] Cifrado en WPA2-AES o WPA3
 - [ ] Anoté las contraseñas en un lugar seguro
 - [ ] Reconecté todos mis dispositivos

@@ -44,7 +44,7 @@ Imagina que el nodo es una tubería de agua que alimenta a 50-200 casas. Si solo
 
 **Por qué el coaxial satura más**: El cable coaxial comparte ancho de banda entre muchos más hogares por nodo. Además, la tecnología DOCSIS tiene límites de capacidad que se reparten entre todos los usuarios del nodo. La fibra GPON, en cambio, reparte entre menos usuarios y tiene más capacidad.
 
-Lee más sobre [por qué tu internet es lento en la noche](/blog/internet-lento-noche-mexico-2026.html).
+Lee más sobre [por qué tu internet es lento en la noche](/blog/internet-lento-en-la-noche-solucion.html).
 
 ### El patrón de saturación por hora
 

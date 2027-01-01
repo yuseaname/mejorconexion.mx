@@ -117,7 +117,7 @@ Megacable suele ser más barato en precio mensual. Pero el precio no cuenta toda
 - Tu presupuesto es ajustado y el cable te basta.
 - Quieres TV por cable incluida en el paquete.
 
-Para comparar más proveedores, checa [Izzi vs Totalplay vs Telmex vs Megacable](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+Para comparar más proveedores, checa [Izzi vs Totalplay vs Telmex vs Megacable](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 
 
 <!-- ADSENSE_BREAK -->
@@ -150,7 +150,7 @@ En algunos paquetes, sí. Pero su enfoque principal es internet. Si quieres TV p
 
 ### ¿Puedo cambiar de Megacable a Totalplay?
 
-Sí, si Totalplay llega a tu calle. Lee [cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) sin sufrir](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+Sí, si Totalplay llega a tu calle. Lee [cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) sin sufrir](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 ### ¿Cuál tiene mejor atención al cliente?
 
@@ -159,9 +159,9 @@ Varía por zona. Ninguno tiene reputación excelente en soporte. Lo importante e
 
 ## Sigue aprendiendo
 
-- Para comparar los cuatro grandes, checa [Izzi vs Totalplay vs Telmex vs Megacable](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+- Para comparar los cuatro grandes, checa [Izzi vs Totalplay vs Telmex vs Megacable](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 - Para entender tecnologías, lee [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
-- Si vas a cambiar, revisa [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Si vas a cambiar, revisa [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Totalplay](https://www.totalplay.com.mx), [Megacable](https://megacable.com.mx)

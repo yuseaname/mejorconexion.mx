@@ -159,7 +159,7 @@ El proceso de contratación es similar en todos los operadores, pero los detalle
 6. **Al recibir el servicio, mide la velocidad** con [cómo medir la velocidad real](/guias/como-medir-velocidad-real-internet.html). Si de forma consistente llega bastante menos de lo contratado (por ejemplo, menos del 80 %), levanta un reporte.
 7. **Guarda el contrato y el número de cliente.**
 
-Para el flujo completo con trampas a evitar, lee [cómo contratar internet en México](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html). Si quieres opciones sin permanencia, revisa [internet sin contrato](/blog/internet-sin-contrato-mexico-2026.html).
+Para el flujo completo con trampas a evitar, lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html). Si quieres opciones sin permanencia, revisa [internet sin contrato](/blog/internet-sin-contrato-mexico-2026.html).
 
 ## Instalación: qué esperar y cómo prepararte
 
@@ -195,7 +195,7 @@ La causa más frecuente: Wi-Fi débil, router viejo o saturación del proveedor.
 
 ### "El internet va lento en la noche"
 
-Saturación del nodo en horas pico (19:00–23:00), común en coaxial. Soluciones: plan superior, fibra o reporte formal. Guías: [internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html) y [solución a lentitud nocturna](/blog/internet-lento-en-la-noche-solucion.html).
+Saturación del nodo en horas pico (19:00–23:00), común en coaxial. Soluciones: plan superior, fibra o reporte formal. Guías: [internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html) y [solución a lentitud nocturna](/blog/internet-lento-en-la-noche-solucion.html).
 
 ### "El módem parpadea en rojo"
 
@@ -237,9 +237,9 @@ El proceso de portabilidad de internet es más simple de lo que parece y no tien
 
 El internet ideal cambia según el perfil del hogar. Hemos creado guías específicas:
 
-- **Familias grandes:** [mejor internet para familias grandes](/blog/mejor-internet-para-familias-grandes-en-m%C3%A9xico-2026.html).
+- **Familias grandes:** [Guía completa: mejor internet para familias grandes en México 2026 2026](/blog/mejor-internet-para-familias-grandes-en-m%C3%A9xico-2026.html).
 - **Estudiantes:** [internet para clases en línea](/blog/mejor-internet-clases-en-linea-mexico.html).
-- **Trabajo remoto:** [internet para trabajo remoto](/blog/internet-trabajo-remoto-2026.html) y [red estable para home office](/blog/red-estable-home-office-mexico.html).
+- **Trabajo remoto:** [internet para trabajo remoto](/blog/mejor-internet-para-trabajo-remoto-en-mexico-2026.html) y [red estable para home office](/blog/red-estable-home-office-mexico.html).
 - **Gaming:** [mejor internet para gamers](/blog/mejor-internet-para-gamers-mexico-2026.html).
 - **Netflix y streaming:** [internet para Netflix](/blog/internet-para-netflix-mexico-2026.html) y [streaming sin cortes](/blog/streaming-sin-cortes-mexico.html).
 - **Casas inteligentes:** [internet para casa inteligente](/blog/internet-casa-inteligente-mexico-2026.html).
@@ -251,7 +251,7 @@ Esta guía pilar es el centro de un cluster. Estos son los artículos que profun
 
 1. [Cuál es el mejor internet en México 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html) — ranking general.
 2. [Cuánto cuesta el internet en México 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html) — precios y extras.
-3. [Internet barato en México 2026](/blog/internet-barato-mexico-2026.html) — opciones económicas.
+3. [Internet barato en México 2026](/blog/internet-mas-barato-en-mexico.html) — opciones económicas.
 4. [Cómo configurar tu router en México](/blog/como-configurar-router-mexico-2026.html) — setup paso a paso.
 5. [Cómo mejorar el Wi-Fi en casa](/blog/como-mejorar-wifi-en-casa-guia-2026.html) — cobertura y señal.
 6. [Seguridad Wi-Fi en casa](/blog/seguridad-wifi-casa-mexico.html) — protección de red.
@@ -263,7 +263,7 @@ Esta guía pilar es el centro de un cluster. Estos son los artículos que profun
 12. [Planes de Izzi 2026](/blog/internet-izzi-planes-precios-opiniones-2026.html) — detalle del operador.
 13. [Starlink México: precio y cobertura](/blog/starlink-mexico-precio-cobertura-2026.html) — opción satelital.
 14. [Fibra óptica vs cable](/blog/fibra-optica-vs-cable-mexico.html) — tecnologías.
-15. [Cómo contratar internet en México](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html) — proceso completo.
+15. [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html) — proceso completo.
 16. [Cómo leer tu recibo de internet](/blog/como-leer-recibo-internet-mexico.html) — transparencia de cobros.
 17. [Cómo quejarse con PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html) — defensa del consumidor.
 18. [Internet para Netflix y streaming](/blog/internet-para-netflix-mexico-2026.html) — entretenimiento.

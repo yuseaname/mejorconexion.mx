@@ -64,7 +64,7 @@ La saturación del nodo ocurre cuando muchos usuarios del mismo nodo de Telmex s
 | 8-11 PM | 20-50 Mbps | Saturado |
 | 12-6 AM | 80-95 Mbps | Libre |
 
-Lee [internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html) para soluciones específicas.
+Lee [internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html) para soluciones específicas.
 
 ### ¿Es el WiFi o la conexión del proveedor?
 

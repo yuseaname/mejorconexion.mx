@@ -201,7 +201,7 @@ El módem/router puede tener costo mensual adicional ($50-$100 MXN) que no apare
 
 La velocidad publicitada como "hasta 50 Mbps" puede ser de 20-30 Mbps en la realidad, especialmente en horario pico. Exige saber la velocidad garantizada o mínima.
 
-Para evitar estas trampas, lee [cómo contratar internet paso a paso](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+Para evitar estas trampas, lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 
 ## ¿Vale la pena el internet barato?

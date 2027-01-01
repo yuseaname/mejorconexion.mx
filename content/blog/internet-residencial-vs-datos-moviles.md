@@ -26,7 +26,7 @@ keywords:
 - **Internet casa**: $0.5-1.5 MXN por GB vs. móvil $10-15 por GB
 - **Acción**: contrato plan mixto: residencial principal + móvil 10 GB de soporte
 
-Para más detalle, consulta [/blog/datos-moviles-que-son-cuanto-consumes-2026/](/blog/datos-moviles-que-son-cuanto-consumes-2026.html).
+Para más detalle, consulta [Datos móviles: qué son y cuánto consumes en México (2026)](/blog/datos-moviles-que-son-cuanto-consumes-2026.html).
 
 En la era de la hiperconectividad, la duda de si utilizar **internet residencial vs datos móviles** se ha vuelto una preocupación constante para las familias mexicanas. Ya sea que estés intentando terminar una junta de trabajo por Zoom, viendo tu serie favorita en Netflix o simplemente navegando en redes sociales mientras esperas que termine la cena, la calidad de tu conexión determina tu nivel de frustración o satisfacción.
 

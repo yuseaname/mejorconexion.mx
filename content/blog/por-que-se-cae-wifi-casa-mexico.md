@@ -86,7 +86,7 @@ A veces el problema no es tu WiFi sino la conexión del proveedor. Si el módem 
 
 **Cómo diagnosticarlo:** revisa las luces del módem. Si hay luces rojas o de "upstream" parpadeando, el proveedor tiene un problema. También: si por cable Ethernet tampoco hay internet, no es tu WiFi.
 
-**Solución:** llama a soporte. Si pasa con frecuencia, considera cambiar de proveedor. Lee [cómo cambiar de proveedor sin sufrir](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+**Solución:** llama a soporte. Si pasa con frecuencia, considera cambiar de proveedor. Lee [cómo cambiar de proveedor sin sufrir](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 ## Causa 4: El router está mal ubicado
@@ -124,7 +124,7 @@ Para el diagnóstico completo, lee [qué hacer si tu internet está lento](/guia
 
 ### ¿Por qué mi WiFi se cae solo en la noche?
 
-Lo más probable es interferencia de vecinos (más routers activos) o congestión del proveedor en horario pico. Lee [por qué mi internet es lento en la noche](/blog/internet-lento-noche-mexico-2026.html).
+Lo más probable es interferencia de vecinos (más routers activos) o congestión del proveedor en horario pico. Lee [por qué mi internet es lento en la noche](/blog/internet-lento-en-la-noche-solucion.html).
 
 ### ¿Reiniciar el router arregla el problema?
 
@@ -143,7 +143,7 @@ Depende de tu casa. Para una zona muerta puntual, repetidor. Para cobertura tota
 
 - Para arreglar tu WiFi paso a paso, checa [cómo mejorar el Wi-Fi en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html).
 - Para optimizar tu router, lee [cómo ajustar tu router](/blog/ajustes-router-mejorar-velocidad-internet.html).
-- Si el problema es tu proveedor, revisa [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Si el problema es tu proveedor, revisa [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)

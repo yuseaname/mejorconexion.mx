@@ -123,14 +123,14 @@ Consulta el sitio de cada proveedor con tu código postal o llama. La disponibil
 
 ### ¿Puedo cambiar de compañía sin penalización?
 
-Depende de tu contrato. Si no hay plazo forzoso vigente, puedes cancelar sin costo. Lee [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+Depende de tu contrato. Si no hay plazo forzoso vigente, puedes cancelar sin costo. Lee [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 ## Sigue aprendiendo
 
 - Para comparar los grandes, checa [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html).
 - Para opciones económicas, lee [internet barato en México](/internet-en-casa/internet-barato-mexico.html).
-- Si vas a cambiar, revisa [cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) sin sufrir](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Si vas a cambiar, revisa [cómo [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) sin sufrir](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 ## Veredicto: cómo elegir compañía de internet sin equivocarte
@@ -142,7 +142,7 @@ La mejor compañía de internet para ti es la que instala la mejor tecnología d
 3. Revisa precio total y condiciones.
 4. Mide después de instalar.
 
-Si tu proveedor actual no cumple, lee [cómo cambiar de proveedor sin sufrir](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+Si tu proveedor actual no cumple, lee [cómo cambiar de proveedor sin sufrir](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)

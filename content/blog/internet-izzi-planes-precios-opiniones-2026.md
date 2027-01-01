@@ -1,5 +1,6 @@
 ---
 title: "Internet Izzi en México: planes, precios y opiniones (2026)"
+aliases: ["/blog/izzi-todo-lo-que-necesitas-saber.html"]
 slug: "internet-izzi-planes-precios-opiniones-2026"
 date: 2026-08-09
 author: "Edgar Rangel"
@@ -37,7 +38,7 @@ En algunas zonas sí, especialmente en CDMX, Monterrey, Guadalajara y ciudades m
 {{< /faq >}}
 
 {{< faq "¿Izzi o Totalplay es mejor?" >}}
-Depende de la zona. Donde Totalplay tiene fibra directa, suele ser más estable y con mejor velocidad de subida. Donde Izzi tiene fibra, la diferencia se reduce. Compara en nuestra guía de [Izzi vs Totalplay](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+Depende de la zona. Donde Totalplay tiene fibra directa, suele ser más estable y con mejor velocidad de subida. Donde Izzi tiene fibra, la diferencia se reduce. Compara en nuestra guía de [Izzi vs Totalplay](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 {{< /faq >}}
 
 {{< faq "¿Los precios promocionales de Izzi duran para siempre?" >}}
@@ -169,7 +170,7 @@ Antes de firmar con Izzi, verifica estos puntos para evitar sorpresas:
 7. **Pregunta por la instalación**: ¿tiene costo? ¿en cuántos días?
 8. **Verifica qué incluye el bundle**: ¿Netflix? ¿HBO Max? ¿Teléfono? ¿Por cuánto tiempo?
 9. **Pide todo por escrito** (precio, plazo, servicios incluidos).
-10. Lee [cómo contratar internet paso a paso](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+10. Lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 
 ## Cómo quejarse de Izzi si hay problemas
@@ -197,7 +198,7 @@ En algunas zonas sí, especialmente en CDMX, Monterrey, Guadalajara y ciudades m
 
 ### ¿Izzi o Totalplay es mejor?
 
-Depende de la zona. Donde Totalplay tiene fibra directa, suele ser más estable y con mejor velocidad de subida. Donde Izzi tiene fibra, la diferencia se reduce. Compara en [Izzi vs Totalplay](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+Depende de la zona. Donde Totalplay tiene fibra directa, suele ser más estable y con mejor velocidad de subida. Donde Izzi tiene fibra, la diferencia se reduce. Compara en [Izzi vs Totalplay](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 
 ### ¿Puedo usar mi propio router con Izzi?
 
@@ -218,7 +219,7 @@ Depende del contrato. Si hay plazo forzoso (12-24 meses), cancelar antes genera 
 
 ## Sigue aprendiendo
 
-- Para comparar con Totalplay, checa [Izzi vs Totalplay](/blog/izzi-vs-totalplay-telmex-megacable-2026.html).
+- Para comparar con Totalplay, checa [Izzi vs Totalplay](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html).
 - Para ver todos los proveedores, lee [compañías de internet en México](/internet-en-casa/companias-internet-mexico.html).
 - Para entender tecnologías, revisa [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
 - Para entender tu recibo, lee [cómo leer tu recibo de internet](/blog/como-leer-recibo-internet-mexico.html).

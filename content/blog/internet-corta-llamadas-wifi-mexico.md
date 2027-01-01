@@ -124,7 +124,7 @@ La mayoría de planes de internet en México son **asimétricos**: tienen mucha 
 
 - **Pausa backups automáticos** (iCloud, Google Photos) durante videollamadas
 - **Activa QoS** para reservar al menos 3 Mbps de subida para voz
-- **Cambia a un plan con más subida** o un plan simétrico. Lee [qué es internet simétrico](/blog/que-es-internet-sim%C3%A9trico.html)
+- **Cambia a un plan con más subida** o un plan simétrico. Lee [¿Qué es internet simétrico? La guía definitiva para mejorar tu conexión en casa](/blog/que-es-internet-sim%C3%A9trico.html)
 
 ## Causa 6: Configuración NAT o firewall agresiva
 

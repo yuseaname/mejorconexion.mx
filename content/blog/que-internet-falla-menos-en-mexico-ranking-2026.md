@@ -51,7 +51,7 @@ Este checklist vale más que cualquier ranking nacional:
 2.  **Pregunta en tu edificio o cuadra.** El "boca a boca" local es el dato más fiable que existe: pregunta específicamente sobre el horario de 8 a 11 de la noche.
 3.  **Pregunta por el cableado interno.** En edificios antiguos, el cableado del inmueble y el router incluido pueden ser el cuello de botella real, no el proveedor.
 4.  **Mide en horario pico antes de firmar**, si puedes, con la prueba de un vecino que ya tenga el servicio que consideras.
-5.  **Revisa la permanencia y la garantía de velocidad.** Un plan sin plazo forzoso te permite cambiar si el servicio falla; nuestra guía de [cómo cambiar de proveedor sin quedarte sin servicio](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html) explica el proceso.
+5.  **Revisa la permanencia y la garantía de velocidad.** Un plan sin plazo forzoso te permite cambiar si el servicio falla; nuestra guía de [cómo cambiar de proveedor sin quedarte sin servicio](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html) explica el proceso.
 
 {{< faq "¿Cuál es la compañía de internet con menos quejas en México?" >}}
 La PROFECO publica el conteo de inconformidades por empresa, pero son cifras absolutas: los proveedores con más clientes acumulan más quejas aunque su servicio no sea proporcionalmente peor. No publicamos una "tasa de quejas" por proveedor porque requiere el número de suscriptores en el mismo periodo y esa cifra no es pública y comparable. Consulta los conteos oficiales directamente en el portal de PROFECO.

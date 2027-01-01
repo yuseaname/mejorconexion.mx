@@ -25,7 +25,7 @@ keywords:
 - **Credenciales típicas**: usuario `admin`, contraseña `admin` o la del sticker
 - **Acción**: actualiza firmware antes de cualquier otro cambio, evita hackeos
 
-Para más detalle, consulta [/blog/como-elegir-router-wifi-casa-mexico/](/blog/como-elegir-router-wifi-casa-mexico.html).
+Para más detalle, consulta [Como elegir un router WiFi para casa en Mexico (guia realista)](/blog/como-elegir-router-wifi-casa-mexico.html).
 
 
 ## Preguntas Frecuentes

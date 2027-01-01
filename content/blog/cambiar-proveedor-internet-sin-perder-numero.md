@@ -1,7 +1,7 @@
 ---
 title: "Cómo cambiar de proveedor de internet sin perder tu número: Guía completa para hogares en México"
 slug: "cambiar-proveedor-internet-sin-perder-número"
-aliases: ["/blog/cambiar-proveedor-internet-sin-perder-número.html"]
+aliases: ["/blog/cambiar-proveedor-internet-sin-perder-número.html", "/blog/portabilidad-numeraria-mexico-2026.html"]
 description: "Tu número telefónico fijo se porta en 5-10 días hábiles sin costo y sin perder llamadas; los四大 operadores (Telmex, Izzi, Totalplay, Megacable) están o…"
 date: 2026-05-30
 author: "Edgar Rangel"
@@ -26,7 +26,7 @@ keywords:
 - **Costo de portabilidad**: $0 por ley, no debe cobrarte nadie
 - **Acción**: tramita la portabilidad al mismo tiempo que contratas el nuevo servicio
 
-Para más detalle, consulta [/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026/](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+Para más detalle, consulta [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 Si alguna vez has sentido la frustración de una conexión lenta durante una videollamada importante o un corte de señal en plena tarde de streaming, es probable que estés pensando en buscar alternativas. Sin embargo, surge una duda muy común en las familias mexicanas: **¿es posible cambiar de proveedor de internet sin perder mi número de teléfono fijo?** La respuesta corta es un rotundo sí. Gracias a las regulaciones actuales en México, la transición entre compañías de telecomunicaciones es más sencilla de lo que parece, siempre y cuando sigas los pasos correctos.
 
@@ -95,7 +95,7 @@ Para tomar una decisión informada, es necesario analizar qué ofrece cada jugad
   **Izzi**                 Cable Coaxial / Fibra   Paquetes robustos de TV y telefonía muy integrados.         Familias que consumen mucha televisión por cable.
   **Megacable**            Fibra / Híbrido         Buenas ofertas en paquetes de servicios múltiples.          Zonas urbanas específicas con promociones agresivas.
 
-Si estás indecista sobre cuál es la mejor opción para tu presupuesto y necesidades técnicas, te recomendamos leer nuestro análisis detallado en [/blog/mejor-internet-casa-mexico-2026.html](/blog/mejor-internet-casa-mexico-2026.html), donde desglosamos las velocidades y costos actualizados.
+Si estás indecista sobre cuál es la mejor opción para tu presupuesto y necesidades técnicas, te recomendamos leer nuestro análisis detallado en [Mejor internet para casa en México (2026): guía real por ciudad, velocidad y presupuesto](/blog/mejor-internet-casa-mexico-2026.html), donde desglosamos las velocidades y costos actualizados.
 
 ------------------------------------------------------------------------
 
@@ -170,3 +170,9 @@ No. La portabilidad del número telefónico fijo se realiza sin costo y los oper
 La portabilidad de número no borra tus deudas. Si tienes un adeudo con tu proveedor anterior, es muy probable que la solicitud sea rechazada. Asegúrate de estar al corriente con tus facturas antes de iniciar el trámite de portabilidad.
 {{< /faq >}}
 
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades, quejas y derechos del consumidor.

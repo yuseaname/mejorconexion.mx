@@ -25,7 +25,7 @@ keywords:
 - **Presupuesto sugerido**: $800-$2,000 MXN para un router que soporte 500 Mbps
 - **Acción**: prioriza WiFi 6 sobre WiFi 5 y evita routers del operador
 
-Para más detalle, consulta [/blog/como-configurar-router-mexico-2026/](/blog/como-configurar-router-mexico-2026.html).
+Para más detalle, consulta [Cómo configurar tu router paso a paso (México, 2026)](/blog/como-configurar-router-mexico-2026.html).
 
 Si ya elegiste un buen router y aun asi la conexion no rinde, el siguiente paso es revisar que tu plan y proveedor esten a la altura de tu casa; nuestra [comparativa por uso real](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) te ayuda a decidir.
 

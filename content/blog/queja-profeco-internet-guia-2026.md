@@ -223,10 +223,10 @@ Reporta el bloqueo inmediatamente a PROFECO y a la **Comisión Federal de Teleco
 ## Recursos útiles  
 
 - [Guía para elegir el mejor internet en casa (2026)](/blog/mejor-internet-casa-mexico-2026.html)  
-- [Comparativa de proveedores: Izzi vs Totalplay vs Telmex (2026)](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)  
+- [Comparativa de proveedores: Izzi vs Totalplay vs Telmex (2026)](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html)  
 - [Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)  
 - [Cómo medir tu velocidad con Speedtest](/blog/medidor-internet-speedtest-mexico.html)  
-- [Cómo contratar internet sin errores (2026)](/blog/cómo-contratar-internet-en-méxico-2026.html)  
+- [Cómo contratar internet sin errores (2026)](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html)  
 - [Cómo leer tu recibo de internet (para negociar con datos)](/blog/como-leer-recibo-internet-mexico.html)  
 
 ---

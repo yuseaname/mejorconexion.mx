@@ -26,7 +26,7 @@ keywords:
 - **Cable**: Izzi 200 Mbps = $449/mes, 20-35 ms latencia
 - **Acción**: pide prueba de migración a fibra gratis con tu operador
 
-Para más detalle, consulta [/blog/cable-coaxial-vs-fibra-optica/](/blog/cable-coaxial-vs-fibra-optica.html).
+Para más detalle, consulta [Cable coaxial vs fibra óptica: ¿Cuál es la mejor opción para tu hogar en México?](/blog/cable-coaxial-vs-fibra-optica.html).
 
 <div>
 

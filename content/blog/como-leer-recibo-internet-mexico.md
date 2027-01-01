@@ -228,7 +228,7 @@ Documenta el cobro (captura de pantalla del recibo), llama a soporte, pide la ca
 ## Sigue aprendiendo
 
 - Para comparar precios, checa [internet barato en México](/internet-en-casa/internet-barato-mexico.html).
-- Para cambiar de proveedor, lee [cómo cambiar sin sufrir](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Para cambiar de proveedor, lee [cómo cambiar sin sufrir](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 - Para entender qué plan necesitas, revisa [cuánta velocidad necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html).
 - Para quejarte de tu proveedor, lee [cómo quejarse en PROFECO](/blog/como-quejarse-profeco-internet-lento-2026.html).
 

@@ -26,7 +26,7 @@ aliases: ["/blog/diferencia-internet-residencial-empresarial-mexico.html"]
 - **PyME**: 200 Mbps simétricos + IP fija = $999-$1,499/mes
 - **Acción**: pide SLA escrito y soporte 4/7 con tiempo de respuesta menor a 4 horas
 
-Para más detalle, consulta [/blog/internet-trabajo-remoto-2026/](/blog/internet-trabajo-remoto-2026.html).
+Para más detalle, consulta [Mejor Internet para Trabajo Remoto en México 2026](/blog/mejor-internet-para-trabajo-remoto-en-mexico-2026.html).
 
 
 ## Preguntas Frecuentes

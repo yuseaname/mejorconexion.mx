@@ -88,7 +88,7 @@ Si por cable va bien pero por WiFi va mal, arregla tu red inalámbrica. Lee [có
 
 De 7 a 11 PM, tu proveedor reparte ancho de banda entre miles de usuarios. La velocidad puede bajar al 50% o menos en horario pico, especialmente en cable coaxial.
 
-**Solución:** si el problema es todas las noches y por cable, considera cambiar a fibra o a un proveedor con menor sobresuscripción en tu zona. Lee [internet lento en la noche](/blog/internet-lento-noche-mexico-2026.html).
+**Solución:** si el problema es todas las noches y por cable, considera cambiar a fibra o a un proveedor con menor sobresuscripción en tu zona. Lee [internet lento en la noche](/blog/internet-lento-en-la-noche-solucion.html).
 
 
 ## Causa 3: Router o módem viejo

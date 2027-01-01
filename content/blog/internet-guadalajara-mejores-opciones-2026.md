@@ -146,7 +146,7 @@ Precios aproximados basados en sitios oficiales. Verifica disponibilidad y promo
 2. Compara fibra vs cable en tu zona.
 3. Revisa el precio después de promoción.
 4. Confirma si hay plazo forzoso.
-5. Lee [cómo contratar internet paso a paso](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
+5. Lee [Guía completa: cómo contratar internet en México 2026 2026](/blog/c%C3%B3mo-contratar-internet-en-m%C3%A9xico-2026.html).
 
 
 ## Preguntas frecuentes
@@ -168,7 +168,7 @@ Ambos ofrecen cable y fibra según la zona. Compara el precio total (incluyendo 
 
 - Para comparar todos los proveedores, checa [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html).
 - Para entender tecnologías, lee [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
-- Si vas a cambiar, revisa [cómo cambiar de proveedor](/internet-en-casa/como-cambiar-proveedor-internet-mexico.html).
+- Si vas a cambiar, revisa [cómo cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html).
 
 
 ## Preguntas frecuentes adicionales

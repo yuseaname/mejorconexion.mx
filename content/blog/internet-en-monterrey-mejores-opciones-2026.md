@@ -139,7 +139,7 @@ Monterrey tiene alta cobertura de fibra. Aprovecha: la fibra es mejor en todos l
 
 ### 3. Si trabajas desde casa, busca fibra simétrica
 
-Monterrey es un hub de empresas multinacionales con mucho trabajo remoto. La fibra simétrica de Totalplay es ideal para videollamadas y transferencia de archivos. Para más información, lee [internet para trabajo remoto](/blog/internet-trabajo-remoto-2026.html).
+Monterrey es un hub de empresas multinacionales con mucho trabajo remoto. La fibra simétrica de Totalplay es ideal para videollamadas y transferencia de archivos. Para más información, lee [internet para trabajo remoto](/blog/mejor-internet-para-trabajo-remoto-en-mexico-2026.html).
 
 ### 4. Considera planes con TV incluida
 

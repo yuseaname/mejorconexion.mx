@@ -1,5 +1,6 @@
 ---
 title: "Seguridad WiFi en casa: cómo proteger tu red en México (2026)"
+aliases: ["/blog/proteger-red-casa-hackers-mexico.html"]
 slug: "seguridad-wifi-casa-proteger-2026"
 date: 2026-08-09
 author: "Edgar Rangel"
@@ -263,4 +264,9 @@ No, si los configuras correctamente. Los repetidores y sistemas mesh modernos he
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

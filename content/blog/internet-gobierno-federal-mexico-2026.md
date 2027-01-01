@@ -103,7 +103,7 @@ El programa de conectividad escolar busca que todas las escuelas públicas tenga
 | Situación | ¿Conviene? | Alternativa |
 |-----------|-----------|-------------|
 | Zona rural sin otros proveedores | Sí | [Starlink](/blog/starlink-mexico-precio-cobertura-2026.html) |
-| Presupuesto muy limitado | Sí | [Internet barato](/blog/internet-barato-mexico-2026.html) |
+| Presupuesto muy limitado | Sí | [Internet barato](/blog/internet-mas-barato-en-mexico.html) |
 | Ciudad con cobertura comercial | No | Totalplay/Telmex mejor opción |
 | Uso intensivo (gaming, 4K) | No | 10-50 Mbps no es suficiente |
 | Solo navegación y WhatsApp | Sí | — |

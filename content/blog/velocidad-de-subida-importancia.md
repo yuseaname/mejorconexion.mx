@@ -25,7 +25,7 @@ keywords:
 - **Videollamada HD necesita 5 Mbps de subida; subir video 4G a YouTube requiere 25+ Mbps para no esperar horas.**
 - **Si haces home office o subes contenido, contrata plan simétrico o con al menos 25 Mbps de subida.**
 
-Para más detalle, consulta [qué es internet simétrico](/blog/que-es-internet-sim%C3%A9trico.html).
+Para más detalle, consulta [¿Qué es internet simétrico? La guía definitiva para mejorar tu conexión en casa](/blog/que-es-internet-sim%C3%A9trico.html).
 
 Seguro te ha pasado: estás en medio de una videollamada crucial para tu trabajo, o quizás compartiendo un momento divertido con tu familia por video, y de repente, tu imagen se congela. Tu voz se escucha robótica, la pantalla se pixela y, finalmente, la conexión se cae. En ese momento, es muy probable que culpes a la \"velocidad de internet\" en general, pero la **velocidad de subida importancia** suele ser el factor que la mayoría de los usuarios en México pasan por alto.
 

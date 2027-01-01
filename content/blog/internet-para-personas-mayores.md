@@ -26,7 +26,7 @@ aliases: ["/blog/internet-para-jubilados-pensionados-mexico.html"]
 - **Mejor plan**: Infinitum 100 Mbps, soporte 24/7, fácil de operar
 - **Acción**: pide visita técnica gratuita para configurar Alexa/WhatsApp en TV
 
-Para más detalle, consulta [/blog/internet-con-tel%C3%A9fono-incluido/](/blog/internet-con-tel%C3%A9fono-incluido.html).
+Para más detalle, consulta [Planes de internet con teléfono incluido: ¿Vale la pena el paquete?](/blog/internet-con-tel%C3%A9fono-incluido.html).
 
 En la era digital actual, la conectividad ha dejado de ser un lujo para convertirse en una herramienta esencial de salud, seguridad y socialización. Encontrar el **internet para personas mayores** adecuado no se trata solo de contratar el paquete más caro, sino de garantizar una conexión que sea estable, fácil de usar y, sobre tanto, segura. Para los dueños de casa en México que buscan cuidar de sus padres o abuelos, entender las opciones tecnológicas y las necesidades específicas de este grupo demográfico es el primer paso para cerrar la brecha digital y mejorar su calidad de vida.
 

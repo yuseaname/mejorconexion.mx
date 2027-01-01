@@ -92,7 +92,7 @@ Compara el costo de varios meses, no solo el primer recibo. Incluye instalación
 
 Haz pruebas a distintas horas y desde la zona donde más usas internet. Si por cable funciona bien y por Wi-Fi no, revisa router, ubicación e interferencia antes de concluir que debes [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html). La guía [cómo mejorar el Wi-Fi en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html) te ayuda a separar esos problemas.
 
-Para una comparación más amplia, consulta [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) y la [comparativa de cuatro proveedores](/blog/izzi-vs-totalplay-telmex-megacable-2026.html). Úsalas como punto de partida, no como sustituto de disponibilidad por dirección y condiciones vigentes.
+Para una comparación más amplia, consulta [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) y la [comparativa de cuatro proveedores](/blog/comparativa-totalplay-vs-izzi-vs-telmex-2026.html). Úsalas como punto de partida, no como sustituto de disponibilidad por dirección y condiciones vigentes.
 
 ## Preguntas frecuentes
 

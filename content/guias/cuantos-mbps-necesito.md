@@ -25,7 +25,7 @@ keywords:
 - **Streaming 4K consume 25 Mbps por pantalla; gaming en línea necesita 50 Mbps pero con ping <30 ms.**
 - **Calcula multiplicando los Mbps por servicio × dispositivos simultáneos + 30% de margen para hora pico.**
 
-Para más detalle, consulta [qué es internet simétrico](/blog/que-es-internet-sim%C3%A9trico.html).
+Para más detalle, consulta [¿Qué es internet simétrico? La guía definitiva para mejorar tu conexión en casa](/blog/que-es-internet-sim%C3%A9trico.html).
 
 Para aterrizar los Mbps recomendados en planes concretos según tu uso y zona, revisa nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 

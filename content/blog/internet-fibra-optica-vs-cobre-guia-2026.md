@@ -23,7 +23,7 @@ image: "/images/generated/mejorconexion-mx-internet-en-casa-fibra-vs-coaxial-mex
 - **Cobre (par)**: 25-60 ms latencia, 100 Mbps desde $399/mes
 - **Acción**: migra a cobre de Telmex ya no vale la pena, pide cambio sin costo
 
-Para más detalle, consulta [/blog/cable-coaxial-vs-fibra-optica/](/blog/cable-coaxial-vs-fibra-optica.html).
+Para más detalle, consulta [Cable coaxial vs fibra óptica: ¿Cuál es la mejor opción para tu hogar en México?](/blog/cable-coaxial-vs-fibra-optica.html).
 
 La guerra entre fibra óptica y cable de cobre no es nueva, pero en 2026 la diferencia es más abismal que nunca. Con el teletrabajo, el streaming en 4K y el gaming online como parte de nuestra vida diaria, el tipo de conexión que tienes en casa marca la diferencia entre una experiencia fluida y una frustrante.
 

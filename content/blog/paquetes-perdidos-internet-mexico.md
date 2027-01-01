@@ -106,7 +106,7 @@ Si tu plan es **asimétrico** (ej: 500 Mbps de bajada / 50 Mbps de subida), la s
 
 - **Activa QoS** para priorizar tu tráfico importante
 - Pausa subidas automáticas (Google Photos, OneDrive) cuando juegues
-- Considera un plan **simétrico** (Totalplay ofrece 500/500). Lee [qué es internet simétrico](/blog/que-es-internet-sim%C3%A9trico.html)
+- Considera un plan **simétrico** (Totalplay ofrece 500/500). Lee [¿Qué es internet simétrico? La guía definitiva para mejorar tu conexión en casa](/blog/que-es-internet-sim%C3%A9trico.html)
 
 ## Causa 5: Rutas congestionadas del proveedor
 

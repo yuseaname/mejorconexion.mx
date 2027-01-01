@@ -97,7 +97,7 @@ Para entender más, lee [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-me
 6. **Reinicia el router** 15 minutos antes de la clase.
 7. **Activa QoS** en el router para priorizar videollamadas.
 
-Para más diagnóstico, lee [velocidad necesaria para videollamadas](/blog/velocidad-necesaria-videollamadas-mexico-2026.html).
+Para más diagnóstico, lee [velocidad necesaria para videollamadas](/blog/internet-para-zoom-y-videollamadas-mexico.html).
 
 
 ## Opciones económicas para estudiantes
@@ -111,7 +111,7 @@ Para más diagnóstico, lee [velocidad necesaria para videollamadas](/blog/veloc
 
 *Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
-Para más opciones, lee [internet para estudiantes en México](/internet-en-casa/internet-para-estudiantes-mexico.html).
+Para más opciones, lee [internet para estudiantes en México](/blog/mejor-internet-estudiantes-mexico.html).
 
 
 ## Preguntas frecuentes

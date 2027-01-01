@@ -25,7 +25,7 @@ keywords:
 - **Prueba rápida**: speedtest debe acercarse a la velocidad contratada en ambos sentidos
 - **Acción**: revisa la etiqueta del ONT (caja blanca con láser verde)
 
-Para más detalle, consulta [/blog/fibra-optica-vs-cable-mexico/](/blog/fibra-optica-vs-cable-mexico.html).
+Para más detalle, consulta [Fibra óptica vs cable en México: diferencias reales y cuál conviene (2026)](/blog/fibra-optica-vs-cable-mexico.html).
 
 
 ## Preguntas Frecuentes

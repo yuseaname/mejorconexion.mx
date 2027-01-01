@@ -1,5 +1,6 @@
 ---
 title: "Guía Completa: Cómo elegir el mejor internet para estudiantes en México"
+aliases: ["/internet-en-casa/internet-para-estudiantes-mexico.html", "/blog/internet-para-estudiantes-universitarios-mexico.html"]
 slug: "mejor-internet-estudiantes-mexico"
 description: "En la era de la educación híbrida y el aprendizaje digital, encontrar el mejor internet para estudiantes en México ya no es un lujo, sino una necesi…"
 date: 2026-05-30
