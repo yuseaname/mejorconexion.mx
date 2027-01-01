@@ -91,6 +91,8 @@ Los costos varían según el proveedor, la tecnología (fibra vs cobre) y si ya 
 | Megacable | $200-$500 | 5-10 días | Varía por zona |
 | Telcel Hogar | $0 | Inmediato | Solo mueves el router, no hay cable |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 **Nota importante**: Algunos proveedores ofrecen "reubicación gratis" durante promociones o si llevas más de 12 meses como cliente. Siempre pregunta si hay promoción vigente.
 
 ### Costos ocultos que debes considerar
@@ -181,3 +183,14 @@ Tus opciones son: 1) Telcel Hogar (4G/5G, desde $399/mes), 2) [Starlink](/blog/s
 {{< faq "¿Puedo tener internet en ambas casas durante la mudanza?" >}}
 Sí, pero pagarás dos mensualidades. Algunos proveedores permiten tener servicio activo en ambas direcciones temporalmente. Otra opción: contrata el servicio nuevo en la nueva casa antes de cancelar el anterior, para overlap de 1-2 semanas y no quedarte sin conexión.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

@@ -18,7 +18,7 @@ keywords:
 
 ## Respuesta Rápida
 
-**Los mejores routers gaming en México 2026 van desde $2,500 MXN (TP-Link Archer AX5400) hasta $9,000 MXN (ASUS ROG Rapture GT-AX11000). La diferencia clave entre un router gaming y uno normal es: procesador más potente (maneja más dispositivos sin saturarse), QoS gaming específico (prioriza tráfico UDP de juegos), puertos Multi-Gigabit (2.5G/10G) y optimización de rutas (Geo-Filter, WTFast). Para 90% de gamers, un TP-Link Archer AX5400 o ASUS RT-AX86U de $2,500-$5,500 MXN es ideal. Solo los profesionales o households con 25+ dispositivos necesitan el ROG GT-AX11000 de $9,000 MXN.**
+**Los mejores routers gaming en México 2026 van desde $2,500 MXN (TP-Link Archer AX5400) hasta $9,000 MXN (ASUS ROG Rapture GT-AX11000). La diferencia clave entre un router gaming y uno normal es: procesador más potente (maneja más dispositivos sin saturarse), QoS gaming específico (prioriza tráfico UDP de juegos), puertos Multi-Gigabit (2.5G/10G) y optimización de rutas (Geo-Filter, WTFast). Para la mayoría de gamers, un TP-Link Archer AX5400 o ASUS RT-AX86U de $2,500-$5,500 MXN es ideal. Solo los profesionales o households con 25+ dispositivos necesitan el ROG GT-AX11000 de $9,000 MXN.**
 
 - **El feature gaming más importante es QoS adaptativo, que prioriza automáticamente el tráfico de tu juego sobre Netflix y descargas.**
 - **Para latencia mínima: cable Ethernet + router con buen QoS + DNS Cloudflare. El router solo no lo resuelve todo.**
@@ -139,6 +139,8 @@ Wi-Fi 6 (AX) reduce latencia WiFi y maneja mejor múltiples dispositivos. Para g
 | TP-Link GX90 | $4,500-$5,500 | Tri AX6600 | 4+2.5G | Game Detector | Casa con muchos disp |
 | ASUS RT-AX88U | $3,500-$4,500 | AX6000 | 8+USB | Adaptive | Muchos puertos |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Configuración recomendada para latencia mínima
 
 1. **Cable Ethernet** de tu PC/consola al router (Cat6)
@@ -163,7 +165,7 @@ DumaOS (Netgear XR1000) y otros routers con Geo-Filter permiten configurar un ra
 4. Activa **"Strict mode"** para no permitir servidores fuera del radio
 5. Reinicia el juego
 
-**Resultados:** reduce el ping promedio de 80-100 ms a 30-50 ms en shooters como CoD y Apex, porque solo te empareja con servidores de Texas y EU Oeste.
+**Resultado esperado:** al limitar el emparejamiento a servidores cercanos (Texas y oeste de EU), el ping suele bajar de forma notable en shooters como CoD o Apex; la cifra exacta depende de tu proveedor y de tu zona, y no publicamos mediciones propias.
 
 ## ¿Vale la pena un router gaming?
 
@@ -191,7 +193,7 @@ Un router gaming por sí solo NO reduce el ping (eso depende de la distancia al 
 {{< /faq >}}
 
 {{< faq "¿Vale la pena el ROG Rapture GT-AX11000 de $9,000 MXN?" >}}
-Solo si eres gamer profesional, tienes 25+ dispositivos en casa, o necesitas Tri-band para aislar tráfico gaming. Para el 95% de gamers, el ASUS RT-AX86U ($5,000 MXN) ofrece el 90% de los beneficios por la mitad del precio. El GT-AX11000 es premium para casos muy específicos.
+Solo si eres gamer profesional, tienes 25+ dispositivos en casa, o necesitas Tri-band para aislar tráfico gaming. Para casi cualquier gamer, el ASUS RT-AX86U (precio de lista orientativo) ofrece casi todos los beneficios por menos dinero. El GT-AX11000 es premium para casos muy específicos.
 {{< /faq >}}
 
 {{< faq "¿Geo-Filter funciona en todos los juegos?" >}}
@@ -205,3 +207,10 @@ Sí, indirectamente. Los routers gaming tienen mejor procesador y antenas, por l
 {{< faq "¿Puedo usar mi router gaming con cualquier proveedor mexicano?" >}}
 Sí. Cualquier router gaming funciona con Telmex, Izzi, Totalplay y Megacable. Solo asegúrate de poner el router del proveedor en "modo bridge" (para evitar doble NAT) o de conectar tu router gaming directo al ONT/módem del proveedor. Lee [modo bridge del router](/blog/modo-bridge-router-mexico.html).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

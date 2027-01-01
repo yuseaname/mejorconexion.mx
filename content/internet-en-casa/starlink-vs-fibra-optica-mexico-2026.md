@@ -55,13 +55,13 @@ Actualmente, el plan residencial estándar de Starlink en México tiene un costo
 
 ### Velocidad y Latencia: ¿Qué esperas?
 
-A diferencia del internet satelital antiguo (que tenía una latencia de 600ms o más, haciendo imposible jugar o videollamar), Starlink utiliza órbita baja (LEO). Esto reduce drásticamente el tiempo de respuesta. En pruebas realizadas en México durante 2025 y principios de 2026, los usuarios reportan:
+A diferencia del internet satelital antiguo (que tenía una latencia de 600ms o más, haciendo imposible jugar o videollamar), Starlink utiliza órbita baja (LEO). Esto reduce drásticamente el tiempo de respuesta. Lo que suele describirse de Starlink en México (rangos orientativos, no mediciones nuestras; el [mapa de velocidad oficial de Starlink](https://www.starlink.com/map) es la referencia):
 
 -   **Velocidad de Descarga:** Entre 50 y 150 Mbps (puede variar según la congestión de la celda satelital).
 -   **Latencia (Ping):** Entre 25 y 50 ms.
 -   **Estabilidad:** Alta, aunque susceptible a condiciones climáticas extremas (lluvias muy fuertes o nubes densas).
 
-Es importante mencionar que, aunque 25ms es excelente para un servicio satelital, sigue siendo un poco más alto que la fibra óptica pura. Para ver Netflix o trabajar en Zoom, es imperceptible. Para jugar en línea en modo competitivo, es aceptable, pero no perfecto. Si te interesa profundizar en cómo funciona esta tecnología en zonas alejadas, te recomendamos leer nuestra guía sobre [internet satelital rural](/internet-en-casa/internet-satelital-rural-mexico.html).
+Es importante mencionar que, aunque una latencia de decenas de milisegundos es excelente para un servicio satelital, sigue siendo un poco más alto que la fibra óptica pura. Para ver Netflix o trabajar en Zoom, es imperceptible. Para jugar en línea en modo competitivo, es aceptable, pero no perfecto. Si te interesa profundizar en cómo funciona esta tecnología en zonas alejadas, te recomendamos leer nuestra guía sobre [internet satelital rural](/internet-en-casa/internet-satelital-rural-mexico.html).
 
 
 \[IMAGEN 1: Foto de alta calidad del kit Starlink instalado en un techo residencial en México (con vista a campo o ciudad).\]
@@ -81,7 +81,7 @@ Si estás decidiendo entre los dos gigantes privados, la comparativa [Izzi vs To
 
 ### La Tecnología: ¿Por qué es mejor?
 
-La fibra óptica ofrece una latencia de **5 a 20 ms**. Esta diferencia de 10-30 milisegundos frente al satélite es crucial para ciertos usos. Además, la fibra es simétrica en la mayoría de los planes modernos, lo que significa que tu velocidad de subida es igual a la de bajada. Esto es vital para subir archivos pesados o hacer videollamadas de alta definición sin que se congele tu imagen.
+La fibra óptica ofrece una latencia de **5 a 20 ms**. Esta diferencia de latencia frente al satélite es crucial para ciertos usos. Además, la fibra es simétrica en la mayoría de los planes modernos, lo que significa que tu velocidad de subida es igual a la de bajada. Esto es vital para subir archivos pesados o hacer videollamadas de alta definición sin que se congele tu imagen.
 
 Es común confundir la fibra con la tecnología coaxial (cable). Aunque Izzi y Megacable a veces usan una mezcla de ambas, la \"Fibra Pura\" (FTTH - Fiber to the Home) es lo que buscas. Si quieres entender las diferencias técnicas profundas entre estas conexiones, te invitamos a leer nuestro artículo sobre [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html).
 
@@ -113,7 +113,7 @@ No existe una opción \"mejor\" en abstracto; existe la opción mejor para *tu* 
 
 ### 1. El Gamer Competitivo
 
-Si tu pasión es el Valorant, el League of Legends o el Call of Duty, la respuesta es clara: **Fibra Óptica**. En los juegos competitivos, cada milisegundo cuenta. Una latencia de 25ms (Starlink) puede ser suficiente para jugar casualmente, pero en torneos o rangos altos, esos milisegundos extra pueden significar la diferencia entre ganar y perder. Además, la fibra ofrece una estabilidad de \"jitter\" (variación de latencia) mucho menor, evitando esos momentos de \"lag\" repentino en medio de una partida.
+Si tu pasión es el Valorant, el League of Legends o el Call of Duty, la respuesta es clara: **Fibra Óptica**. En los juegos competitivos, cada milisegundo cuenta. Una latencia de decenas de milisegundos (Starlink) puede ser suficiente para jugar casualmente, pero en torneos o rangos altos, esos milisegundos extra pueden significar la diferencia entre ganar y perder. Además, la fibra ofrece una estabilidad de \"jitter\" (variación de latencia) mucho menor, evitando esos momentos de \"lag\" repentino en medio de una partida.
 
 Si te preguntas por qué el ping es tan importante, te recomendamos leer nuestra guía sobre [qué es el ping](/blog/que-es-el-ping.html) y cómo afecta tu experiencia. Si eres gamer, también te servirá nuestra comparativa de [internet para jugar online](/internet-en-casa/internet-para-jugar-online-mexico.html).
 
@@ -146,6 +146,8 @@ La pelea ya no es entre tecnologías viejas y nuevas, sino entre dos caminos rea
 | Instalación            | DIY (tú mismo, muy fácil)                 | Requiere técnico con cita previa          |
 | Contrato               | Sin fidelidad (cancelas cuando quieras)    | 12 a 24 meses (multas por cancelación)   |
 | Cobertura              | Nacional (rural y urbano)                 | Solo zonas urbanas y suburbanas          |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 Para revisar opciones reales según tu código postal, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
 
@@ -210,4 +212,13 @@ No dejes que la falta de opciones te limite. En 2026, el internet de calidad es 
 
 **Última actualización:** 15 de marzo de 2026 • [Metodología](/metodologia.html) • [Ciudades](/ciudades.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Starlink.** [Sitio oficial para México](https://www.starlink.com/mx/residential) y [mapa de velocidad](https://www.starlink.com/map) (consultados en enero de 2027).
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

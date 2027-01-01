@@ -39,6 +39,10 @@ Netflix publica oficialmente cuánto consume cada calidad. Estos son los datos v
 | Alta (Full HD) | 1080p | 3 GB | 6 GB | Estándar ($179/mes) |
 | Automática | Auto | 4 GB | 8 GB | Estándar/Premium |
 | Ultra HD | 4K (2160p) | 7 GB | 14 GB | Premium ($249/mes) |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
+*Consumo por hora: cifras orientativas basadas en lo que Netflix publica en su centro de ayuda (aprox. 1 GB/h en SD, hasta 3 GB/h en HD y hasta 7 GB/h en 4K); las filas intermedias son estimaciones. Precios de los planes: de lista, consulta el vigente en Netflix.*
 | HDR/4K | 4K HDR | 8 GB | 16 GB | Premium ($249/mes) |
 
 > **Nota:** Netflix ajusta la calidad automáticamente según tu conexión. Si tu internet baja de velocidad, Netflix reduce la resolución para evitar buffering.
@@ -178,3 +182,10 @@ Netflix recomienda mínimo 15 Mbps para 4K, pero lo ideal es tener 25 Mbps o má
 {{< faq "¿Cómo bajo el consumo de datos de Netflix?" >}}
 Entra a tu cuenta en netflix.com, ve a la configuración de reproducción del perfil y selecciona "Baja" (0.3 GB/hora) o "Media" (0.7 GB/hora). En la app móvil, activa "Ahorro de datos" en la configuración de uso de datos móviles.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Netflix.** [Velocidades recomendadas](https://help.netflix.com/es/node/306) (consultadas en enero de 2027): 3 Mb/s 720p, 5 Mb/s 1080p, 15 Mb/s 4K.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

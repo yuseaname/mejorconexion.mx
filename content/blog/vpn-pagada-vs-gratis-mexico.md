@@ -44,6 +44,8 @@ Relacionado: [mejores VPN gratis](/blog/vpn-gratis-mexico-mejores-2026.html) y [
 | **Multi-hop (doble VPN)** | No | Sí |
 | **Precio MXN/mes** | $0 | $90-$250 |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## ¿Qué obtienes pagando por una VPN?
 
 ### 1. Velocidad 2-3x mayor
@@ -187,7 +189,7 @@ Las VPN gratis limitan o prohíben P2P. Las pagadas permiten descargas sin lími
 | ProtonVPN Plus | $4.99 | $200 | Privacidad |
 | ExpressVPN | $6.67 | $250 | Streaming |
 
-*Precios varían con promociones. Planes de 2 años suelen ser 50% más baratos que mensuales.*
+*Precios varían con promociones. Planes de 2 años suelen ser bastante más baratos que los mensuales.*
 
 ## Cuándo elegir VPN gratis
 
@@ -247,9 +249,15 @@ Sí, depende del límite de dispositivos: NordVPN (6), ExpressVPN (5), ProtonVPN
 {{< /faq >}}
 
 {{< faq "¿Las VPN pagadas reducen la velocidad mucho?" >}}
-Las VPN pagadas serias (NordVPN, ExpressVPN, Surfshark) reducen la velocidad solo 10-20% en servidores cercanos. Si tienes 200 Mbps, puedes obtener 150-180 Mbps por VPN. Las VPN gratis reducen 50-70%. Si pagas por internet rápido, no lo desperdicies con VPN gratis.
+Las VPN pagadas serias (NordVPN, ExpressVPN, Surfshark) reducen la velocidad solo un poco en servidores cercanos. Si tienes 200 Mbps, puedes obtener 150-180 Mbps por VPN. Las VPN gratis suelen reducirla mucho más. Si pagas por internet rápido, no lo desperdicies con VPN gratis.
 {{< /faq >}}
 
 {{< faq "¿Puedo cancelar VPN pagada si no me gusta?" >}}
 Sí, todas las VPN serias ofrecen garantía de reembolso de 30 días. Si no estás satisfecho, pides reembolso y te devuelven el 100%. Aprovecha para probar NordVPN o ExpressVPN por 30 días sin riesgo. Solo asegúrate de comprar desde la web oficial, no desde App Store (que tiene políticas de reembolso distintas).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

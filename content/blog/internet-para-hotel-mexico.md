@@ -37,7 +37,7 @@ Un hotel moderno depende del internet para:
 5. **Entretenimiento**: Netflix, Disney+ en habitaciones con smart TVs.
 6. **Telefonía IP**: muchos hoteles usan VoIP para llamadas internas y externas.
 
-Un WiFi lento genera malas reseñas que bajan las reservaciones 20-40%. Un internet caído impide el check-in y facturación.
+Un WiFi lento genera malas reseñas que se traducen en menos reservaciones. Un internet caído impide el check-in y facturación.
 
 ## Qué velocidad necesitas según tamaño
 
@@ -77,6 +77,8 @@ Para entender el consumo, lee [cuánta velocidad de internet necesitas](/blog/cu
 | Totalplay Empresas 1 Gbps | 1 Gbps con SLA | $2,000-$3,500/mes | Hotel mediano |
 | Totalplay Empresas multi-Gbps | 2-10 Gbps con SLA | $5,000-$15,000/mes | Hotel grande, resort |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Telmex Negocios / Axtel / Marcatel (enlaces dedicados)
 
 **Por qué:** SLA estricto, ideal para hoteles que no toleran caídas.
@@ -89,7 +91,7 @@ Para entender el consumo, lee [cuánta velocidad de internet necesitas](/blog/cu
 
 ### 3. Doble proveedor (redundancia)
 
-Para hoteles grandes y resorts, se recomienda **dos proveedores diferentes** para redundancia. Si uno cae, el otro toma el tráfico. Esto garantiza 99.99% uptime.
+Para hoteles grandes y resorts, se recomienda **dos proveedores diferentes** para redundancia. Si uno cae, el otro toma el tráfico. Esto es lo que busca un hotel para acercarse al 99.99% de disponibilidad.
 
 ## Configuración WiFi crítica para hoteles
 
@@ -179,3 +181,14 @@ Para hoteles boutique y pequeños, los planes residenciales de fibra simétrica 
 {{< faq "¿Cómo capturo datos de huéspedes con el WiFi?" >}}
 Usa un portal cautivo que solicite email, código de habitación o login con redes sociales antes de dar acceso. Esto permite marketing posterior, promocionar servicios del hotel y cumple con regulaciones de captura de datos. Herramientas: Antamedia, Purple WiFi, o soluciones integradas de Ubiquiti.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

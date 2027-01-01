@@ -78,6 +78,8 @@ Antes de contratar, pregunta el **precio total mensual después de promoción**,
 | Internet móvil (4G fijo) | $200-$350 MXN/mes | Rápido de instalar | Depende de señal celular |
 | WISP local | $250-$400 MXN/mes | Llega a zonas sin cable | Estabilidad variable |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Los precios y la disponibilidad cambian constantemente — consulta la tarifa vigente directamente en los sitios oficiales de los proveedores.
 
 El más barato en precio mensual no siempre es el más barato en costo total. Suma instalación, equipo y permanencia antes de comparar.
@@ -152,4 +154,13 @@ Sí. Si ya eres cliente y amenazas con irte (de verdad, no solo de boca), muchos
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

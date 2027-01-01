@@ -22,7 +22,7 @@ keywords:
 
 - **Si tienes packet loss solo por WiFi y no por cable, el problema es tu red inalámbrica, no el proveedor.**
 - **Un packet loss mayor a 5% justifica un reporte técnico a tu proveedor.**
-- **El 70% de los casos de packet loss se resuelven con cable Ethernet y reinicio del router.**
+- **Muchos casos de packet loss se resuelven con cable Ethernet y reinicio del router.**
 
 Relacionado: [ping alto en gaming](/blog/ping-alto-gaming-mexico-solucion.html) y [router saturado](/blog/router-lento-reiniciar-mexico.html).
 
@@ -189,3 +189,9 @@ Probablemente el problema es la ruta hacia ese servidor específico del juego. C
 {{< faq "¿Cambiar de DNS elimina el packet loss?" >}}
 No. El DNS solo afecta la resolución inicial del dominio. El packet loss es problema de la ruta de red o tu hardware local. Cambiar DNS puede acelerar la conexión inicial pero no reduce la pérdida de paquetes durante el juego.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -77,6 +77,8 @@ Para entender el consumo, lee [cuánta velocidad de internet necesitas](/blog/cu
 | 1 Gbps simétrico | 1000/1000 Mbps | $899/mes | Escuela mediana |
 | Totalplay Empresas | 1-10 Gbps con SLA | $2,000-$10,000/mes | Escuela grande, universidad |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Telmex Negocios / Axtel (planes empresariales)
 
 **Por qué:** Enlaces dedicados con SLA, ideal para instituciones que no toleran caídas.
@@ -200,3 +202,14 @@ Usa DNS filtrado (OpenDNS Family Shield, Cloudflare Family), firewall con filtro
 {{< faq "¿Puedo usar internet residencial para mi escuela privada?" >}}
 Sí, para escuelas privadas pequeñas. Los planes residenciales de fibra de Totalplay (500 Mbps-1 Gbps simétrico) suelen ser suficientes. Para escuelas medianas y grandes, invierte en planes empresariales con SLA y access points profesionales.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

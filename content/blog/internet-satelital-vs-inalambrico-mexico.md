@@ -45,6 +45,8 @@ Para más contexto sobre opciones rurales, lee [mejor internet rural](/blog/mejo
 | Afectado por lluvia | Moderadamente | Ligeramente |
 | Afectado por obstáculos | Sí (necesita vista al cielo) | Sí (necesita vista a la torre) |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ## Internet satelital: cómo funciona y para quién es
 
 El internet satelital usa satélites en órbita para transmitir datos. En México, la opción principal en 2026 es **Starlink** (de SpaceX), que usa satélites de órbita baja (LEO) para ofrecer velocidades y latencia mucho mejores que los satélites geostacionarios tradicionales.
@@ -177,3 +179,14 @@ Starlink funciona para videollamadas (Zoom, Teams) con latencia de 30-80 ms, ace
 {{< faq "¿Qué proveedores de internet inalámbrico fijo hay en México?" >}}
 Existen numerosos WISPs regionales en México, que varían por zona. Algunos de los conocidos son: Axtel (en zonas empresariales), Megacable (en algunas zonas rurales con cobertura WISP), y múltiples proveedores locales. Consulta con vecinos o busca "internet inalámbrico + [tu ciudad]" para encontrar opciones locales.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Starlink.** [Sitio oficial para México](https://www.starlink.com/mx/residential) y [mapa de velocidad](https://www.starlink.com/map) (consultados en enero de 2027).
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

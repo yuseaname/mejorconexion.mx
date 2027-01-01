@@ -89,15 +89,15 @@ Un Chromecast con Google TV de $1,200 MXN funciona mucho mejor que la app nativa
 
 Entre 7 PM y 11 PM, los proveedores mexicanos están saturados. Si solo tienes buffering en la noche, es esto.
 
-### Tabla: qué proveedores empeoran más en horario pico
+### Tabla: comportamiento por tecnología en horario pico (cualitativo, no medido)
 
-| Proveedor | Degradación en horario pico | Streaming 4K en la noche |
+| Proveedor | Comportamiento en horario pico (por tecnología, no medido) | Streaming 4K en la noche |
 |-----------|------------------------------|--------------------------|
-| Totalplay fibra | 10-20% menos velocidad | Funciona bien |
-| Telmex Infinitum fibra | 15-30% menos | Funciona con cuidado |
-| Telmex cobre | 40-60% menos | Difícil |
-| Izzi coaxial | 20-40% menos | Intermitente |
-| Megacable coaxial | 30-50% menos | Difícil |
+| Totalplay fibra | Suele mantenerse cerca de lo contratado | Funciona bien |
+| Telmex Infinitum fibra | Suele mantenerse cerca de lo contratado | Funciona bien |
+| Telmex cobre | Puede caer de forma notoria, sobre todo lejos de la central | Difícil |
+| Izzi coaxial | Puede caer en horas pico (segmento de colonia compartido) | Intermitente en zonas cargadas |
+| Megacable coaxial | Puede caer en horas pico (segmento de colonia compartido) | Intermitente en zonas cargadas |
 
 ### Solución
 

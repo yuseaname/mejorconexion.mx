@@ -74,7 +74,7 @@ Los precios cambian constantemente — consulta la tarifa vigente directamente c
 **Notas importantes:**
 - Los precios son aproximados y cambian por zona y promoción.
 - Algunos paquetes incluyen teléfono ilimitado, Claro Video o Netflix.
-- El precio real después de promoción puede ser mayor (20-40% más).
+- El precio real después de la promoción puede ser bastante mayor.
 - En zonas con cobre, la velocidad máxima es de 10-50 Mbps.
 
 ### Bundles populares de Telmex (2026)

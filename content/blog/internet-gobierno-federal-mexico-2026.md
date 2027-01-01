@@ -40,6 +40,8 @@ CFE Telecomunicaciones es una empresa productiva del Estado que opera infraestru
 | Básico | $199/mes | 20-50 Mbps | Expansión gradual |
 | Comunitario | $0 (gratuito) | 5-10 Mbps | Puntos comunitarios |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 **Cómo registrarte:**
 1. Visita una oficina de CFE Telecomunicaciones o su sitio oficial
 2. Lleva CURP, comprobante de domicilio e INE
@@ -208,3 +210,10 @@ No completamente. El WiFi público (de cualquier fuente) puede ser interceptado.
 {{< faq "¿Por qué el internet del gobierno es tan lento?" >}}
 Por limitaciones de infraestructura y presupuesto. El gobierno prioriza cobertura (llegar a más lugares) sobre velocidad (dar más Mbps). Los programas sociales suelen ofrecer 10-50 Mbps porque el objetivo es acceso básico, no uso intensivo. Además, las zonas rurales donde opera tienen menos infraestructura, lo que limita la velocidad técnica posible.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

@@ -18,12 +18,12 @@ image: "/images/cat-moviles.webp"
 
 ## Respuesta Rápida
 
-**Telcel Hogar ofrece internet fijo inalámbrico usando la red 4G/5G de Telcel, con planes desde $399/mes. No requiere fibra óptica ni cable — solo un router con SIM. Ideal para zonas donde no hay fibra o para alquileres sin obra civil. Velocidad real: 30-150 Mbps según cobertura.**
+**Telcel Hogar ofrece internet fijo inalámbrico usando la red 4G/5G de Telcel, con planes desde $399/mes. No requiere fibra óptica ni cable — solo un router con SIM. Ideal para zonas donde no hay fibra o para alquileres sin obra civil. Velocidad real: variable, típicamente decenas de Mbps y hasta algo más de 100 con buena señal de torre.**
 
 - **Tecnología**: 4G LTE / 5G (no requiere cable)
 - **Instalación**: Instantánea (solo enchufar el router)
 - **Mejor uso**: Zonas sin fibra o alquileres temporales
-- **Velocidad real**: 20-150 Mbps según cobertura de torre celular
+- **Velocidad real**: variable; depende de la torre y de la congestión de la celda
 
 Telcel Hogar es una alternativa de internet fijo que no necesita fibra ni cable: usa la red móvil de Telcel (4G LTE y 5G). Esto lo hace ideal para zonas donde los proveedores tradicionales no llegan, o para personas que necesitan internet inmediato sin esperar instalación técnica. Pero tiene limitaciones importantes que debes conocer antes de contratar.
 
@@ -36,6 +36,8 @@ Telcel Hogar es una alternativa de internet fijo que no necesita fibra ni cable:
 | Hogar 100 | 50-100 Mbps | $599 | 4G/5G | "Ilimitado"* |
 | Hogar Ilimitado | Hasta 150 Mbps | $799 | 5G (donde haya) | "Ilimitado"* |
 | Hogar Premium | Hasta 200 Mbps | $999 | 5G SA | "Ilimitado"* |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 *\*"Ilimitado" puede tener reducción de velocidad tras 250-500 GB/mes*
 
@@ -131,15 +133,7 @@ La calidad de Telcel Hogar depende completamente de la cobertura de la red Telce
 
 ### Velocidad real reportada por usuarios
 
-Basado en Speedtest y reseñas de usuarios (2024-2026):
-
-| Plan | Velocidad prometida | Velocidad real promedio | % de lo prometido |
-|------|-------------------|------------------------|-------------------|
-| Hogar 50 | 20-50 Mbps | 30-40 Mbps | 60-80% |
-| Hogar 100 | 50-100 Mbps | 50-70 Mbps | 50-70% |
-| Hogar Ilimitado | Hasta 150 Mbps | 70-120 Mbps | 47-80% |
-
-**Conclusión**: La velocidad real de Telcel Hogar típicamente está en el rango bajo del prometido. Esto es normal en internet inalámbrico: la velocidad "hasta X" significa el máximo teórico, no lo que recibirás consistentemente.
+No publicamos una tabla de "velocidad real" por plan: no hacemos mediciones de campo ([metodología](/metodologia.html)). En internet inalámbrico fijo la velocidad depende sobre todo de la torre y de la congestión de la celda, así que lo que recibas puede ser bastante menor que el máximo anunciado; mídelo en tu dirección con [Conoce tu velocidad, del IFT](https://www.ift.org.mx/conocetuvelocidad/).
 
 
 ## Ventajas y desventajas de Telcel Hogar
@@ -180,7 +174,7 @@ El mercado de internet en México ha cambiado significativamente en los últimos
 
 Sin embargo, todavía existen problemas comunes en el mercado:
 
-1. **Promociones engañosas**: Los precios suben 30-50% después del periodo promocional
+1. **Promociones engañosas**: el precio sube de forma notable al terminar el periodo promocional
 2. **Velocidad real vs contratada**: Muchos usuarios reciben menos de lo que pagan
 3. **Soporte técnico deficiente**: Tiempos de espera largos y resolución lenta
 4. **Cobertura desigual**: La calidad varía enormemente entre zonas de la misma ciudad
@@ -211,3 +205,11 @@ La fibra óptica es casi siempre mejor: mayor velocidad, menor latencia, mayor e
 {{< faq "¿Por qué mi Telcel Hogar es lento?" >}}
 Las causas más comunes: 1) mala cobertura de torre celular en tu ubicación (verifica con tu celular), 2) el router está dentro de paredes gruesas que bloquean señal (ubícalo cerca de ventana), 3) saturación de la torre en horas pico, 4) has superado el límite de datos y tu velocidad fue depriorizada. Mide con tu celular Telcel para comparar.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telcel.** [Sitio oficial](https://www.telcel.com/): planes y cobertura de Telcel Hogar (precio vigente y disponibilidad por dirección).
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

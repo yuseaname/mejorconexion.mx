@@ -37,7 +37,7 @@ Megacable es una de las opciones más accesibles de internet en México, pero su
 | Avanzado | 300 Mbps | 15-20 Mbps | $449 | $599 | Para familias |
 | Premium | 600 Mbps | 20-30 Mbps | $799 | $999 | Alta velocidad |
 
-**Nota crítica**: Los precios promocionales suben 20-40% después de 6-12 meses. Siempre pregunta por el precio regular antes de firmar. El precio regular puede llegar a ser 40-50% más alto que el promocional.
+**Nota crítica**: los precios promocionales suelen subir de forma notable después de 6-12 meses. Siempre pregunta por el precio regular antes de firmar. El precio regular puede llegar a ser 40-50% más alto que el promocional.
 
 ### Lo que Megacable no te dice
 

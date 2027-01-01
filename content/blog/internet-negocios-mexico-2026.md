@@ -81,6 +81,8 @@ Un negocio necesita internet que funcione de 9 AM a 9 PM sin interrupciones. Si 
 | Dedicado (fibra empresarial) | $2,000-$10,000 MXN/mes | SLA, simétrico | Caro |
 | 4G fijo como respaldo | $200-$400 MXN/mes | Siempre disponible | Velocidad limitada |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Los precios cambian constantemente — consulta la tarifa vigente directamente en los sitios oficiales de cada proveedor.
 
 Para negocios pequeños, un plan residencial de fibra suele bastar. Para negocios medianos que no pueden tolerar caídas, considera un plan empresarial o un respaldo de 4G fijo.
@@ -151,4 +153,13 @@ Consulta con tu contador. El internet de un negocio suele ser deducible si está
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html)
 
+## Fuentes
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

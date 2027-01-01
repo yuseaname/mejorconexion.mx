@@ -80,7 +80,7 @@ Los precios cambian constantemente — consulta la tarifa vigente directamente c
 | Totalplay Max 1000 | 1000 Mbps + TV + Netflix + Disney+ | $1,299/mes | $1,599/mes |
 
 **Notas importantes:**
-- Los precios son promocionales y suben 20-40% después de 6-12 meses.
+- Los precios son promocionales y suelen subir de forma notable después de 6-12 meses.
 - La velocidad de subida es cercana a la simétrica (50-80% de la bajada), mucho mejor que en HFC.
 - Algunos paquetes incluyen TV (Totalplay TV), Netflix, Disney+ y teléfono.
 - La instalación suele ser gratuita en promo.
@@ -109,7 +109,7 @@ Los precios cambian constantemente — consulta la tarifa vigente directamente c
 ### Desventajas
 
 - **Cobertura limitada** a ciudades principales (no llega a todas las zonas). Aproximadamente 25% del país.
-- **Precio puede subir** después de promoción (20-40% más).
+- **El precio puede subir** de forma notable después de la promoción.
 - **Algunos reportes de problemas** de facturación y cobros no solicitados.
 - **Router entregado puede ser básico** (puedes usar el propio en modo bridge).
 - **Atención al cliente** con quejas en redes sociales (documenta todo).

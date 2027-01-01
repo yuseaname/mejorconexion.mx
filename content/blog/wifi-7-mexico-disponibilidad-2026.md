@@ -18,7 +18,7 @@ keywords:
 
 ## Respuesta Rápida
 
-**El WiFi 7 (802.11be) está llegando a México en 2026 pero aún no es necesario para la mayoría de usuarios. Los primeros routers WiFi 7 ya están disponibles (TP-Link Archer BE550 a $5,500 MXN, ASUS RT-BE96U a $9,000 MXN), pero la mayoría de dispositivos (celulares, laptops) aún no soportan WiFi 7. Para 2026, WiFi 6 sigue siendo suficiente para el 99% de hogares. WiFi 7 vale la pena solo si: tienes plan Multi-Gigabit (2 Gbps+), necesitas VR/AR de alta capacidad, o quieres future-proofing para 5-7 años.**
+**El WiFi 7 (802.11be) está llegando a México en 2026 pero aún no es necesario para la mayoría de usuarios. Los primeros routers WiFi 7 ya están disponibles (TP-Link Archer BE550 a $5,500 MXN, ASUS RT-BE96U a $9,000 MXN), pero la mayoría de dispositivos (celulares, laptops) aún no soportan WiFi 7. Para 2026, WiFi 6 sigue siendo suficiente para la gran mayoría de los hogares. WiFi 7 vale la pena solo si: tienes plan Multi-Gigabit (2 Gbps+), necesitas VR/AR de alta capacidad, o quieres future-proofing para 5-7 años.**
 
 - **WiFi 7 duplica la velocidad de WiFi 6 (teóricamente 46 Gbps vs 9.6 Gbps) y reduce latencia 100x con MLO.**
 - **En México, ningún proveedor ofrece planes que necesiten WiFi 7 (máximo actual: 1 Gbps).**
@@ -47,7 +47,7 @@ WiFi 6 usa canales de hasta 160 MHz. WiFi 7 dobla eso a 320 MHz en la banda de 6
 
 ### 4. Modulación 4096-QAM
 
-WiFi 6 usa 1024-QAM. WiFi 7 usa 4096-QAM, que codifica 25% más datos por símbolo.
+WiFi 6 usa 1024-QAM. WiFi 7 usa 4096-QAM, que codifica 12 bits por símbolo (20% más que los 10 bits del 1024-QAM de WiFi 6).
 
 ### 5. MRU (Multi-Resource Unit)
 
@@ -64,6 +64,8 @@ Permite agregar fragmentos de ancho de banda disperso, mejorando eficiencia en e
 | **MLO** | No | No | Sí |
 | **Dispositivos soportados** | 2026: masivo | 2026: creciendo | 2026: muy pocos |
 | **Precio router MXN** | $1,500-$6,000 | $3,000-$7,000 | $5,500-$12,000 |
+
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
 
 ## Disponibilidad de WiFi 7 en México (2026)
 
@@ -121,7 +123,7 @@ La limitación actual: **pocos dispositivos aprovechan WiFi 7**. En México, los
 
 ### NO, para la mayoría de usuarios
 
-El 99% de los hogares mexicanos no necesita WiFi 7 en 2026 porque:
+La gran mayoría de los hogares mexicanos no necesita WiFi 7 en 2026 porque:
 
 1. **Los planes de internet son 1 Gbps máximo.** WiFi 7 da hasta 46 Gbps. No tienes internet que aproveche esa capacidad.
 2. **Pocos dispositivos soportan WiFi 7.** Tu Smart TV, consola y la mayoría de celulares usan WiFi 5 o WiFi 6.
@@ -187,7 +189,7 @@ Sí. WiFi 7 es retrocompatible: funciona con WiFi 6, 5 e incluso 4. Pero tus dis
 {{< /faq >}}
 
 {{< faq "¿Necesito WiFi 7 para Netflix 4K o gaming?" >}}
-No. WiFi 6 es más que suficiente para streaming 4K (necesita 25 Mbps) y gaming online. WiFi 7 solo aporta valor si tienes plan Multi-Gigabit o dispositivos WiFi 7 con MLO. Para el 99% de hogares mexicanos, WiFi 6 basta.
+No. WiFi 6 es más que suficiente para streaming 4K (necesita 25 Mbps) y gaming online. WiFi 7 solo aporta valor si tienes plan Multi-Gigabit o dispositivos WiFi 7 con MLO. Para la gran mayoría de los hogares mexicanos, WiFi 6 basta.
 {{< /faq >}}
 
 {{< faq "¿Cuándo bajará de precio WiFi 7 en México?" >}}
@@ -201,3 +203,10 @@ Sí, parcialmente. El iPhone 16 Pro/Pro Max tienen chip WiFi 7 y Apple lo activ�
 {{< faq "¿WiFi 7 reduce el ping en juegos online?" >}}
 Sí, con MLO. Si tienes un router WiFi 7 y un dispositivo WiFi 7, MLO reduce los picos de latencia y la pérdida de paquetes. En entornos con interferencia, puede bajar el ping de 50-80 ms a 20-30 ms. Pero necesitas ambos extremos WiFi 7, y la mayoría de gamers siguen recomendando cable Ethernet como primera opción.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Wi-Fi Alliance.** [Descubre el Wi-Fi](https://www.wi-fi.org/discover-wi-fi): referencia de las generaciones del estándar.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -107,10 +107,10 @@ Los planes más baratos suelen ser en cable coaxial o 4G, que pueden degradarse 
 
 | Tecnología | Estabilidad en horario pico | Latencia típica |
 |---|---|---|
-| Fibra (rara en este precio) | Alta | 10-20 ms |
-| Cable coaxial | Media (puede bajar 20-40%) | 20-50 ms |
-| 4G fijo | Media-baja | 30-80 ms |
-| WISP | Variable | 40-100 ms |
+| Fibra (rara en este precio) | Alta | La más baja |
+| Cable coaxial | Media: puede caer en horas pico | Media |
+| 4G fijo | Media-baja: depende de la celda | Media-alta |
+| WISP | Variable: depende del enlace | Variable |
 
 Si necesitas estabilidad constante (para trabajo remoto o gaming), la fibra es mejor, aunque suele costar más de $300 MXN/mes.
 

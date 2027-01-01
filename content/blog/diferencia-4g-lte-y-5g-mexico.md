@@ -90,6 +90,8 @@ No todos los celulares soportan 5G. Necesitas un equipo relativamente reciente:
 | Apple | iPhone 12 y posteriores | $15,000-$30,000 MXN |
 | Google | Pixel 6a, 7, 7a, 8, 8 Pro | $8,000-$20,000 MXN |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Un plan que incluya 5G
 
 | Operador | Plan mínimo con 5G | Precio/mes | Notas |
@@ -166,5 +168,12 @@ Sí, necesitas un celular compatible con 5G. Modelos como iPhone 12+, Samsung Ga
 {{< /faq >}}
 
 {{< faq "¿El 5G consume más batería en el celular?" >}}
-Sí, el 5G consume aproximadamente 10-20% más batería que el 4G LTE en 2026. Esto mejora con cada generación de celulares, pero sigue siendo un factor a considerar. Si la batería es prioritaria, puedes forzar 4G LTE en la configuración de red del celular.
+Sí, el 5G tiende a consumir algo más de batería que el 4G LTE, sobre todo con señal débil. Esto mejora con cada generación de celulares, pero sigue siendo un factor a considerar. Si la batería es prioritaria, puedes forzar 4G LTE en la configuración de red del celular.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

@@ -20,7 +20,7 @@ keywords:
 
 **Para la mayoría de hogares en México, un cable Ethernet Cat6 es la mejor opción: soporta 1 Gbps hasta 100 metros y 10 Gbps hasta 55 m, es económico ($50-$150 MXN) y suficiente para cualquier plan de internet actual. Cat7 y Cat8 son sobreingeniería para uso doméstico, solo útiles si tienes un NAS, servidores o equipos Multi-Gigabit (2.5/5/10 Gbps). Compra cables de marcas reconocidas (TP-Link, Cable Matters, Amazon Basics) y no de marcas desconocidas: los cables falsificados no cumplen las especificaciones.**
 
-- **Para 1 Gbps (99% de los hogares mexicanos): Cat6 UTP es más que suficiente.**
+- **Para 1 Gbps (la gran mayoría de los hogares mexicanos): Cat6 UTP es más que suficiente.**
 - **Para 2.5/5/10 Gbps (NAS, gaming profesional): Cat6 a corta distancia o Cat6A/Cat7.**
 - **Evita Cat8 para casa: es rígido, caro y no aporta nada sobre Cat6 a 1 Gbps.**
 
@@ -36,6 +36,8 @@ Relacionado: [switch Ethernet para casa](/blog/switch-ethernet-casa-mexico.html)
 | **Cat7** | 10 Gbps | 100 m | 600 MHz | $40-$70 | Servidores, gaming 10G |
 | **Cat8** | 25/40 Gbps | 30 m | 2000 MHz | $80-$150 | Datacenter, sobrekill casa |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### Lo que necesitas saber
 
 **Para planes de internet en México de 2026:**
@@ -44,7 +46,7 @@ Relacionado: [switch Ethernet para casa](/blog/switch-ethernet-casa-mexico.html)
 - **Totalplay 200-1000 Mbps:** Cat6 suficiente
 - **Multi-Gigabit (>1 Gbps):** Cat6A o superior
 
-**El 99% de los hogares mexicanos** no necesita más que **Cat6**.
+**La gran mayoría de los hogares mexicanos** no necesita más que **Cat6**.
 
 ## Tipos de blindaje: UTP, FTP, STP, SFTP
 
@@ -61,7 +63,7 @@ Relacionado: [switch Ethernet para casa](/blog/switch-ethernet-casa-mexico.html)
 
 ### Compra Cat6 si:
 
-- Tu plan de internet es **1 Gbps o menos** (99% de los hogares)
+- Tu plan de internet es **1 Gbps o menos** (la gran mayoría de los hogares)
 - Conectas: Smart TV, consola, PC, router, access point
 - Quieres buena relación calidad-precio
 - No necesitas cables largos (Cat6 da 10 Gbps hasta 55 m)
@@ -223,3 +225,9 @@ Ligeramente. Los cables planos no tienen el trenzado completo de pares que prote
 {{< faq "¿Cada cuánto debo cambiar mis cables Ethernet?" >}}
 Los cables Ethernet no "caducan". Si funcionan bien, no los cambies. Solo cámbialos si: el clip está roto, el cable está dañado físicamente, notas pérdida de paquetes, o quieres upgrade a una categoría superior (ej: de Cat5e a Cat6).
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.

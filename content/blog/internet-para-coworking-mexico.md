@@ -75,6 +75,8 @@ Para entender el consumo, lee [cuánta velocidad de internet necesitas](/blog/cu
 | Totalplay Empresas 1 Gbps | 1 Gbps con SLA | $1,500-$3,000/mes | Coworking mediano |
 | Totalplay Empresas multi-Gbps | 2-10 Gbps con SLA | $3,000-$10,000/mes | Coworking grande |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 ### 2. Telmex Negocios / Axtel (enlaces dedicados)
 
 **Por qué:** SLA estricto, ideal como proveedor secundario para redundancia.
@@ -174,7 +176,7 @@ Los planes residenciales no garantizan uptime. **Planes empresariales con SLA 99
 
 ## Cómo calcular el retorno de inversión
 
-Un coworking con 50 puestos a $4,000 MXN/mes cada uno genera $200,000 MXN/mes. Invertir $3,000-$5,000 MXN/mes en internet empresarial de calidad es solo el 1.5-2.5% de los ingresos. Y protege el 100% del negocio: si el internet falla, los miembros se van.
+Un coworking con 50 puestos a $4,000 MXN/mes cada uno genera $200,000 MXN/mes. Invertir unos $3,000-$5,000 MXN/mes en internet empresarial de calidad suele ser una fracción pequeña de los ingresos de un coworking mediano. Y protege el 100% del negocio: si el internet falla, los miembros se van.
 
 ## Preguntas Frecuentes
 
@@ -197,3 +199,14 @@ Access points WiFi 6 empresariales (Ubiquiti UniFi, Aruba Instant On, Ruckus): 1
 {{< faq "¿Puedo usar planes residenciales para mi coworking?" >}}
 Para coworkings muy pequeños (10-20 puestos), los planes residenciales de fibra simétrica de Totalplay (1 Gbps) pueden funcionar temporalmente. Pero sin SLA, sin redundancia y con soporte limitado. Para coworkings serios, invierte en planes empresariales con SLA desde el día 1.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/): inconformidades por proveedor y quejas.

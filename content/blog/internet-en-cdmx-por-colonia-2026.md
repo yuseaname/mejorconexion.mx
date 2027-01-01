@@ -18,7 +18,7 @@ image: "/images/internet-cdmx-por-zona-2026.webp"
 
 ## Respuesta Rápida
 
-**Las mejores opciones de internet en CDMX (2026) son Totalplay (fibra óptica, $599 a 300 Mbps) para alcaldías céntricas como Polanco, Roma, Condesa y Del Valle; Telmex Infinitum ($399 a 100 Mbps) para cobertura universal en toda la ciudad; e Izzi ($449 a 200 Mbps) donde Totalplay no tiene fibra. Megacable ($299 a 100 Mbps) es la opción económica en alcaldías periféricas. La cobertura de fibra llega a 90% de la CDMX, pero la calidad varía por alcaldía.**
+**Las mejores opciones de internet en CDMX (2026) son Totalplay (fibra óptica, $599 a 300 Mbps) para alcaldías céntricas como Polanco, Roma, Condesa y Del Valle; Telmex Infinitum ($399 a 100 Mbps) para cobertura universal en toda la ciudad; e Izzi ($449 a 200 Mbps) donde Totalplay no tiene fibra. Megacable ($299 a 100 Mbps) es la opción económica en alcaldías periféricas. La fibra tiene amplia presencia en la CDMX, pero la calidad varía por alcaldía.**
 
 - **Mejor proveedor en zona centro:** Totalplay (fibra simétrica, 5-12 ms de latencia)
 - **Mejor cobertura universal:** Telmex Infinitum (cubre toda la CDMX, pero calidad varía)
@@ -50,7 +50,7 @@ La cobertura de fibra óptica varía significativamente por alcaldía. Esta tabl
 | Cuajimalpa | ⚠️ Moderada | ✅ Moderada | ⚠️ Limitada | ❌ Nula | Limitada |
 | Venustiano Carranza | ✅ Buena | ✅ Excelente | ✅ Buena | ⚠️ Limitada | Buena |
 
-> **Nota:** Esta tabla se basa en datos de cobertura recopilados en 2026. La cobertura puede cambiar a medida que los proveedores expanden sus redes. Verifica siempre con tu código postal antes de contratar.
+> **Nota:** esta tabla es una guía orientativa por alcaldía a partir de la presencia comercial de cada proveedor; no son mediciones nuestras. La cobertura exacta se verifica con tu dirección en el sitio de cada proveedor. La cobertura puede cambiar a medida que los proveedores expanden sus redes. Verifica siempre con tu código postal antes de contratar.
 
 ## Mejores opciones por zona específica
 
@@ -107,6 +107,8 @@ Estas alcaldías rurales del sur de la ciudad tienen la cobertura más limitada.
 | Izzi | 200 Mbps | $449/mes | Cable/fibra | Buen paquete con TV |
 | Megacable | 100 Mbps | $299/mes | Cable/fibra | Opción más económica |
 
+*Precios de lista orientativos publicados por cada proveedor (consulta de 2026); confirma el precio vigente en su sitio oficial antes de contratar.*
+
 Para comparar más proveedores, lee [Izzi vs Totalplay vs Telmex](/blog/izzi-vs-totalplay-vs-telmex-2026.html).
 
 ## Consejos para elegir internet en CDMX
@@ -136,6 +138,19 @@ La mayoría de proveedores ofrece promociones de bienvenida (6-12 meses a precio
 
 Si vives en un edificio o condominio en CDMX, hay consideraciones especiales. Muchos edificios tienen acuerdos exclusivos con un proveedor, lo que limita tus opciones. Verifica con la administración del edificio qué proveedores están permitidos antes de contratar. En edificios nuevos, es común que tengan pre-instalación de fibra de Totalplay o Telmex. En edificios más antiguos, la opción puede limitarse a Telmex con cobre o Izzi por coaxial.
 
+## Cobertura móvil en la Ciudad de México (datos oficiales CRT, 2T 2026)
+
+Lo que sigue no es una opinión: es la cobertura **garantizada** (zona donde el operador debe cumplir los índices de calidad del regulador) que la Comisión Reguladora de Telecomunicaciones reporta para la Ciudad de México en su informe *Quién es quién en cobertura móvil en México*, segundo trimestre de 2026. Mide **población con red móvil**, no internet fijo en tu calle.
+
+| Red | Cobertura garantizada en la Ciudad de México |
+|---|---|
+| **Telcel 4G** | 99.87% |
+| **AT&T 4G** | 99.20% |
+| **Movistar 4G** | 99.31% |
+| **Telcel 5G garantizada** | 37.74% |
+
+Para internet en casa la pregunta distinta es qué tecnología (fibra, cable, cobre) llega a tu dirección: se verifica con cada proveedor, no con esta tabla. El desglose nacional completo está en nuestra [página de datos de cobertura móvil 2T 2026](/blog/indice-calidad-internet-mexico-2026.html).
+
 ## Preguntas Frecuentes
 
 {{< faq "¿Cuál es el mejor internet en CDMX en 2026?" >}}
@@ -153,3 +168,14 @@ Depende de la zona. En alcaldías céntricas (Cuauhtémoc, Miguel Hidalgo, Benit
 {{< faq "¿Megacable es buena opción en CDMX?" >}}
 Megacable es la opción más económica ($299/mes a 100 Mbps) pero su calidad varía mucho por zona. En algunas colonias funciona bien; en otras tiene problemas de lentitud en horas pico. Si el precio es tu prioridad, vale la pena probarlo; si necesitas estabilidad, prefiere fibra de Totalplay o Telmex.
 {{< /faq >}}
+
+## Fuentes
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía; las promociones cambian, confirma el precio vigente antes de contratar ([metodología](/metodologia.html)).
+
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento oficial](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)).
+-   **Telmex** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente y cobertura por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente y cobertura por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión.
