@@ -25,7 +25,7 @@ keywords:
 - **Internet simétrico (misma velocidad de subida y bajada) reduce videollamadas congeladas y mejora subida de archivos.**
 - **Contrata plan con velocidad de subida de al menos 25 Mbps y configura QoS para priorizar tu laptop en el router.**
 
-Para más detalle, consulta [comparar planes home office](/blog/mejor-internet-home-office-mexico-2026.html).
+Para más detalle, consulta [comparar planes home office](/internet-en-casa/internet-para-home-office-mexico.html).
 <div>
 
 Para trabajar desde casa no basta con "muchos megas". Lo que importa es estabilidad, subida y buena red interna. Aquí tienes una guía práctica para que tus videollamadas y archivos funcionen sin cortes.

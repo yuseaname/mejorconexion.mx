@@ -223,7 +223,7 @@ Sí. Una hora de hotspot con uso intensivo drena 15–25% de batería. Por eso t
 Técnicamente sí donde hay cobertura. Si tu hora caída vale más que el costo prorrateado, vale. Si vale menos, hay opciones terrestres más baratas.
 
 **¿Vale la pena un plan empresarial para tener SLA y respaldo?**
-Depende de cuánto te cuesta cada hora caída y cuántos empleados dependen del enlace. Un plan empresarial con SLA del 99.5% en México cuesta desde $1,500 MXN/mes e incluye segundo enlace, IP fija y soporte prioritario. Se justifica en negocios con TPV, clínicas o estudios. Para un freelancer solo, un segundo proveedor residencial te da 90% del beneficio a 30% del costo. El desglose completo está en [diferencia internet residencial y empresarial México](/blog/diferencia-internet-residencial-empresarial-mexico.html).
+Depende de cuánto te cuesta cada hora caída y cuántos empleados dependen del enlace. Un plan empresarial con SLA del 99.5% en México cuesta desde $1,500 MXN/mes e incluye segundo enlace, IP fija y soporte prioritario. Se justifica en negocios con TPV, clínicas o estudios. Para un freelancer solo, un segundo proveedor residencial te da 90% del beneficio a 30% del costo. El desglose completo está en [diferencia internet residencial y empresarial México](/blog/internet-negocios-mexico-2026.html).
 
 **¿Mi módem del proveedor puede hacer failover solo?**
 Generalmente no. Los módems/ONT de Telmex, Izzi, Totalplay y Megacable están cerrados: terminan la conexión pero no tienen interfaz de configuración de failover. Para failover automático necesitas tu propio router entre el módem del proveedor y tus dispositivos.

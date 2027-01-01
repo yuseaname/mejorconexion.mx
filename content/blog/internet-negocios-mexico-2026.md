@@ -16,6 +16,7 @@ keywords:
   - "totalplay vs telmex vs izzi"
   - "internet economico"
 
+aliases: ["/blog/diferencia-internet-residencial-empresarial-mexico.html"]
 ---
 
 ## Respuesta Rápida

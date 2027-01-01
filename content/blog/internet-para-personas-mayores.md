@@ -16,6 +16,7 @@ keywords:
   - "totalplay vs telmex vs izzi"
   - "wifi mesh mexico"
 
+aliases: ["/blog/internet-para-jubilados-pensionados-mexico.html"]
 ---
 
 ## Respuesta Rápida

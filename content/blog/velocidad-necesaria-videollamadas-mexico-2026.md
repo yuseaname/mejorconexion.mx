@@ -25,7 +25,7 @@ keywords:
 - **Videollamada 1-a-1 en HD: 3-4 Mbps subida; grupal 10 personas: 6-8 Mbps subida; HD+: 8-10 Mbps.**
 - **Conecta tu laptop por cable Ethernet al router antes de una llamada importante y cierra otras descargas.**
 
-Para más detalle, consulta [elegir internet para home office](/blog/mejor-internet-home-office-mexico-2026.html).
+Para más detalle, consulta [elegir internet para home office](/internet-en-casa/internet-para-home-office-mexico.html).
 
 
 ## Preguntas Frecuentes

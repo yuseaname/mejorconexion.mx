@@ -226,4 +226,10 @@ Depende del contrato. Si hay plazo forzoso (12-24 meses), cancelar antes genera 
 
 **Última actualización:** agosto de 2026 • [Metodología](/metodologia.html) • Fuentes: [Izzi](https://www.izzi.mx)
 
+## Fuentes y fecha de los precios
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía. Las promociones y precios regulares cambian con frecuencia y la disponibilidad depende de tu dirección: **confirma el precio vigente en el sitio oficial antes de contratar**. Nuestra [metodología](/metodologia.html) explica cómo tratamos precios y promociones.
+
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; los índices de calidad del servicio fijo se publican en el [sitio del IFT](https://www.ift.org.mx/).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/) para consultar inconformidades por proveedor y presentar una queja.

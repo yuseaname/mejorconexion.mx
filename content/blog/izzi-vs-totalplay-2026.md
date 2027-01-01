@@ -16,6 +16,7 @@ keywords:
   - "totalplay vs telmex vs izzi"
   - "internet economico"
 
+aliases: ["/blog/totalplay-vs-izzi-2026-comparativa.html"]
 ---
 
 ## Respuesta Rápida

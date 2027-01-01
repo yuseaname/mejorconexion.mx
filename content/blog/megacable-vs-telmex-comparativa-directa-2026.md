@@ -8,8 +8,7 @@ author_slug: "edgar-rangel"
 description: "Megacable vs Telmex en México 2026: tecnología, velocidad, estabilidad, precios en MXN, cobertura y cuál elegir según tu zona. Comparativa directa."
 draft: false
 image: "/images/generated/guide-megacable-vs-telmex.webp"
-aliases:
-  - /internet-en-casa/megacable-vs-telmex-comparativa.html
+aliases: ["/internet-en-casa/megacable-vs-telmex-comparativa.html", "/blog/telmex-vs-megacable-2026-comparativa.html"]
 keywords:
   - "internet lento mexico"
   - "internet barato mexico"

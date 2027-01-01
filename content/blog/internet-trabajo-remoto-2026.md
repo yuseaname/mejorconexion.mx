@@ -14,6 +14,7 @@ keywords:
   - "WFH internet México"
 draft: false
 image: "/images/generated/home-office-cdmx.webp"
+aliases: ["/blog/internet-para-trabajadores-digitales-nomadas-mexico.html"]
 ---
 
 ## Respuesta Rápida

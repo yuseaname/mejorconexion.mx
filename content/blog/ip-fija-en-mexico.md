@@ -134,7 +134,7 @@ La diferencia importa: algunos ofrecen la segunda opción sin cobrar extra; la p
 
 **Paso 4: pide la confirmación por escrito.** Sin esto, el ejecutivo puede decir "se la dimos" sin que figure, y te la cambian sin avisar.
 
-El desglose está en [diferencia entre internet residencial y empresarial en México](/blog/diferencia-internet-residencial-empresarial-mexico.html). Si tu uso es profesional, conviene irse directo al plan empresarial.
+El desglose está en [diferencia entre internet residencial y empresarial en México](/blog/internet-negocios-mexico-2026.html). Si tu uso es profesional, conviene irse directo al plan empresarial.
 
 ## Precios y Trampas (Lo Que Realmente Pagas)
 

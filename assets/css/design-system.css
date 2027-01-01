@@ -130,7 +130,7 @@
 
   /* Font sizes */
   --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.8125rem);
-  --text-sm: clamp(0.8125rem, 0.75rem + 0.3vw, 0.875rem);
+  --text-sm: 0.875rem; /* 2027-01-01 mobile QA: was clamp(0.8125rem, 0.75rem + 0.3vw, 0.875rem) = 13.17px at 390px; desktop already resolved to 0.875rem, so only mobile changes */
   --text-base: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
   --text-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);
   --text-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
@@ -1040,6 +1040,15 @@ details.deep-dive > summary:focus-visible { outline: 2px solid var(--brand-brigh
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   overflow: hidden;
+}
+/* 2027-01-01 mobile QA at 390px: comparison tables (506px wide) overflowed the page (scrollW 522)
+   because nothing wrapped them — on small screens the table itself becomes the scroll container. */
+@media (max-width: 640px) {
+  .article-content table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 .article-content th {
   background: var(--surface-3);

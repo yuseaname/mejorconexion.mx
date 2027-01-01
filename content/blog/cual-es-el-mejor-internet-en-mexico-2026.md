@@ -167,3 +167,14 @@ El mejor internet en México en 2026 depende de tus necesidades específicas:
 -   **Starlink:** La única opción real en zonas rurales
 
 **Recomendación final:** Si tienes fibra óptica disponible, elige Totalplay. Si no, evalúa izzi o Infinitum según tu zona y presupuesto.
+
+## Fuentes y fecha de los precios
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en agosto de 2026 al preparar esta guía. Las promociones y precios regulares cambian con frecuencia y la disponibilidad depende de tu dirección: **confirma el precio vigente en el sitio oficial antes de contratar**. Nuestra [metodología](/metodologia.html) explica cómo tratamos precios y promociones.
+
+-   **Telmex / Infinitum** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; los índices de calidad del servicio fijo se publican en el [sitio del IFT](https://www.ift.org.mx/).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/) para consultar inconformidades por proveedor y presentar una queja.

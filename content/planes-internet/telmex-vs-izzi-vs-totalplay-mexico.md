@@ -395,4 +395,13 @@ Vas a pagar de más sin sentir la mejora. Primero mejora la red interna y despu�
 
 La señal suele bajar en la noche. Pregunta a vecinos y haz pruebas en horario pico para confirmarlo.
 
+## Fuentes y fecha de los precios
 
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en agosto de 2026 al preparar esta guía. Las promociones y precios regulares cambian con frecuencia y la disponibilidad depende de tu dirección: **confirma el precio vigente en el sitio oficial antes de contratar**. Nuestra [metodología](/metodologia.html) explica cómo tratamos precios y promociones.
+
+-   **Telmex / Infinitum** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **CRT.** *Quién es quién en cobertura móvil en México, segundo trimestre de 2026* ([documento](https://portal.crt.gob.mx/docs-bin/carrusel-principal/documents/boletin-qeq-v2-t2-2026.pdf)): base de las cifras de cobertura móvil citadas.
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; los índices de calidad del servicio fijo se publican en el [sitio del IFT](https://www.ift.org.mx/).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/) para consultar inconformidades por proveedor y presentar una queja.

@@ -177,3 +177,13 @@ Sí, casi siempre. La fibra óptica ofrece: mejor velocidad, ping más bajo (10-
 {{< faq "¿Izzi va a migrar a fibra óptica pronto?" >}}
 Izzi ha comenzado a desplegar fibra en zonas nuevas y desarrollos recientes, pero la mayoría de su base de clientes sigue en coaxial. La migración completa a fibra tomará años y requiere inversión masiva en infraestructura. Si quieres fibra ahora mismo, Totalplay o Telmex (donde tengan fibra) son mejores opciones.
 {{< /faq >}}
+
+## Fuentes y fecha de los precios
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía. Las promociones y precios regulares cambian con frecuencia y la disponibilidad depende de tu dirección: **confirma el precio vigente en el sitio oficial antes de contratar**. Nuestra [metodología](/metodologia.html) explica cómo tratamos precios y promociones.
+
+-   **Totalplay** — [planes de internet](https://www.totalplay.com.mx/planes) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Izzi** — [planes de internet](https://www.izzi.mx/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **Telmex / Infinitum** — [planes de internet](https://telmex.com/personas/productos-y-servicios/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; los índices de calidad del servicio fijo se publican en el [sitio del IFT](https://www.ift.org.mx/).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/) para consultar inconformidades por proveedor y presentar una queja.

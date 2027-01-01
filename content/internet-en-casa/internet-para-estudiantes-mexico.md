@@ -16,6 +16,7 @@ keywords:
   - "totalplay vs telmex vs izzi"
   - "wifi mesh mexico"
 
+aliases: ["/blog/internet-para-estudiantes-universitarios-mexico.html"]
 ---
 
 ## Respuesta Rápida
@@ -105,6 +106,18 @@ Si vives con roomies, partir un plan bueno entre varios sale más barano que un 
 
 Si vas a cambiar de departamento o casa, verifica la cobertura del proveedor en la nueva dirección antes de mudarte. No asumas que si llega en tu colonia actual, también llega en la nueva.
 
+
+## Trucos para ahorrar en internet como estudiante
+
+1. **Plan sin contrato**: Si te mudas cada semestre, evita contratos de 12+ meses. Ver [internet sin contrato](/blog/internet-sin-contrato-mexico-2026.html).
+
+2. **Comparte el plan**: Dividir un plan de fibra entre dos o tres roommates suele costar mucho menos que un plan individual.
+
+3. **Usa datos móviles para móvil**: No gastes ancho de banda de casa en TikTok desde el celular. Usa tu plan de datos.
+
+4. **Horario de descargas**: Programa actualizaciones grandes (Steam, Windows) para la madrugada cuando la red está libre.
+
+5. **WiFi público**: Universidades, bibliotecas y cafeterías tienen WiFi gratuito para tareas pesadas.
 
 ## Checklist para estudiantes
 

@@ -16,6 +16,7 @@ keywords:
   - "totalplay vs telmex vs izzi"
   - "wifi mesh mexico"
 
+aliases: ["/blog/cuanto-cuesta-instalacion-internet-mexico.html", "/blog/cuanto-tarda-instalar-internet-mexico.html"]
 ---
 
 ## Respuesta Rápida
@@ -106,6 +107,14 @@ El técnico entrega un módem que se enchufa a la corriente. No requiere cablead
 4. **Pregunta qué hacer si se cae el servicio.** Anota el número de soporte.
 5. **No firmes el acta de instalación** hasta que hayas probado que el internet funciona.
 
+
+## Cómo acelerar la instalación
+
+1. **Contrata online**: Las solicitudes web suelen procesarse más rápido
+2. **Ten todo listo**: Comprobante de domicilio, INE, y acceso al edificio preparados
+3. **Llama para confirmar**: 24 horas después de contratar, llama para confirmar fecha
+4. **Pide fecha específica**: Algunos proveedores te dejan elegir día y ventana horaria
+5. **Verifica con el administrador**: Si vives en edificio, coordina con administración para acceso al cuarto de telecomunicaciones
 
 ## Después de la instalación: checklist
 

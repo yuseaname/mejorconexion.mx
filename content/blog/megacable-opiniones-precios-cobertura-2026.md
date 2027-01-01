@@ -238,3 +238,11 @@ Depende de tu contrato. Si firmaste con cláusula de permanencia (típicamente 1
 {{< faq "¿Megacable va a migrar a fibra óptica?" >}}
 Megacable ha comenzado a desplegar fibra en algunas zonas nuevas, pero la mayoría de su infraestructura sigue siendo coaxial. La migración completa a fibra tomará años y requiere inversión masiva. Si quieres fibra ahora mismo, Totalplay o Telmex (donde tengan fibra) son mejores opciones. Megacable puede tardar 3-5 años en tener cobertura significativa de fibra.
 {{< /faq >}}
+
+## Fuentes y fecha de los precios
+
+Los precios citados son de lista con IVA, publicados por cada proveedor en su sitio oficial y consultados en 2026 al preparar esta guía. Las promociones y precios regulares cambian con frecuencia y la disponibilidad depende de tu dirección: **confirma el precio vigente en el sitio oficial antes de contratar**. Nuestra [metodología](/metodologia.html) explica cómo tratamos precios y promociones.
+
+-   **Megacable** — [planes de internet](https://www.megacable.com.mx/internet) oficiales (precio vigente, promociones y disponibilidad por dirección).
+-   **IFT / CRT.** [Conoce tu velocidad](https://www.ift.org.mx/conocetuvelocidad/): herramienta oficial para medir tu conexión; los índices de calidad del servicio fijo se publican en el [sitio del IFT](https://www.ift.org.mx/).
+-   **PROFECO.** [Portal](https://www.profeco.gob.mx/) y [Concilianet](https://concilianet.profeco.gob.mx/) para consultar inconformidades por proveedor y presentar una queja.
