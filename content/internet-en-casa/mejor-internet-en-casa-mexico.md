@@ -1,5 +1,5 @@
 ---
-title: "Mejor internet en casa en México (guía 2025)"
+title: "Mejor internet en casa en México (guía 2026)"
 slug: "mejor-internet-en-casa-mexico"
 date: 2026-01-01
 author: "Equipo Mejor Conexión"
@@ -60,7 +60,7 @@ Muchas veces sí. Si el router que entregan es básico, usar el tuyo con Wi-Fi 5
 {{< /faq >}}
 
 
-[Inicio](/) / [Internet en casa](/internet-en-casa/) / Mejor internet en casa en México
+[Inicio](/) / [Internet en casa](/internet-en-casa.html) / Mejor internet en casa en México
 
 
 Comparativa
@@ -71,7 +71,7 @@ Comparativa
 Aquí te explicamos sin rodeos cómo elegir: no se trata solo de "más megas", sino de estabilidad, tipo de red, soporte y letras chiquitas.
 
 
-[Validar por ciudad](/ciudades/) [Guía de Mbps](/blog/cuanta-velocidad-internet-necesitas-2026.html)
+[Validar por ciudad](/ciudades.html) [Guía de Mbps](/blog/cuanta-velocidad-internet-necesitas-2026.html)
 
 
 <figure class="hero-media" aria-label="Imagen editorial">
@@ -174,7 +174,7 @@ Guía nacional para elegir por zona y tecnología.
 ## Artículos relacionados
 
 
-[](/internet-en-casa/)
+[](/internet-en-casa.html)
 
 ### Internet en casa
 
@@ -196,6 +196,6 @@ Pasos reales para mejorar señal en casa.
 ------------------------------------------------------------------------
 
 
-**Última actualización:** 27 de diciembre de 2025 • [Cómo hacemos las comparativas](/metodologia.html) • [Ver ciudades](/ciudades/)
+**Última actualización:** 27 de diciembre de 2025 • [Cómo hacemos las comparativas](/metodologia.html) • [Ver ciudades](/ciudades.html)
 
 

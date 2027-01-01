@@ -5,28 +5,15 @@ description: "Cobertura y opciones de internet por ciudad en México: qué prove
 draft: false
 ---
 
-
 [Inicio](/) / Ciudades
-
 
 Cobertura y realidad local
 
-
-# Ciudades {#ciudades .page-title}
-
-
 En México, "sí hay cobertura" no siempre significa "te va a jalar bien". Aquí juntamos guías por ciudad para que elijas con cabeza (y no con coraje).
-
-
-<figure class="hero-media" aria-label="Imagen editorial">
-<img src="/assets/images/homepage/home-city-man-balcony-phone.webp" decoding="async" data-fetchpriority="high" loading="eager" width="1200" height="900" alt="Imagen editorial de ciudad en México" />
-<figcaption>La calidad cambia por colonia, calle y edificio.</figcaption>
-</figure>
-
 
 El hub de **ciudades** junta guías locales porque en México la experiencia cambia por colonia, edificio y tipo de vivienda. Esta sección es para quienes se mudan, comparan proveedores o buscan confirmar cobertura real antes de firmar. Aquí no vas a ver "promesas mágicas": vas a ver criterios prácticos, ejemplos por zona y qué preguntas hacer para evitar sorpresas con velocidad real, latencia/ping y estabilidad de Wi‑Fi.
 
-Para usar este hub de **ciudades** con provecho: elige tu ciudad, revisa el panorama local y luego cruza con información general. Si necesitas una visión nacional, abre [mejor internet en México](/internet-en-casa/mejor-internet-mexico.html) y compárala con lo local. Si tu problema es lentitud o cortes, apóyate en [qué hacer si el internet está lento](/guias/que-hacer-si-internet-lento.html). Y si aún no defines tu plan, el directorio completo está en [cobertura por ciudad](/cobertura/).
+Para usar este hub de **ciudades** con provecho: elige tu ciudad, revisa el panorama local y luego cruza con información general. Si necesitas una visión nacional, abre [mejor internet en México](/internet-en-casa/mejor-internet-mexico.html) y compárala con lo local. Si tu problema es lentitud o cortes, apóyate en [qué hacer si el internet está lento](/guias/que-hacer-si-internet-lento.html). Y si aún no defines tu plan, el directorio completo está en [cobertura por ciudad](/cobertura.html).
 
 En este hub encontrarás guías por ciudad, checklist de contratación, señales comunes de saturación y recomendaciones por tipo de uso (home office, streaming, estudiantes). El foco es México y la vida real: horarios pico, edificios con cableado viejo, zonas con fibra y zonas donde el coaxial o el inalámbrico fijo son lo que hay. La idea es que tomes decisiones informadas y con expectativas realistas.
 
@@ -42,69 +29,43 @@ Además de la cobertura, estas guías te ayudan a entender detalles prácticos: 
 
 **Nota sin humo:** no hay un "mejor proveedor" universal; lo que importa es lo que funciona en tu zona.
 
-
 ## ¿Para quién es? {#para-quién-es style="margin:0 0 8px"}
 
 Para quienes se mudan, cambian de proveedor o quieren validar cobertura real por colonia.
-
 
 ## Cómo usarlo {#cómo-usarlo style="margin:0 0 8px"}
 
 Elige tu ciudad, revisa el checklist y luego confirma con vecinos y pruebas en horario pico.
 
-
 ## Qué cubrimos {#qué-cubrimos style="margin:0 0 8px"}
 
 Guías locales, diferencias por zona, y enlaces a comparativas nacionales y guías rápidas.
 
-
 ## Ciudades principales
 
-
-[](/cobertura/mejor-internet-cdmx.html)
-
-### CDMX
-
+### [CDMX](/cobertura/mejor-internet-cdmx.html) {#mejor-internet-cdmx}
 Qué conviene por zona y checklist antes de contratar.
 
-[](/cobertura/guadalajara/)
-
-### Guadalajara
-
+### [Guadalajara](/cobertura/guadalajara.html) {#guadalajara}
 Checklist local y recomendaciones por zona.
 
-[](/cobertura/monterrey/)
-
-### Monterrey
-
+### [Monterrey](/cobertura/monterrey.html) {#monterrey}
 Opciones por uso real y validación local.
 
-[](/cobertura/puebla/)
-
-### Puebla
-
+### [Puebla](/cobertura/puebla.html) {#puebla}
 Panorama local con checklist práctico.
 
-[](/cobertura/queretaro/)
-
-### Querétaro
-
+### [Querétaro](/cobertura/queretaro.html) {#queretaro}
 Recomendaciones por fraccionamiento y tipo de vivienda.
 
-[](/cobertura/)
-
-### Cobertura por ciudad
-
+### [Cobertura por ciudad](/cobertura.html) {#cobertura}
 Directorio completo con todas las guías locales disponibles.
 
-
 ## Antes de contratar en cualquier ciudad
-
 
 **Regla de oro:** valida con vecinos y prueba en horario pico. En serio, eso te evita el 80% de malas decisiones.
 
 Lecturas clave: [mejor internet en casa](/blog/mejor-internet-casa-mexico-2026.html) y [cuántos Mbps necesitas](/blog/cuanta-velocidad-internet-necesitas-2026.html).
-
 
 ------------------------------------------------------------------------
 

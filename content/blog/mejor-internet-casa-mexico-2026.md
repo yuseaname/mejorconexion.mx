@@ -26,11 +26,8 @@ Esta guía está diseñada para ayudarte a elegir con criterio real, no con mark
 
 También enlazamos el cluster estratégico para que tomes decisiones más precisas:
 
-<figure class="article-image">
-  <img src="./images/mejor-internet-casa-mexico-2026/01-hero.png" alt="Familia usando internet en casa en México" loading="lazy" decoding="async" width="1200" height="630" />
-</figure>
 - Comparativa específica por marca: [Izzi vs Totalplay vs Telmex en 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
-- Costo real y letra chiquita: [Cuánto cuesta el internet en México en 2026](./cuanto-cuesta-internet-en-mexico-2026)
+- Costo real y letra chiquita: [Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)
 
 ## Empieza por tu situación
 
@@ -42,7 +39,7 @@ Esta guía es larga porque cubre todo el proceso. Si tienes prisa, ve directo a 
 - **<a href="#d-presupuesto-controlado" data-intent-path="presupuesto-bajo">Presupuesto bajo</a>** — precio final con equipo y sin promociones trampa.
 - **<a href="#3-cobertura-por-colonia-el-filtro-más-importante" data-intent-path="cobertura-colonia">Cobertura rural o por colonia</a>** — primero confirma qué llega a tu dirección.
 
-Si no sabes cuánta velocidad necesitas, usa la [calculadora de Mbps](/herramientas/calculadora-velocidad-internet/).
+Si no sabes cuánta velocidad necesitas, usa la [calculadora de Mbps](/herramientas/calculadora-velocidad-internet.html).
 
 ---
 
@@ -106,9 +103,6 @@ No decidas por campañas nacionales. Un proveedor puede funcionar excelente en u
 
 Si no hay buena cobertura en tu domicilio, todo lo demás deja de importar.
 
-<figure class="article-image">
-  <img src="./images/mejor-internet-casa-mexico-2026/02-cobertura.png" alt="Validación de cobertura por domicilio" loading="lazy" decoding="async" width="1200" height="630" />
-</figure>
 ---
 
 ## 4) Tecnología y desempeño: velocidad no es todo
@@ -157,7 +151,7 @@ Para comparar bien, suma:
 Esta fórmula te da una base justa para comparar proveedores.
 
 Si quieres ejemplos detallados, usa:  
-[Cuánto cuesta el internet en México en 2026](./cuanto-cuesta-internet-en-mexico-2026)
+[Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)
 
 ---
 
@@ -217,9 +211,6 @@ Califica a cada proveedor del 1 al 5 en los criterios que de verdad afectan tu d
 
 Si un proveedor empata, desempata por cobertura en tu colonia: es el criterio que nadie puede arreglar después.
 
-<figure class="article-image">
-  <img src="./images/mejor-internet-casa-mexico-2026/03-decision.png" alt="Decisión final comparando planes de internet" loading="lazy" decoding="async" width="1200" height="630" />
-</figure>
 ---
 
 ## 8) Errores más comunes al contratar internet
@@ -306,7 +297,7 @@ Si tomas la decisión con este método, reduces riesgos, evitas pagar de más y 
 Para continuar con la decisión final:
 
 - Comparativa directa: [Izzi vs Totalplay vs Telmex en 2026](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)
-- Costos detallados: [Cuánto cuesta el internet en México en 2026](./cuanto-cuesta-internet-en-mexico-2026)
+- Costos detallados: [Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)
 
 ---
 
@@ -447,7 +438,6 @@ Así tomas una decisión técnica, no emocional.
 
 ---
 
-
 </details>
 
 ## Glosario rápido (para comparar sin confusión)
@@ -474,7 +464,6 @@ Con este glosario, leer ofertas y contratos se vuelve mucho más claro.
 - Megacable ofertas/paquetes: https://ofertas.megacable.com.mx/p/td
 - PROFECO Concilianet: https://concilianet.profeco.gob.mx/Concilianet/comoconciliar.jsp
 
-
 ## Rango de velocidad según tu hogar
 
 | Perfil de consumo | Rango orientativo | Qué priorizar |
@@ -484,7 +473,6 @@ Con este glosario, leer ofertas y contratos se vuelve mucho más claro.
 | Exigente (home office + gaming) | 350-600+ Mbps | Estabilidad y latencia |
 
 Para aterrizar la elección según tu colonia, consulta nuestra [comparativa por tipo de uso](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html).
-
 
 ## Preguntas Frecuentes
 

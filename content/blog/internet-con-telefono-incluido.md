@@ -28,12 +28,6 @@ keywords:
 
 Para más detalle, consulta [/blog/internet-telmex-infinitum-planes-precios-2026/](/blog/internet-telmex-infinitum-planes-precios-2026.html).
 
-<figure class="article-image article-hero">
-<img src="./images/01-internet-con-teléfono-incluido/hero.webp" loading="eager" decoding="async" width="1200" height="630" alt="Planes de internet con teléfono incluido en México: comparativa de paquetes y costos" />
-</figure>
-
-# Planes de internet con teléfono incluido: ¿Vale la pena el paquete?
-
 En la era de la hiperconectividad, donde WhatsApp y las llamadas de celular dominan nuestra comunicación, surge una duda razonable para muchos hogares mexicanos: **¿Sigue teniendo sentido pagar por un plan de internet con teléfono fijo incluido?**
 
 A primera vista, parece un servicio del pasado. Sin embargo, las grandes operadoras en México (como Telmex, Totalplay e Izzi) siguen ofreciendo paquetes \"Triple Play\" (Internet + TV + Telefonía) con agresivas estrategias de marketing. En este artículo, analizaremos de forma objetandiva si este combo representa un ahorro real o si simplemente estás pagando por un servicio que terminará guardado en un cajón.
@@ -154,9 +148,7 @@ Si estás listo para contratar, no te dejes llevar solo por el precio. Sigue est
 
 ------------------------------------------------------------------------
 
-
 Si quieres confirmar si el paquete con teléfono te conviene frente a contratar solo internet, nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html) te ayuda a comparar con datos reales antes de firmar.
-
 
 ## Preguntas Frecuentes (FAQ)
 

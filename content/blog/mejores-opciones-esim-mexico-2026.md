@@ -158,7 +158,7 @@ Guía base: [qué es una eSIM](/blog/que-es-una-esim.html).
 
 La cobertura es lo más importante. Un plan barato con mala cobertura te sale caro en frustración.
 
-Antes de contratar, revisa la cobertura en tu ciudad y en las zonas donde realmente usas el celular. Guía útil: [cobertura](/cobertura/).
+Antes de contratar, revisa la cobertura en tu ciudad y en las zonas donde realmente usas el celular. Guía útil: [cobertura](/cobertura.html).
 
 
 ## Velocidad y uso justo
@@ -392,28 +392,16 @@ No es obligatoria, pero es útil para tener dos líneas o activar datos extra.
 ## Lecturas relacionadas
 
 
-[](/blog/que-es-una-esim.html)
-
-### Qué es una eSIM
-
+### [Qué es una eSIM](/blog/que-es-una-esim.html) {#que-es-una-esim}
 Cómo funciona y si te conviene.
 
-[](/blog/que-son-los-datos-moviles.html)
-
-### Qué son los datos móviles
-
+### [Qué son los datos móviles](/blog/que-son-los-datos-moviles.html) {#que-son-los-datos-moviles}
 Entender consumo real.
 
-[](/blog/cuantos-gb-necesitas-al-mes.html)
-
-### Cuántos GB necesitas
-
+### [Cuántos GB necesitas](/blog/cuantos-gb-necesitas-al-mes.html) {#cuantos-gb-necesitas-al-mes}
 Elegir plan con datos reales.
 
-[](/planes-moviles/)
-
-### Planes móviles
-
+### [Planes móviles](/planes-moviles.html) {#planes-moviles}
 Comparar opciones en México.
 
 

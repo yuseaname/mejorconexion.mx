@@ -11,8 +11,6 @@ image: "/images/cat-proveedores.webp"
 [Inicio](/) / Privacidad
 
 
-# Privacidad
-
 Queremos ser claros sobre qué datos se recopilan y por qué. Este sitio es estático y no requiere registro.
 
 
@@ -26,7 +24,7 @@ El proveedor de analítica puede usar cookies o tecnologías similares. Consulta
 
 Este sitio muestra anuncios de **Google AdSense**. Google, como proveedor externo, utiliza cookies (incluido el DART cookie) para mostrarte anuncios basados en tus visitas anteriores a este sitio o a otros sitios. Puedes desactivar la publicidad personalizada en la <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configuración de anuncios de Google</a> y consultar cómo Google usa los datos de publicidad en <https://policies.google.com/technologies/ads>.
 
-Todos los anuncios van etiquetados como "Publicidad", nunca se disfrazan como contenido y los anunciantes no influyen en nuestras comparaciones. Los anunciantes no reciben datos personales tuyos a través de este sitio.
+Todos los anuncios van etiquetados como "Anuncios", nunca se disfrazan como contenido y los anunciantes no influyen en nuestras comparaciones. Los anunciantes no reciben datos personales tuyos a través de este sitio.
 
 ## Contacto
 

@@ -74,8 +74,6 @@ Para profundizar en un proveedor específico, consulta nuestras guías detallada
 
 <div>
 
-# Telmex vs Izzi vs Totalplay: cuál te conviene según tu uso real (2026)
-
 Si estás entre Telmex, Izzi y Totalplay, la comparación que sí sirve no es "quién anuncia más", sino **qué tan bien se ajusta a tu vida real**. Aquí vas a encontrar una guía completa con criterios prácticos: estabilidad, subida, latencia, contrato, instalación, costos y señales de alerta.
 
 </div>
@@ -231,7 +229,7 @@ En México, la experiencia cambia por colonia. Dos vecinos pueden tener resultad
 -   Busca si hay reportes de saturación en tu zona.
 -   Confirma la tecnología disponible en tu calle.
 
-Si quieres aterrizar por ubicación, revisa: [guías por ciudad](/ciudades/).
+Si quieres aterrizar por ubicación, revisa: [guías por ciudad](/ciudades.html).
 
 
 ## Instalación y Wi‑Fi interno

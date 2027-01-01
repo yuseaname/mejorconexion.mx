@@ -30,8 +30,6 @@ Para más detalle, consulta [/blog/cable-coaxial-vs-fibra-optica/](/blog/cable-c
 
 <div>
 
-# Fibra óptica vs cable en México: diferencias reales y cuál conviene (2026)
-
 La comparación útil entre fibra óptica y cable no es "qué se ve más rápido", sino qué tan estable es, cómo se comporta en horario pico, qué tan buena es la subida y qué puedes esperar en tu zona. Esta guía está escrita en español mexicano y sin tecnicismos innecesarios.
 
 </div>
@@ -132,7 +130,7 @@ Dos vecinos con el mismo plan pueden tener experiencias distintas. Por eso es cl
 -   ¿Hay caídas frecuentes?
 -   ¿La instalación es buena?
 
-Si quieres aterrizar por ubicación: [guías por ciudad](/ciudades/).
+Si quieres aterrizar por ubicación: [guías por ciudad](/ciudades.html).
 
 
 ## Costo real y contrato: lo que casi nadie revisa
@@ -170,7 +168,7 @@ En México, la disponibilidad cambia por colonia e incluso por calle. Hay zonas 
 
 Si un proveedor te dice "sí hay fibra", pide que confirmen la dirección exacta. Y si puedes, pregunta a vecinos cómo se comporta en la noche. Esa información vale más que cualquier publicidad.
 
-Para aterrizar por ubicación, revisa: [guías por ciudad](/ciudades/).
+Para aterrizar por ubicación, revisa: [guías por ciudad](/ciudades.html).
 
 
 ## Instalación: la parte que define la experiencia

@@ -19,8 +19,6 @@ keywords:
 ---
 <div>
 
-# Qué plan de internet necesitas en casa según cuántas personas son (2026)
-
 El número de personas en casa cambia todo: cuántos dispositivos se conectan, cuántas actividades pasan al mismo tiempo y cuánto pesa la subida. Esta guía te ayuda a elegir con lógica, sin tecnicismos y sin pagar de más.
 
 </div>

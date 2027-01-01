@@ -50,6 +50,10 @@ jobs:
           echo "pages without meta description (non-stub): $NODESC (must be 0)"
           test "$ATTR_LEAK" -eq 0
           test "$NODESC" -eq 0
+      - name: Build-tree integrity (internal links, images, single H1)
+        # Audit 2027-01-01: the main menu linked /section/ (403 live under uglyURLs) on every page, 70 <img>
+        # pointed at files that never existed, 49 pages rendered two <h1>. None were visible to the gates above.
+        run: python3 scripts/check_build.py public
       - name: Setup SSH
         run: |
           mkdir -p ~/.ssh

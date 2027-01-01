@@ -62,7 +62,7 @@ Solo si el proveedor tiene historial estable y si el descuento lo justifica. En 
 {{< /faq >}}
 
 
-[Inicio](/) / [Internet en casa](/internet-en-casa/) / Internet satelital rural
+[Inicio](/) / [Internet en casa](/internet-en-casa.html) / Internet satelital rural
 
 
 Ana vive a 25 minutos del pueblo. El streaming se corta, las clases en linea se caen y el WhatsApp llega con retraso. Le dijeron que solo hay satelital, pero tambien escucho de 4G fijo, WISP y hasta 5G. Esta guia pone orden: que opciones existen, como compararlas y como decidir con datos reales.
@@ -325,22 +325,13 @@ Cobertura estable para casas grandes y varios pisos.
 ## Articulos relacionados
 
 
-[](/internet-en-casa/)
-
-### Internet en casa
-
+### [Internet en casa](/internet-en-casa.html) {#internet-en-casa}
 Hub con comparativas y guias clave.
 
-[](/internet-en-casa/red-domestica-ethernet-qos-wifi-6.html)
-
-### Red domestica pro
-
+### [Red domestica pro](/internet-en-casa/red-domestica-ethernet-qos-wifi-6.html) {#red-domestica-ethernet-qos-wifi-6}
 Cableado, switches y QoS para estabilidad real.
 
-[](/internet-en-casa/mejor-internet-mexico.html)
-
-### Mejor internet en Mexico
-
+### [Mejor internet en Mexico](/internet-en-casa/mejor-internet-mexico.html) {#mejor-internet-mexico}
 Guia nacional para elegir con evidencia.
 
 

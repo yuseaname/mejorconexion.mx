@@ -39,16 +39,10 @@ Si ves algo desactualizado o quieres sugerir una guía por ciudad/colonia, escr�
 ## Lecturas clave
 
 
-[](/metodologia.html)
-
-### Metodología
-
+### [Metodología](/metodologia.html) {#metodologia}
 Cómo comparamos y por qué recomendamos así.
 
-[](/transparencia.html)
-
-### Transparencia
-
+### [Transparencia](/transparencia.html) {#transparencia}
 Cómo se financia el sitio (cuando aplique) y cómo manejamos afiliados/anuncios.
 
 

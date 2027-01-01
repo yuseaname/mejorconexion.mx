@@ -191,13 +191,13 @@ La mitad de las cámaras IP hackeables en México (botnets Mirai) fueron comprom
 - [ ] **Puerto NO default** (8080 en lugar de 80, 2222 en lugar de 22) si tu dispositivo lo permite.
 - [ ] **Si no lo usas todos los días, no lo dejes abierto**. Apaga el reenvío cuando no lo uses.
 
-Red de invitados IoT está en [red de invitados IoT segura en México](/blog/red-invitados-iot-segura-mexico.html). El resto del hardening lo cubrimos a fondo en [seguridad WiFi en casa: cómo proteger tu red 2026](/blog/seguridad-wifi-casa-como-proteger-2026.html).
+Red de invitados IoT está en [red de invitados IoT segura en México](/blog/red-invitados-iot-segura-mexico.html). El resto del hardening lo cubrimos a fondo en [seguridad WiFi en casa: cómo proteger tu red 2026](/blog/seguridad-wifi-casa-proteger-2026.html).
 
 **Tres errores comunes en campo:**
 
 1. **Cámara WiFi con contraseña default** (admin/admin) abierta al público vía puerto 80. El atacante la encuentra con un escaneo masivo en menos de una hora.
 2. **NAS Synology accesible por QuickConnect** pero sin 2FA. Llega ransomware que cifra todos los archivos.
-3. **Router del proveedor con interfaz de administración expuesta** porque alguien abrió el puerto 80 "para ver las cámaras". El atacante entra al router, cambia el DNS, te redirige a phishing. Las guías de [cambiar contraseña WiFi Telmex/Izzi/Totalplay](/blog/cambiar-contrasena-wifi-telmex-izzi-totalplay.html) y de [proteger tu red de casa contra hackers en México](/blog/proteger-red-casa-hackers-mexico.html) son obligatorias antes de seguir.
+3. **Router del proveedor con interfaz de administración expuesta** porque alguien abrió el puerto 80 "para ver las cámaras". El atacante entra al router, cambia el DNS, te redirige a phishing. Las guías de [cambiar contraseña WiFi Telmex/Izzi/Totalplay](/blog/cambiar-contraseña-wifi-telmex-izzi-totalplay.html) y de [proteger tu red de casa contra hackers en México](/blog/proteger-red-casa-hackers-mexico.html) son obligatorias antes de seguir.
 
 Es lo que pasa cuando se abre la puerta de la casa sin cambiar la chapa.
 

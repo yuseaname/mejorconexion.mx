@@ -19,8 +19,6 @@ keywords:
 ---
 <div>
 
-# Por qué el internet es lento a veces: causas y soluciones reales (2026)
-
 Si tu internet "se pone lento" de repente, no siempre es culpa del plan. Puede ser Wi‑Fi, saturación en tu zona, interferencias o un router limitado. Aquí te explicamos cómo identificar la causa real y qué sí funciona en México.
 
 </div>
@@ -86,7 +84,7 @@ En México, el horario pico suele ser de 7 a 11 pm. Si en ese horario todo se si
 
 Haz pruebas en la mañana y en la noche. Si el problema aparece solo en la noche, la causa es saturación local.
 
-Si necesitas una guía por ciudad, revisa: [guías por ciudad](/ciudades/).
+Si necesitas una guía por ciudad, revisa: [guías por ciudad](/ciudades.html).
 
 
 ## Wi‑Fi: el cuello de botella más frecuente

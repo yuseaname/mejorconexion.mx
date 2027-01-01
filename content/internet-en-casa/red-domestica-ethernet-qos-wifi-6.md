@@ -50,10 +50,8 @@ Si solo quieres más puertos, un switch simple basta. Si quieres VLAN o control 
 {{< /faq >}}
 
 
-[Inicio](/) / [Internet en casa](/internet-en-casa/) / Red domestica pro
+[Inicio](/) / [Internet en casa](/internet-en-casa.html) / Red domestica pro
 
-
-# Red domestica pro: cableado Ethernet, switches, QoS y Wi-Fi 6/6E
 
 Cuando todos en casa estan en videollamada, streaming y juegos, la red colapsa. La solucion no siempre es contratar mas Mbps. Muchas veces es ordenar la red con cableado correcto, buen router y QoS. Esta guia te lleva paso a paso con lenguaje claro.
 
@@ -316,22 +314,13 @@ Opciones reales para zonas con poca cobertura.
 ## Articulos relacionados
 
 
-[](/internet-en-casa/)
-
-### Internet en casa
-
+### [Internet en casa](/internet-en-casa.html) {#internet-en-casa}
 Hub con comparativas y guias clave.
 
-[](/internet-en-casa/wifi-mesh-cobertura-total.html)
-
-### Wi-Fi Mesh
-
+### [Wi-Fi Mesh](/internet-en-casa/wifi-mesh-cobertura-total.html) {#wifi-mesh-cobertura-total}
 Cobertura total sin zonas muertas.
 
-[](/internet-en-casa/como-mejorar-wifi-casa-mexico.html)
-
-### Como mejorar tu Wi-Fi
-
+### [Como mejorar tu Wi-Fi](/internet-en-casa/como-mejorar-wifi-casa-mexico.html) {#como-mejorar-wifi-casa-mexico}
 Pasos reales antes de pagar un plan mas caro.
 
 

@@ -28,7 +28,7 @@ En 2026, **Izzi** arranca en $400 MXN/mes (100 Mbps) con mayor cobertura en zona
 Para más detalle, consulta [Megacable vs Telmex: cómo comparar](/internet-en-casa/megacable-vs-telmex-comparativa.html).
 
 
-[Inicio](/) / [Internet en casa](/internet-en-casa/) / Izzi vs Totalplay 2026
+[Inicio](/) / [Internet en casa](/internet-en-casa.html) / Izzi vs Totalplay 2026
 
 
 # Izzi vs Totalplay 2026: Comparativa Completa de Precios, Velocidad y Contratos
@@ -199,6 +199,6 @@ Antes de firmar, verifica la cobertura en tu código postal exacto y habla con t
 ------------------------------------------------------------------------
 
 
-**Última actualización:** 15 de marzo de 2026 • [Metodología](/metodologia.html) • [Ciudades](/ciudades/)
+**Última actualización:** 15 de marzo de 2026 • [Metodología](/metodologia.html) • [Ciudades](/ciudades.html)
 
 

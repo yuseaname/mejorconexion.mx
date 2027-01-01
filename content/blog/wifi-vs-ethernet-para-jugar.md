@@ -352,28 +352,16 @@ Puede ayudar en algunas casas, pero depende del cableado eléctrico. Prueba ante
 ## Lecturas relacionadas
 
 
-[](/blog/mejor-velocidad-para-gaming.html)
-
-### Mejor velocidad para gaming
-
+### [Mejor velocidad para gaming](/blog/mejor-velocidad-para-gaming.html) {#mejor-velocidad-para-gaming}
 Rangos reales y checklist práctico.
 
-[](/blog/que-es-el-ping.html)
-
-### Qué es el ping
-
+### [Qué es el ping](/blog/que-es-el-ping.html) {#que-es-el-ping}
 Cómo interpretar latencia y jitter.
 
-[](/blog/por-que-hay-lag-internet-rapido.html)
-
-### Por qué hay lag con internet rápido
-
+### [Por qué hay lag con internet rápido](/blog/por-que-hay-lag-internet-rapido.html) {#por-que-hay-lag-internet-rapido}
 Las causas que no parecen obvias.
 
-[](/internet-en-casa/como-mejorar-wifi-casa-mexico.html)
-
-### Cómo mejorar Wi‑Fi en casa
-
+### [Cómo mejorar Wi‑Fi en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html) {#como-mejorar-wifi-casa-mexico}
 Ubicación, bandas y tips prácticos.
 
 

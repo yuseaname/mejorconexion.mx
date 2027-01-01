@@ -29,11 +29,7 @@ keywords:
 
 Para más detalle, consulta [/blog/como-mejorar-wifi-en-casa-guia-2026/](/blog/como-mejorar-wifi-en-casa-guia-2026.html).
 
-
 **Tu router puede estar robándote hasta el 60% de la velocidad que ya pagas.** Esta guía es para cualquier persona en México que tiene internet pero siente que no alcanza lo prometido --- especialmente si usas el router que te dio tu proveedor sin configurarlo. En 30 minutos aprenderás a cambiar la ubicación, el canal WiFi y las configuraciones clave para recuperar la velocidad real de tu conexión.
-
-
-![Router WiFi moderno con luces indicadoras](/images/ajustes-router-mejorar-velocidad-internet/01-hero.webp)
 
 *Actualizado: Marzo 2026 · Probado con routers de Telmex, Izzi, Totalplay y Megacable*
 
@@ -80,8 +76,6 @@ Tu proveedor de internet te vende 100 Mbps. Pero en tu celular solo recibes 30 M
 -   ✅ Lejos de paredes gruesas y espejos
 -   ✅ Alejado de electrodomésticos grandes
 
-![Ubicación ideal del router en casa](/images/ajustes-router-mejorar-velocidad-internet.webp)
-
 ### La prueba del walked test
 
 1.  Abre la app de prueba de velocidad (Speedtest)
@@ -116,8 +110,6 @@ Los routers usan \"canales\" para transmitir. Si tus vecinos usan el mismo canal
   AirPort Utility   iOS          Sí
   WiFi Commander    Windows      Sí
 
-![Análisis de canales WiFi en smartphone](/images/ajustes-router-mejorar-velocidad-internet.webp)
-
 ## Lo Que Más La Gente Olvida
 
 **1. Ignorar las actualizaciones de firmware:** Muchos routers no se actualizan nunca, lo que puede dejarlos vulnerables y con rendimiento subóptimo.
@@ -125,8 +117,6 @@ Los routers usan \"canales\" para transmitir. Si tus vecinos usan el mismo canal
 **2. No optimizar el DNS:** Usar DNS predeterminados puede ralentizar la carga de páginas web. Cambiar a DNS como Cloudflare o Google mejora la velocidad.
 
 **3. Olvidar la seguridad del router:** La contraseña por defecto es fácil de hackear. Cambiarla regularmente es crucial.
-
-![Configuración de seguridad en router](/images/ajustes-router-mejorar-velocidad-internet.webp)
 
 ## Paso 3: Actualizar Firmware
 
@@ -193,8 +183,6 @@ DNS más rápido = páginas que cargan más rápido.
 1.  Configuración del router → DNS
 2.  Cambia de \"Automático\" a \"Manual\"
 3.  Ingresa los valores
-
-![Configuración avanzada de router en pantalla](/images/ajustes-router-mejorar-velocidad-internet.webp)
 
 ## Paso 5: Seguridad y Dispositivos
 
@@ -276,9 +264,7 @@ Todos revisan la velocidad de descarga. Pero la de subida importa para:
   Home office          100 Mbps   20 Mbps
   Gaming competitivo   200 Mbps   30 Mbps
 
-
 Si ya optimizaste tu router y la conexión sigue corta, el siguiente paso es revisar si tu plan y tu proveedor realmente rinden para tu uso diario; en nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html) comparamos opciones con datos reales.
-
 
 ## Preguntas Frecuentes
 

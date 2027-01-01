@@ -17,10 +17,8 @@ type: "tool"
 ---
 
 
-[Inicio](/) / [Herramientas](/herramientas/) / Calculadora de Velocidad
+[Inicio](/) / [Herramientas](/herramientas.html) / Calculadora de Velocidad
 
-
-# Calculadora de Velocidad de Internet
 
 ¿No sabes cuántos Mbps necesitas? Usa nuestra calculadora interactiva. Selecciona tus actividades y dispositivos y te diremos qué plan contratar.
 

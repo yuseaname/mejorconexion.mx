@@ -97,7 +97,7 @@ Las guías de [internet sin contrato México 2026](/blog/internet-sin-contrato-m
 
 **Cómo tener ambos activos sin pagar de más:** el segundo proveedor lo pagas barato, lo tienes encendido todo el tiempo, pero tu red usa el principal para tráfico normal. El segundo sólo entra cuando el primero cae. Eso es failover automático y lo cubrimos en la siguiente sección.
 
-Si tu segundo proveedor es cable coaxial, tu router necesita puerto Ethernet WAN y soporte dual-WAN. La guía de [mejores routers 2026 México](/blog/mejores-routers-2026-mexico-guia.html) tiene modelos que sí lo soportan. Para entender por qué importa un buen router entre el módem y tus dispositivos, revisa [router vs módem: la diferencia real](/blog/router-vs-modem-diferencia-mexico.html).
+Si tu segundo proveedor es cable coaxial, tu router necesita puerto Ethernet WAN y soporte dual-WAN. La guía de [mejores routers 2026 México](/blog/mejores-routers-2026-mexico-guia.html) tiene modelos que sí lo soportan. Para entender por qué importa un buen router entre el módem y tus dispositivos, revisa [router vs módem: la diferencia real](/blog/router-vs-modem-diferencia.html).
 
 ## Cómo Combinarlos: Failover Casero y Profesional
 
@@ -202,7 +202,7 @@ Esto es lo que separa una caída caótica de una caída controlada. Pégalo en e
 - [ ] Si tienes dual-WAN, espera 15 segundos: el router debió haber conmutado solo.
 - [ ] Si hay apagón y tienes UPS, no hagas nada drástico. Guarda trabajo, avisa a tu equipo.
 
-Si la laptop se conecta por WiFi pero no tiene internet, o la luz del módem parpadea en rojo, las guías de [WiFi no funciona: solución México](/blog/wifi-no-funciona-solucion-mexico.html) y [módem parpadea rojo: solución México](/blog/modem-parpadea-rojo-solucion-mexico.html) tienen el árbol de decisión específico.
+Si la laptop se conecta por WiFi pero no tiene internet, o la luz del módem parpadea en rojo, las guías de [WiFi no funciona: solución México](/blog/wifi-no-funciona-solucion-mexico.html) y [módem parpadea rojo: solución México](/blog/modem-parpadea-rojo-solucion.html) tienen el árbol de decisión específico.
 
 **Después (cuando vuelva el servicio):**
 

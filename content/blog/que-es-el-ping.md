@@ -30,8 +30,6 @@ keywords:
 Para entender la diferencia entre velocidad y latencia, consulta [qué significa la velocidad de internet](/blog/que-significa-la-velocidad-de-internet.html). Si tu internet se siente lento a pesar de tener buenos Mbps, revisa [qué hacer cuando tu internet está lento](/guias/que-hacer-si-internet-lento.html).
 <div>
 
-# Qué es el ping y por qué importa (latencia, jitter y juegos)
-
 El ping es el tiempo de respuesta de tu conexión. Aunque tengas muchos Mbps, un ping alto se siente lento en videollamadas, juegos y llamadas de voz. Aquí te explicamos qué es, cómo medirlo y cómo mejorarlo en México.
 
 </div>

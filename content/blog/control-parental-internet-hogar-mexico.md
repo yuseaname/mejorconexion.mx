@@ -56,8 +56,6 @@ Desde que el niño usa dispositivos con conexión. Lo que cambia es la intensida
 Blog
 
 
-# Control parental en el router y dispositivos en Mexico {#control-parental-en-el-router-y-dispositivos-en-mexico .page-title}
-
 El control parental funciona cuando se combina tecnologia con acuerdos familiares claros. Esta guia te explica como definir reglas, activar filtros y configurar horarios en el router, celulares, laptops y consolas sin convertir tu casa en un campo de batalla.
 
 
@@ -320,28 +318,16 @@ Usa acuerdos y autonomia progresiva. Limites claros, pero con margen de negociac
 ## Lecturas relacionadas
 
 
-[](/blog/seguridad-wifi-casa-mexico.html)
-
-### Seguridad WiFi en casa: guia completa
-
+### [Seguridad WiFi en casa: guia completa](/blog/seguridad-wifi-casa-mexico.html) {#seguridad-wifi-casa-mexico}
 WPA3, contrasenas, firmware y buenas practicas para proteger tu red.
 
-[](/blog/pilar-seguridad-red-hogar-mexico.html)
-
-### Pilar de seguridad de red en casa
-
+### [Pilar de seguridad de red en casa](/blog/pilar-seguridad-red-hogar-mexico.html) {#pilar-seguridad-red-hogar-mexico}
 Mapa completo de guias para mantener tu red segura.
 
-[](/internet-en-casa/internet-para-estudiantes-mexico.html)
-
-### Internet para estudiantes en Mexico
-
+### [Internet para estudiantes en Mexico](/internet-en-casa/internet-para-estudiantes-mexico.html) {#internet-para-estudiantes-mexico}
 Recomendaciones para clases, tareas y presupuesto familiar.
 
-[](/blog/cuanta-velocidad-internet-necesitas-2026.html)
-
-### Cuantos Mbps necesito
-
+### [Cuantos Mbps necesito](/blog/cuanta-velocidad-internet-necesitas-2026.html) {#cuanta-velocidad-internet-necesitas-2026}
 Guia practica para dimensionar velocidad por uso real.
 
 

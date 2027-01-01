@@ -54,10 +54,8 @@ La guía maneja rangos que van desde equipos de entrada hasta sistemas de tres n
 {{< /faq >}}
 
 
-[Inicio](/) / [Internet en casa](/internet-en-casa/) / Wi-Fi Mesh
+[Inicio](/) / [Internet en casa](/internet-en-casa.html) / Wi-Fi Mesh
 
-
-# Wi-Fi Mesh en casa: guia completa para cobertura total sin zonas muertas
 
 En casa de Luis, la sala vuela y el cuarto del fondo apenas carga WhatsApp. El plan no es malo: el problema es la cobertura. Una malla Wi-Fi bien diseniada elimina esas zonas muertas sin cambiar de proveedor. Aqui tienes la guia completa para hacerlo bien, sin gastar de mas y sin caer en mitos.
 
@@ -306,28 +304,16 @@ Cableado, switches y QoS para estabilidad real.
 ## Articulos relacionados
 
 
-[](/internet-en-casa/)
-
-### Internet en casa
-
+### [Internet en casa](/internet-en-casa.html) {#internet-en-casa}
 Hub con comparativas y guias clave.
 
-[](/internet-en-casa/internet-satelital-rural-mexico.html)
-
-### Internet satelital y rural
-
+### [Internet satelital y rural](/internet-en-casa/internet-satelital-rural-mexico.html) {#internet-satelital-rural-mexico}
 Opciones reales para zonas con poca cobertura.
 
-[](/internet-en-casa/como-elegir-router-wifi-mexico.html)
-
-### Como elegir router Wi-Fi
-
+### [Como elegir router Wi-Fi](/internet-en-casa/como-elegir-router-wifi-mexico.html) {#como-elegir-router-wifi-mexico}
 Evita que el Wi-Fi arruine un buen plan.
 
-[](/blog/wifi-mesh-para-casas-grandes-mexico.html)
-
-### WiFi mesh para casas grandes
-
+### [WiFi mesh para casas grandes](/blog/wifi-mesh-para-casas-grandes-mexico.html) {#wifi-mesh-para-casas-grandes-mexico}
 Cuando un solo router no alcanza y necesitas varios nodos.
 
 

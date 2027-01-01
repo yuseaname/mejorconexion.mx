@@ -321,28 +321,16 @@ Sí. Si el servidor está lejos, el ping sube aunque tengas buen plan.
 ## Lecturas relacionadas
 
 
-[](/internet-en-casa/internet-para-jugar-online-mexico.html)
-
-### Internet para jugar online
-
+### [Internet para jugar online](/internet-en-casa/internet-para-jugar-online-mexico.html) {#internet-para-jugar-online-mexico}
 Qué revisar al contratar en México.
 
-[](/blog/que-es-el-ping.html)
-
-### Qué es el ping
-
+### [Qué es el ping](/blog/que-es-el-ping.html) {#que-es-el-ping}
 Cómo interpretarlo y mejorarlo.
 
-[](/blog/por-que-hay-lag-internet-rapido.html)
-
-### Por qué hay lag con internet rápido
-
+### [Por qué hay lag con internet rápido](/blog/por-que-hay-lag-internet-rapido.html) {#por-que-hay-lag-internet-rapido}
 Causas reales y soluciones prácticas.
 
-[](/blog/wifi-vs-ethernet-para-jugar.html)
-
-### Wi‑Fi vs Ethernet
-
+### [Wi‑Fi vs Ethernet](/blog/wifi-vs-ethernet-para-jugar.html) {#wifi-vs-ethernet-para-jugar}
 Cuándo conviene cada uno.
 
 

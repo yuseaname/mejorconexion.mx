@@ -174,7 +174,7 @@ No es un engaño, pero sí un detalle importante. Siempre revisa cuántos GB rea
 
 El roaming es cuando usas la red de otro operador fuera de tu zona. En muchos planes nacionales ya está incluido, pero la velocidad puede variar.
 
-En viajes internacionales, el consumo suele ser caro. Si viajas, revisa opciones de [eSIM](/esim/) o paquetes de viaje.
+En viajes internacionales, el consumo suele ser caro. Si viajas, revisa opciones de [eSIM](/esim.html) o paquetes de viaje.
 
 
 ## Datos móviles vs Wi‑Fi
@@ -197,7 +197,7 @@ Si compartes internet con hotspot, pon contraseña y cámbiala si la compartiste
 
 La eSIM es un chip digital que permite activar un plan sin cambiar físicamente el SIM. Es útil para viajeros o para tener dos líneas.
 
-En México 2026, varias operadoras y proveedores ya ofrecen eSIM. Guía: [qué es una eSIM](/esim/).
+En México 2026, varias operadoras y proveedores ya ofrecen eSIM. Guía: [qué es una eSIM](/esim.html).
 
 
 ## Cómo medir tu consumo real
@@ -254,7 +254,7 @@ Elegir plan es una mezcla de consumo real y cobertura. Si tu consumo es bajo, no
 
 Si gastas mucho, conviene un plan con más datos o con política de uso justo estable.
 
-Para ver opciones en México, puedes revisar [planes móviles](/planes-moviles/) y comparar con tu consumo.
+Para ver opciones en México, puedes revisar [planes móviles](/planes-moviles.html) y comparar con tu consumo.
 
 
 ## Errores comunes
@@ -339,28 +339,16 @@ Revisa tu consumo real de los últimos meses y compáralo con tu plan actual.
 ## Lecturas relacionadas
 
 
-[](/blog/cuantos-gb-necesitas-al-mes.html)
-
-### Cuántos GB necesitas al mes
-
+### [Cuántos GB necesitas al mes](/blog/cuantos-gb-necesitas-al-mes.html) {#cuantos-gb-necesitas-al-mes}
 Estimación clara por hábitos reales.
 
-[](/blog/por-que-tus-datos-van-lentos-5g.html)
-
-### Datos lentos en 5G
-
+### [Datos lentos en 5G](/blog/por-que-tus-datos-van-lentos-5g.html) {#por-que-tus-datos-van-lentos-5g}
 Causas reales y soluciones.
 
-[](/planes-moviles/)
-
-### Planes móviles
-
+### [Planes móviles](/planes-moviles.html) {#planes-moviles}
 Comparar opciones en México.
 
-[](/esim/)
-
-### eSIM en México
-
+### [eSIM en México](/esim.html) {#esim}
 Conectividad móvil sin chip físico.
 
 

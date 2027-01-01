@@ -371,28 +371,16 @@ Puede ayudar, porque elimina conexiones no autorizadas y reduce saturación.
 ## Lecturas relacionadas
 
 
-[](/blog/seguridad-wifi-casa-mexico.html)
-
-### Seguridad Wi‑Fi en casa
-
+### [Seguridad Wi‑Fi en casa](/blog/seguridad-wifi-casa-mexico.html) {#seguridad-wifi-casa-mexico}
 Configura tu router de forma segura.
 
-[](/blog/red-invitados-iot-segura-mexico.html)
-
-### Red de invitados e IoT
-
+### [Red de invitados e IoT](/blog/red-invitados-iot-segura-mexico.html) {#red-invitados-iot-segura-mexico}
 Separación y menos riesgos.
 
-[](/blog/dns-seguro-filtros-malware-mexico.html)
-
-### DNS seguro y filtros
-
+### [DNS seguro y filtros](/blog/dns-seguro-filtros-malware-mexico.html) {#dns-seguro-filtros-malware-mexico}
 Bloquea sitios peligrosos.
 
-[](/blog/control-parental-internet-hogar-mexico.html)
-
-### Control parental
-
+### [Control parental](/blog/control-parental-internet-hogar-mexico.html) {#control-parental-internet-hogar-mexico}
 Horarios y límites saludables.
 
 

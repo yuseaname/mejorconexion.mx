@@ -13,7 +13,7 @@ Esta página explica, sin letra chiquita, cómo se sostiene económicamente este
 
 ### Publicidad
 
-Este sitio se financia con **publicidad display (Google AdSense)**. Los bloques de anuncios están siempre etiquetados como "Publicidad", se ubican fuera del contenido principal y nunca se disfrazan como recomendaciones. Los anunciantes no influyen en nuestras comparaciones ni en el orden de los proveedores que analizamos: no sabemos ni podemos saber qué anuncio se muestra en cada página.
+Este sitio se financia con **publicidad display (Google AdSense)**. Los bloques de anuncios están siempre etiquetados como "Anuncios", se ubican fuera del contenido principal y nunca se disfrazan como recomendaciones. Los anunciantes no influyen en nuestras comparaciones ni en el orden de los proveedores que analizamos: no sabemos ni podemos saber qué anuncio se muestra en cada página.
 
 ### Enlaces de afiliados
 

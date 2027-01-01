@@ -61,7 +61,7 @@ La mejor opcion cambia por zona y horario. Usa esta matriz para tomar una decisi
 -   **Primero valida horario pico:** ahi se detecta saturacion y soporte deficiente.
 -   **Optimiza la red interna:** un mejor router puede resolver mas que subir de plan.
 
-Para decidir con mas contexto, compara proveedores en [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) y revisa recomendaciones generales en [planes de internet](/planes-internet/).
+Para decidir con mas contexto, compara proveedores en [Telmex vs Izzi vs Totalplay](/planes-internet/telmex-vs-izzi-vs-totalplay-mexico.html) y revisa recomendaciones generales en [planes de internet](/planes-internet.html).
 ## Pruebas rápidas en tu zona
 
 -   Speedtest mañana y noche.

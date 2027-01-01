@@ -200,7 +200,7 @@ Si quieres bajar tu consumo, revisa primero esas apps. A veces un solo ajuste de
 
 En viajes, el consumo suele subir porque usas mapas, fotos y redes sociales fuera de casa.
 
-Si viajas al extranjero, considera eSIM o paquetes especiales. Guía: [eSIM en México](/esim/).
+Si viajas al extranjero, considera eSIM o paquetes especiales. Guía: [eSIM en México](/esim.html).
 
 
 ## Planes familiares y compartir datos
@@ -268,7 +268,7 @@ Una vez que tengas tu consumo promedio, añade un margen del 20--30% para meses 
 
 Si tu consumo real es 8 GB, un plan de 10--12 GB es ideal. Si estás en 15 GB, un plan de 20 GB te da margen sin pagar demasiado.
 
-Para comparar opciones, visita [planes móviles](/planes-moviles/).
+Para comparar opciones, visita [planes móviles](/planes-moviles.html).
 
 Si cambias de plan, mide tu consumo dos o tres meses para confirmar que fue la decisión correcta.
 
@@ -290,7 +290,7 @@ Un plan con más GB no sirve si la cobertura es mala donde vives o trabajas.
 
 También revisa si incluye beneficios extra como redes sociales incluidas o bonos de noche, pero no dejes que eso te distraiga del consumo real.
 
-Si tienes dudas de cobertura, revisa el apartado de [cobertura](/cobertura/).
+Si tienes dudas de cobertura, revisa el apartado de [cobertura](/cobertura.html).
 
 
 ## Mitos comunes
@@ -371,28 +371,16 @@ No. Un plan más grande solo vale si realmente lo usas. Si no, estás pagando de
 ## Lecturas relacionadas
 
 
-[](/blog/que-son-los-datos-moviles.html)
-
-### Qué son los datos móviles
-
+### [Qué son los datos móviles](/blog/que-son-los-datos-moviles.html) {#que-son-los-datos-moviles}
 Cómo funcionan y qué los consume.
 
-[](/blog/por-que-tus-datos-van-lentos-5g.html)
-
-### Datos lentos en 5G
-
+### [Datos lentos en 5G](/blog/por-que-tus-datos-van-lentos-5g.html) {#por-que-tus-datos-van-lentos-5g}
 Causas reales y soluciones.
 
-[](/planes-moviles/)
-
-### Planes móviles
-
+### [Planes móviles](/planes-moviles.html) {#planes-moviles}
 Comparar opciones en México.
 
-[](/esim/)
-
-### eSIM en México
-
+### [eSIM en México](/esim.html) {#esim}
 Conectividad sin chip físico.
 
 

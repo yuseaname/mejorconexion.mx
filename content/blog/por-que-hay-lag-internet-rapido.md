@@ -358,28 +358,16 @@ Ayuda, pero no elimina interferencias ni distancia. Cable sigue siendo la opció
 ## Lecturas relacionadas
 
 
-[](/blog/mejor-velocidad-para-gaming.html)
-
-### Mejor velocidad para gaming
-
+### [Mejor velocidad para gaming](/blog/mejor-velocidad-para-gaming.html) {#mejor-velocidad-para-gaming}
 Rangos reales y prioridades claras.
 
-[](/blog/wifi-vs-ethernet-para-jugar.html)
-
-### Wi‑Fi vs Ethernet para jugar
-
+### [Wi‑Fi vs Ethernet para jugar](/blog/wifi-vs-ethernet-para-jugar.html) {#wifi-vs-ethernet-para-jugar}
 Comparativa directa y práctica.
 
-[](/blog/que-es-el-ping.html)
-
-### Qué es el ping
-
+### [Qué es el ping](/blog/que-es-el-ping.html) {#que-es-el-ping}
 Latencia explicada simple.
 
-[](/blog/por-que-se-cae-wifi-casa-mexico.html)
-
-### Por qué se cae el Wi‑Fi en casa
-
+### [Por qué se cae el Wi‑Fi en casa](/blog/por-que-se-cae-wifi-casa-mexico.html) {#por-que-se-cae-wifi-casa-mexico}
 Si hay microcortes, aquí está la razón.
 
 

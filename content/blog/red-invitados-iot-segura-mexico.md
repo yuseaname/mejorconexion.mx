@@ -56,8 +56,6 @@ Si solo puedes elegir una red, úsala para invitados y mantén el IoT separado e
 Blog
 
 
-# Red de invitados e IoT seguro en casa en Mexico {#red-de-invitados-e-iot-seguro-en-casa-en-mexico .page-title}
-
 Separar tu WiFi principal de invitados y dispositivos inteligentes es la forma mas simple de reducir riesgos sin gastar mas. Esta guia explica como hacerlo paso a paso y que ajustes valen la pena para hogares en Mexico.
 
 
@@ -300,40 +298,22 @@ Pierdes control. Si la clave se difunde, sera mas dificil proteger la red. Por e
 ## Lecturas relacionadas
 
 
-[](/blog/seguridad-wifi-casa-mexico.html)
-
-### Seguridad WiFi en casa: guia completa
-
+### [Seguridad WiFi en casa: guia completa](/blog/seguridad-wifi-casa-mexico.html) {#seguridad-wifi-casa-mexico}
 WPA3, firmware, contrasenas y buenas practicas para proteger tu red.
 
-[](/blog/control-parental-internet-hogar-mexico.html)
-
-### Control parental en el router y dispositivos
-
+### [Control parental en el router y dispositivos](/blog/control-parental-internet-hogar-mexico.html) {#control-parental-internet-hogar-mexico}
 Filtros y horarios para familias con ninos y adolescentes.
 
-[](/blog/dns-seguro-filtros-malware-mexico.html)
-
-### DNS seguro en casa
-
+### [DNS seguro en casa](/blog/dns-seguro-filtros-malware-mexico.html) {#dns-seguro-filtros-malware-mexico}
 Filtros y bloqueo de malware para toda la red.
 
-[](/blog/auditoria-red-domestica-detectar-intrusos-mexico.html)
-
-### Auditoria de red domestica
-
+### [Auditoria de red domestica](/blog/auditoria-red-domestica-detectar-intrusos-mexico.html) {#auditoria-red-domestica-detectar-intrusos-mexico}
 Detecta intrusos y revisa dispositivos conectados.
 
-[](/blog/pilar-seguridad-red-hogar-mexico.html)
-
-### Pilar de seguridad de red en casa
-
+### [Pilar de seguridad de red en casa](/blog/pilar-seguridad-red-hogar-mexico.html) {#pilar-seguridad-red-hogar-mexico}
 Mapa completo de guias y ruta de aprendizaje.
 
-[](/internet-en-casa/como-mejorar-wifi-casa-mexico.html)
-
-### Como mejorar el WiFi en casa
-
+### [Como mejorar el WiFi en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html) {#como-mejorar-wifi-casa-mexico}
 Pasos reales para mejorar cobertura y estabilidad.
 
 

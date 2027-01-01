@@ -320,22 +320,13 @@ Sí. Los tres operadores principales soportan eSIM en dispositivos compatibles. 
 
 Comparativa por uso y relación precio/beneficio.
 ## Artículos relacionados
-[](/planes-moviles/)
-
-### Planes móviles
-
+### [Planes móviles](/planes-moviles.html) {#planes-moviles}
 Hub con comparativas y guías móviles.
 
-[](/planes-moviles/mejores-planes-prepago-mexico.html)
-
-### Mejores planes prepago
-
+### [Mejores planes prepago](/planes-moviles/mejores-planes-prepago-mexico.html) {#mejores-planes-prepago-mexico}
 Paquetes, vigencias y letras chiquitas.
 
-[](/esim/mejor-esim-mexico.html)
-
-### Mejor eSIM en México
-
+### [Mejor eSIM en México](/esim/mejor-esim-mexico.html) {#mejor-esim-mexico}
 Compatibilidad, redes y soporte.
 
 ------------------------------------------------------------------------

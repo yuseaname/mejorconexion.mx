@@ -11,9 +11,7 @@ image: "/images/cat-instalacion.webp"
 ---
 Cuando tu internet falla de forma recurrente y el proveedor no corrige, no necesitas “pelear”: necesitas **proceso + evidencia**.  
 
-<figure class="article-image">  
-  <img src="./images/queja-profeco-internet-guia-2026/01-hero.png" alt="Usuario documentando fallas de internet en casa" loading="lazy" decoding="async" width="1200" height="630" />  
-</figure>  
+  
 
 Esta guía te explica cómo preparar y escalar tu caso para que tu reclamación tenga mayor probabilidad de resolverse.  
 keywords:
@@ -85,9 +83,7 @@ Evita que el proveedor diga que no sabían del problema. El proceso documentado 
 Canal:  
 - [https://concilianet.profeco.gob.mx/Concilianet/comoconciliar.jsp](https://concilianet.profeco.gob.mx/Concilianet/comoconciliar.jsp)  
 
-<figure class="article-image">  
-  <img src="./images/queja-profeco-internet-guia-2026/02-proceso.png" alt="Proceso formal de queja en línea" loading="lazy" decoding="async" width="1200" height="630" />  
-</figure>  
+  
 
 ### Proceso práctico  
 
@@ -166,9 +162,7 @@ Revisa la lista 24 horas antes de enviar para asegurar que no falte nada.
 
 Presentar queja en PROFECO no es último recurso “extremo”; es una vía formal cuando ya intentaste resolver con el proveedor y no cumplió.  
 
-<figure class="article-image">  
-  <img src="./images/queja-profeco-internet-guia-2026/03-resolucion.png" alt="Resolución positiva tras proceso de conciliación" loading="lazy" decoding="async" width="1200" height="630" />  
-</figure>  
+  
 
 Con evidencia bien organizada y una solicitud clara, pasas de frustración a una ruta de solución real.  
 
@@ -228,12 +222,12 @@ Reporta el bloqueo inmediatamente a PROFECO y a la **Comisión Federal de Teleco
 
 ## Recursos útiles  
 
-- [Guía para elegir el mejor internet en casa (2026)](./mejor-internet-casa-mexico-2026)  
+- [Guía para elegir el mejor internet en casa (2026)](/blog/mejor-internet-casa-mexico-2026.html)  
 - [Comparativa de proveedores: Izzi vs Totalplay vs Telmex (2026)](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)  
-- [Cuánto cuesta el internet en México en 2026](./cuanto-cuesta-internet-en-mexico-2026)  
-- [Cómo usar Speedtest para probar tu conexión](./como-usar-speedtest-para-probar-internet)  
-- [Errores comunes al contratar internet (2026)](./errores-comunes-contratar-internet-2026)  
-- [Cómo negociar con proveedores de internet](./como-negociar-con-proveedores-internet)  
+- [Cuánto cuesta el internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)  
+- [Cómo medir tu velocidad con Speedtest](/blog/medidor-internet-speedtest-mexico.html)  
+- [Cómo contratar internet sin errores (2026)](/blog/cómo-contratar-internet-en-méxico-2026.html)  
+- [Cómo leer tu recibo de internet (para negociar con datos)](/blog/como-leer-recibo-internet-mexico.html)  
 
 ---
 
@@ -246,9 +240,7 @@ Reporta el bloqueo inmediatamente a PROFECO y a la **Comisión Federal de Teleco
 - [Speedtest by Ookla](https://www.speedtest.net/)  
 - [Fast.com: Prueba de velocidad rápida](https://fast.com/)
 
-
 Si además de levantar una queja quieres comparar opciones de proveedor para migrar después, revisa nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
-
 
 ## Preguntas Frecuentes
 

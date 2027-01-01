@@ -56,8 +56,6 @@ Si está bien separada, sí. Reduce el riesgo de que un dispositivo externo vea 
 Blog
 
 
-# Seguridad WiFi en casa en Mexico: guia completa {#seguridad-wifi-en-casa-en-mexico-guia-completa .page-title}
-
 Un WiFi rapido no sirve si tu red es facil de entrar. Esta guia te explica, sin tecnicismos, como proteger el router, separar dispositivos y mantener tu red estable con buenas practicas reales para hogares en Mexico.
 
 
@@ -304,28 +302,16 @@ Si ya no recibe actualizaciones, lo mejor es cambiarlo. Un router sin soporte es
 ## Lecturas relacionadas
 
 
-[](/blog/control-parental-internet-hogar-mexico.html)
-
-### Control parental en el router y dispositivos
-
+### [Control parental en el router y dispositivos](/blog/control-parental-internet-hogar-mexico.html) {#control-parental-internet-hogar-mexico}
 Filtros, horarios y configuraciones por edad para familias en Mexico.
 
-[](/blog/pilar-seguridad-red-hogar-mexico.html)
-
-### Pilar de seguridad de red en casa
-
+### [Pilar de seguridad de red en casa](/blog/pilar-seguridad-red-hogar-mexico.html) {#pilar-seguridad-red-hogar-mexico}
 Mapa completo de guias y buenas practicas para el hogar.
 
-[](/internet-en-casa/como-mejorar-wifi-casa-mexico.html)
-
-### Como mejorar el WiFi en casa
-
+### [Como mejorar el WiFi en casa](/internet-en-casa/como-mejorar-wifi-casa-mexico.html) {#como-mejorar-wifi-casa-mexico}
 Pasos simples para subir estabilidad sin gastar de mas.
 
-[](/guias/como-medir-velocidad-real-internet.html)
-
-### Como medir la velocidad real
-
+### [Como medir la velocidad real](/guias/como-medir-velocidad-real-internet.html) {#como-medir-velocidad-real-internet}
 Pruebas practicas para saber si tu plan da lo que promete.
 
 

@@ -27,7 +27,6 @@ keywords:
 
 Para más detalle, consulta [elegir velocidad según número de usuarios](/blog/cuanta-velocidad-internet-necesitas-2026.html).
 
-
 ## Escenarios y Mbps mínimos para clases en línea estables
 
 Para clases en línea lo que manda es la estabilidad: la cámara y el micrófono dependen de la subida, y el audio se corta cuando el Wi-Fi está lejos del router. Aquí van los escenarios mínimos para que una clase fluya sin sobresaltos.
@@ -40,7 +39,6 @@ Para clases en línea lo que manda es la estabilidad: la cámara y el micrófono
 | Escuela + gaming + descargas             | 100+ Mbps       | 15+ Mbps      | Fibra dedicada (Totalplay 500, Izzi 300) |
 
 Para afinar el plan según tu número de dispositivos, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
-
 
 ## Preguntas Frecuentes
 
@@ -60,26 +58,13 @@ En general la fibra suele ser más estable, pero depende de tu zona e instalaci�
 Si hay zonas muertas o muchas paredes entre el router y tu escritorio, sí. Un mesh cubre toda la casa con una sola red, mientras un repetidor reduce velocidad y añade latencia. Coloca el router en un punto central, elevado y sin encierro antes de invertir.
 {{< /faq >}}
 
-
 [Inicio](/) / [Blog](/blog/) / Internet para clases en línea
-
 
 Blog
 
-
-# Mejor internet para clases en línea {#mejor-internet-para-clases-en-línea .page-title}
-
 Para clases en línea lo que manda es la estabilidad: videollamadas sin cortes, audio claro y subida constante. Aquí va qué revisar (plan + Wi‑Fi) para México en 2026.
 
-
 [Internet para estudiantes](/internet-en-casa/internet-para-estudiantes-mexico.html) [Medir tu velocidad real](/guias/como-medir-velocidad-real-internet.html)
-
-
-<figure class="hero-media" aria-label="Imagen editorial">
-<img src="/assets/images/homepage/home-guides-student-speedtest.webp" loading="eager" decoding="async" data-fetchpriority="high" width="1200" height="900" alt="Estudiante revisando velocidad de internet para clases en línea" />
-<figcaption>Si el audio se corta, suele ser Wi‑Fi o subida saturada.</figcaption>
-</figure>
-
 
 ## Tabla de contenidos
 
@@ -91,7 +76,6 @@ Para clases en línea lo que manda es la estabilidad: videollamadas sin cortes, 
 6.  [Preguntas frecuentes](#preguntas-frecuentes)
 7.  [Lecturas relacionadas](#lecturas-relacionadas)
 
-
 ## Qué importa para clases en línea (de verdad)
 
 Para Zoom/Meet, no necesitas "gigabits". Necesitas una conexión que no tenga picos: latencia estable, subida suficiente y Wi‑Fi confiable.
@@ -99,7 +83,6 @@ Para Zoom/Meet, no necesitas "gigabits". Necesitas una conexión que no tenga pi
 -   **Estabilidad:** evita microcortes que congelan audio/video.
 -   **Subida consistente:** tu cámara y micrófono dependen de esto.
 -   **Wi‑Fi bien puesto:** un router mal ubicado arruina cualquier plan.
-
 
 ## Cuántos Mbps necesitas
 
@@ -114,13 +97,11 @@ Depende de cuántas clases/videollamadas ocurren al mismo tiempo en casa y si ha
 
 Si solo hay una clase y navegación ligera, la mayoría de planes decentes funcionan. Si hay 2--3 videollamadas simultáneas y streaming, conviene subir de nivel (o al menos asegurar buena subida).
 
-
 ## La subida: el detalle que suele fallar
 
 Muchos planes se anuncian por descarga (bajada), pero en clases en línea la subida importa mucho. Si alguien está subiendo archivos, respaldos o usando hotspot, puede saturar la subida y causar cortes aunque "sobren Mbps".
 
 Si tu router tiene QoS, prioriza videollamadas. Guía: [red doméstica pro](/internet-en-casa/red-domestica-ethernet-qos-wifi-6.html).
-
 
 ## Cómo evitar cortes por Wi‑Fi
 
@@ -131,7 +112,6 @@ Si tu router tiene QoS, prioriza videollamadas. Guía: [red doméstica pro](/int
 
 Guía completa: [cómo mejorar tu Wi‑Fi](/internet-en-casa/como-mejorar-wifi-casa-mexico.html).
 
-
 ## Checklist antes de contratar o ajustar
 
 1.  Haz speed tests en 3 horarios (incluye noche).
@@ -141,7 +121,6 @@ Guía completa: [cómo mejorar tu Wi‑Fi](/internet-en-casa/como-mejorar-wifi-c
 
 Si necesitas comparar tecnologías, revisa [fibra vs coaxial](/internet-en-casa/fibra-vs-coaxial-mexico.html) y [fibra vs inalámbrico](/internet-en-casa/fibra-vs-inalambrico-mexico.html).
 
-
 **Dónde ver opciones reales:** páginas oficiales con información y condiciones vigentes.
 
 -   [Paquetes de internet Telmex](https://telmex.com/web/hogar/paquetes-de-internet)
@@ -149,7 +128,6 @@ Si necesitas comparar tecnologías, revisa [fibra vs coaxial](/internet-en-casa/
 -   [Internet de Megacable](https://www.megacable.com.mx/servicios/internet)
 
 **Nota sin humo:** disponibilidad y condiciones pueden cambiar.
-
 
 ## Preguntas frecuentes
 
@@ -165,38 +143,21 @@ Suele ser Wi‑Fi (señal débil/interferencia) o subida saturada. Prueba por ca
 
 Si hay zonas muertas o muchas paredes, sí. Guía: [Wi‑Fi mesh y cobertura total](/internet-en-casa/wifi-mesh-cobertura-total.html).
 
-
 ## Lecturas relacionadas
 
-
-[](/internet-en-casa/internet-para-estudiantes-mexico.html)
-
-### Internet para estudiantes
-
+### [Internet para estudiantes](/internet-en-casa/internet-para-estudiantes-mexico.html) {#internet-para-estudiantes-mexico}
 Opciones y criterios con presupuesto en mente.
 
-[](/guias/como-medir-velocidad-real-internet.html)
-
-### Cómo [medir tu velocidad](/guias/como-medir-velocidad-real-internet.html) real
-
+### [Cómo [medir tu velocidad](/guias/como-medir-velocidad-real-internet.html) real](/guias/como-medir-velocidad-real-internet.html)
 Pruebas para saber si falla el proveedor o el Wi‑Fi.
 
-[](/internet-en-casa/como-mejorar-wifi-casa-mexico.html)
-
-### Cómo mejorar tu Wi‑Fi
-
+### [Cómo mejorar tu Wi‑Fi](/internet-en-casa/como-mejorar-wifi-casa-mexico.html) {#como-mejorar-wifi-casa-mexico}
 Ubicación, bandas y soluciones de cobertura.
 
-[](/blog/por-que-el-internet-es-lento-a-veces.html)
-
-### Por qué el internet se pone lento
-
+### [Por qué el internet se pone lento](/blog/por-que-el-internet-es-lento-a-veces.html) {#por-que-el-internet-es-lento-a-veces}
 Diagnóstico rápido y causas comunes.
-
 
 ------------------------------------------------------------------------
 
-
 **Última actualización:** 27 de diciembre de 2025 [Metodología](/metodologia.html)
-
 

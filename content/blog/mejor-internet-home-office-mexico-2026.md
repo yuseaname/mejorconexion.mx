@@ -11,9 +11,6 @@ image: "/images/cat-proveedores.webp"
 ---
 Trabajar desde casa con internet inestable no solo frustra: también cuesta tiempo, reputación y dinero. Si dependes de videollamadas, herramientas en la nube y entregas puntuales, necesitas evaluar tu conexión con criterios de trabajo real, no de publicidad. La conectividad no es solo una herramienta, sino el pilar que sostiene la productividad y la calidad de tu labor remota. En este artículo, te guiamos paso a paso para que elijas el mejor internet para home office en México, enfocado en tres variables clave: **latencia, estabilidad y costo real anual**.
 
-<figure class="article-image">
-  <img src="./images/mejor-internet-home-office-mexico-2026/01-hero.png" alt="Profesional en home office con conexión estable" loading="lazy" decoding="async" width="1200" height="630" />
-</figure>
 keywords:
   - "internet lento mexico"
   - "internet mexico 2026"
@@ -63,9 +60,7 @@ Para evaluar tu conexión, no basta con mirar los Mbps de descarga. Estas son la
 - **Jitter:** Es la variación en la latencia. Un jitter alto (más de 10 ms) provoca que las llamadas se entrecorten y los juegos en línea se congelan.  
 - **Pérdida de paquetes:** Ocurre cuando los datos no llegan al destino. Una pérdida del 1% o más puede causar interrupciones en videoconferencias y transferencias de archivos.  
 
-<figure class="article-image">
-  <img src="./images/mejor-internet-home-office-mexico-2026/02-latencia.png" alt="Monitoreo de latencia y rendimiento de red" loading="lazy" decoding="async" width="1200" height="630" />
-</figure>  
+  
 
 **Herramienta recomendada:**  
 - **IFT Conoce tu velocidad:** [https://www.ift.org.mx/conocetuvelocidad/](https://www.ift.org.mx/conocetuvelocidad/)  
@@ -117,7 +112,7 @@ Incluye:
 - **Equipos:** Si el proveedor requiere un router adicional, considera ese gasto.  
 - **Permanencia:** Algunos contratos exigen pagar por cancelación anticipada.  
 
-**Guía detallada de costos:** [Cuánto cuesta internet en México en 2026](./cuanto-cuesta-internet-en-mexico-2026)  
+**Guía detallada de costos:** [Cuánto cuesta internet en México en 2026](/blog/cuanto-cuesta-internet-en-mexico-2026.html)  
 
 ---
 
@@ -191,13 +186,13 @@ Prueba con un cable Ethernet, revisa que no haya dispositivos saturando la red y
 Revisa su historial local, garantía de uptime y soporte técnico. [Comparativa clave](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)  
 
 **¿Es mejor fibra óptica o internet por satélite?**  
-La fibra óptica ofrece mayor estabilidad y velocidad, mientras que el satélite es ideal para zonas rurales. [Pilar principal](./mejor-internet-casa-mexico-2026)  
+La fibra óptica ofrece mayor estabilidad y velocidad, mientras que el satélite es ideal para zonas rurales. [Guía principal: el mejor internet en casa (2026)](/blog/mejor-internet-casa-mexico-2026.html)  
 
 **¿Qué hacer si el proveedor no responde a mis reclamaciones?**  
 Presenta tu caso a la PROFECO: [Concilianet](https://concilianet.profeco.gob.mx/Concilianet/comoconciliar.jsp)  
 
 **¿Cuánto tiempo tarda en instalar internet en zonas rurales?**  
-Depende del proveedor, pero en promedio puede tomar 15-30 días. [Guía de costos](./cuanto-cuesta-internet-en-mexico-2026)  
+Depende del proveedor, pero en promedio puede tomar 15-30 días. [Guía de costos](/blog/cuanto-cuesta-internet-en-mexico-2026.html)  
 
 **¿Es posible mejorar el rendimiento sin [cambiar de proveedor](/blog/cambiar-de-proveedor-de-internet-sin-cortes.html)?**  
 Sí: coloca el router en el centro, usa cable Ethernet y desconecta dispositivos innecesarios.  
@@ -216,18 +211,17 @@ Para home office, el mejor internet no es “el de más megas”, sino el más c
 
 Con estas acciones, asegurarás una conexión que no solo funcione, sino que te permita trabajar con eficiencia y sin interrupciones.  
 
-**Internal links:**  
-- [Pilar principal](./mejor-internet-casa-mexico-2026)  
+**Guías relacionadas:**  
+- [Guía principal: el mejor internet en casa (2026)](/blog/mejor-internet-casa-mexico-2026.html)  
 - [Comparativa clave](/blog/izzi-vs-totalplay-telmex-megacable-2026.html)  
-- [Guía de costos](./cuanto-cuesta-internet-en-mexico-2026)  
-- [Cómo elegir un router para home office](./router-home-office-2026)  
-- [Beneficios de la fibra óptica en México](./fibra-optica-mexico-2026)  
-- [Errores comunes en internet para home office](./errores-internet-home-office-2026)  
+- [Guía de costos](/blog/cuanto-cuesta-internet-en-mexico-2026.html)  
+- [Cómo elegir un router Wi-Fi para tu casa](/internet-en-casa/como-elegir-router-wifi-mexico.html)  
+- [Fibra vs coaxial en México](/internet-en-casa/fibra-vs-coaxial-mexico.html)  
+- [Internet para home office: qué contratar](/internet-en-casa/internet-para-home-office-mexico.html)  
 
 **Fuentes:**  
 - IFT: [https://www.ift.org.mx/conocetuvelocidad/](https://www.ift.org.mx/conocetuvelocidad/)  
 - PROFECO Concilianet: [https://concilianet.profeco.gob.mx/Concilianet/comoconciliar.jsp](https://concilianet.profeco.gob.mx/Concilianet/comoconciliar.jsp)
-
 
 ## Métricas de red para trabajar desde casa sin interrupciones
 
@@ -241,7 +235,6 @@ Para home office, las métricas que importan no son los Mbps sino la estabilidad
 | Pérdida de paquetes | 0%                         | Cortes en llamadas y transferencias |
 
 Para revisar el rendimiento de tu conexión en tu domicilio, consulta nuestro [ranking de proveedores 2026](/blog/cual-es-el-mejor-internet-en-mexico-2026.html).
-
 
 ## Preguntas Frecuentes
 

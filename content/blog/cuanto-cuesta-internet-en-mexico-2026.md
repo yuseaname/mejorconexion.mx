@@ -30,9 +30,7 @@ keywords:
 
 Para más detalle, consulta [/blog/internet-barato-mexico-2026/](/blog/internet-barato-mexico-2026.html).
 
-![Comparativa de precios de internet en México 2026](images/cuanto-cuesta-internet-en-mexico-2026.webp)
-
-# ¿Cuánto Cuesta Internet en México en 2026? Guía de Precios Reales
+![Comparativa de precios de internet en México 2026](/images/cuanto-cuesta-internet-en-mexico-2026.webp)
 
 Si estás buscando contratar internet en casa, la primera pregunta siempre es la misma: ¿cuánto voy a pagar? Pero la respuesta no es tan simple como el número que aparece en el anuncio. En México, el costo real de internet incluye la mensualidad, el cargo de instalación, la permanencia y las condiciones de renovación. En esta guía desglosamos los precios reales de los principales ISPs en 2026 para que no haya sorpresas.
 
@@ -41,8 +39,6 @@ Si estás buscando contratar internet en casa, la primera pregunta siempre es la
 ## Resumen Rápido: Precios de Internet en México 2026
 
 Antes del análisis completo, aquí tienes la tabla comparativa de planes básicos y medianos (100 Mbps) para tener un punto de comparación:
-
-![Infografía comparativa de precios ISP México 2026](images/cuanto-cuesta-internet-en-mexico-2026/cuanto-cuesta-internet-en-mexico-2026-infographic.jpg)
 
 | ISP | Plan 100 Mbps | Plan 200 Mbps | Instalación | Permanencia | Tecnología |
 |-----|--------------|--------------|-------------|-------------|------------|
@@ -254,7 +250,6 @@ Megacable ofrece algunos planes sin permanencia obligatoria. CFE Internet tambi�
 **¿Vale la pena pagar más por fibra óptica en México?**
 
 Para la mayoría de los usuarios, sí. La fibra óptica (disponible en Telmex y Totalplay principalmente) ofrece menor latencia, mayor estabilidad y velocidades simétricas (subida similar a bajada). Si pagas $50–$100 más por mes por fibra en lugar de coaxial para la misma velocidad nominal, normalmente vale la diferencia en calidad de conexión.
-
 
 ## Sigue leyendo
 

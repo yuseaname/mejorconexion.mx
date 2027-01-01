@@ -105,34 +105,19 @@ Si varios vecinos coinciden en problemas, esa es la señal más clara de que la 
 ## Guías por ciudad
 
 
-[](/cobertura/mejor-internet-cdmx.html)
-
-### CDMX
-
+### [CDMX](/cobertura/mejor-internet-cdmx.html) {#mejor-internet-cdmx}
 Panorama local y criterios por zona.
 
-[](/cobertura/guadalajara/)
-
-### Guadalajara
-
+### [Guadalajara](/cobertura/guadalajara.html) {#guadalajara}
 Cobertura real y checklist.
 
-[](/cobertura/monterrey/)
-
-### Monterrey
-
+### [Monterrey](/cobertura/monterrey.html) {#monterrey}
 Qué esperar y cómo validar.
 
-[](/cobertura/puebla/)
-
-### Puebla
-
+### [Puebla](/cobertura/puebla.html) {#puebla}
 Zonas y señales de estabilidad.
 
-[](/cobertura/queretaro/)
-
-### Querétaro
-
+### [Querétaro](/cobertura/queretaro.html) {#queretaro}
 Qué tecnología es común y cómo elegir.
 
 

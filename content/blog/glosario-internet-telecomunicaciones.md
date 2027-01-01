@@ -18,8 +18,6 @@ type: "glossary"
 [Inicio](/) / Glosario
 
 
-# Glosario de términos de internet y telecomunicaciones
-
 Este glosario define todos los términos técnicos de internet, WiFi, fibra óptica y telecomunicaciones en lenguaje simple para usuarios mexicanos. Úsalo como referencia cuando leas nuestros artículos.
 
 ## A

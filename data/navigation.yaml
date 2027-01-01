@@ -2,19 +2,19 @@ main:
   - name: Inicio
     url: /
   - name: Elegir internet
-    url: /internet-en-casa/
+    url: /internet-en-casa.html
     weight: 1
   - name: Planes y precios
-    url: /planes-internet/
+    url: /planes-internet.html
     weight: 2
   - name: Datos móviles
-    url: /planes-moviles/
+    url: /planes-moviles.html
     weight: 4
   - name: eSIM
-    url: /esim/
+    url: /esim.html
     weight: 5
   - name: Herramientas
-    url: /herramientas/
+    url: /herramientas.html
     weight: 6
   - name: Blog
     url: /blog/
@@ -28,15 +28,15 @@ main:
 
 footer:
   - name: Elegir internet
-    url: /internet-en-casa/
+    url: /internet-en-casa.html
   - name: Planes y precios
-    url: /planes-internet/
+    url: /planes-internet.html
   - name: Datos móviles
-    url: /planes-moviles/
+    url: /planes-moviles.html
   - name: eSIM
-    url: /esim/
+    url: /esim.html
   - name: Herramientas
-    url: /herramientas/
+    url: /herramientas.html
   - name: Metodología
     url: /metodologia.html
   - name: Transparencia

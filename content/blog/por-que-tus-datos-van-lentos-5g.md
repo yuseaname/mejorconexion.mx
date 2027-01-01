@@ -72,7 +72,7 @@ La señal 5G indica que tu celular detecta la red, pero no siempre significa que
 
 En México 2026 hay zonas con 5G sólido y otras donde solo hay 5G "ligero" que funciona parecido a 4G. Por eso la velocidad varía mucho por colonia.
 
-Si quieres entender mejor tu cobertura, revisa la sección de [cobertura](/cobertura/).
+Si quieres entender mejor tu cobertura, revisa la sección de [cobertura](/cobertura.html).
 
 
 ## Tipos de 5G (NSA vs SA)
@@ -128,7 +128,7 @@ Para usar 5G, tu línea debe estar habilitada en la red del operador. Si tu SIM 
 
 En algunos casos, cambiar a eSIM o pedir una SIM nueva mejora la compatibilidad con bandas 5G.
 
-Si tienes dudas, revisa con tu operador o considera opciones de [eSIM en México](/esim/).
+Si tienes dudas, revisa con tu operador o considera opciones de [eSIM en México](/esim.html).
 
 
 ## Actualizaciones del sistema
@@ -364,28 +364,16 @@ Puede ser. Revisa compatibilidad de bandas y prueba con otro equipo si puedes.
 ## Lecturas relacionadas
 
 
-[](/blog/que-son-los-datos-moviles.html)
-
-### Qué son los datos móviles
-
+### [Qué son los datos móviles](/blog/que-son-los-datos-moviles.html) {#que-son-los-datos-moviles}
 Entender el consumo real.
 
-[](/blog/cuantos-gb-necesitas-al-mes.html)
-
-### Cuántos GB necesitas
-
+### [Cuántos GB necesitas](/blog/cuantos-gb-necesitas-al-mes.html) {#cuantos-gb-necesitas-al-mes}
 Elegir plan con datos reales.
 
-[](/planes-moviles/)
-
-### Planes móviles
-
+### [Planes móviles](/planes-moviles.html) {#planes-moviles}
 Comparar opciones en México.
 
-[](/esim/)
-
-### eSIM en México
-
+### [eSIM en México](/esim.html) {#esim}
 Conectividad móvil flexible.
 
 

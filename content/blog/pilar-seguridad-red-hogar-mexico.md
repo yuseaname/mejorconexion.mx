@@ -290,34 +290,19 @@ Si no puedes hacer todo hoy, empieza por cambiar contraseñas y apagar WPS. Son 
 ## Mapa de guías del pilar
 
 
-[](/blog/seguridad-wifi-casa-mexico.html)
-
-### Seguridad Wi‑Fi en casa
-
+### [Seguridad Wi‑Fi en casa](/blog/seguridad-wifi-casa-mexico.html) {#seguridad-wifi-casa-mexico}
 Contraseñas, WPA3, WPS y buenas prácticas.
 
-[](/blog/red-invitados-iot-segura-mexico.html)
-
-### Red de invitados e IoT segura
-
+### [Red de invitados e IoT segura](/blog/red-invitados-iot-segura-mexico.html) {#red-invitados-iot-segura-mexico}
 Separación de dispositivos y menos riesgos.
 
-[](/blog/auditoria-red-domestica-detectar-intrusos-mexico.html)
-
-### Auditoría de red doméstica
-
+### [Auditoría de red doméstica](/blog/auditoria-red-domestica-detectar-intrusos-mexico.html) {#auditoria-red-domestica-detectar-intrusos-mexico}
 Detecta intrusos y limpia tu red.
 
-[](/blog/dns-seguro-filtros-malware-mexico.html)
-
-### DNS seguro y filtros
-
+### [DNS seguro y filtros](/blog/dns-seguro-filtros-malware-mexico.html) {#dns-seguro-filtros-malware-mexico}
 Bloqueo de malware y control básico.
 
-[](/blog/control-parental-internet-hogar-mexico.html)
-
-### Control parental
-
+### [Control parental](/blog/control-parental-internet-hogar-mexico.html) {#control-parental-internet-hogar-mexico}
 Horarios y límites saludables.
 
 
@@ -351,28 +336,16 @@ Sí. La tecnología del proveedor no elimina la necesidad de asegurar el router 
 ## Lecturas relacionadas
 
 
-[](/blog/seguridad-wifi-casa-mexico.html)
-
-### Seguridad Wi‑Fi en casa
-
+### [Seguridad Wi‑Fi en casa](/blog/seguridad-wifi-casa-mexico.html) {#seguridad-wifi-casa-mexico}
 Protege tu red con pasos simples.
 
-[](/blog/red-invitados-iot-segura-mexico.html)
-
-### Red de invitados e IoT
-
+### [Red de invitados e IoT](/blog/red-invitados-iot-segura-mexico.html) {#red-invitados-iot-segura-mexico}
 Separa lo importante de lo vulnerable.
 
-[](/blog/auditoria-red-domestica-detectar-intrusos-mexico.html)
-
-### Auditoría de red doméstica
-
+### [Auditoría de red doméstica](/blog/auditoria-red-domestica-detectar-intrusos-mexico.html) {#auditoria-red-domestica-detectar-intrusos-mexico}
 Detecta intrusos a tiempo.
 
-[](/blog/dns-seguro-filtros-malware-mexico.html)
-
-### DNS seguro y filtros
-
+### [DNS seguro y filtros](/blog/dns-seguro-filtros-malware-mexico.html) {#dns-seguro-filtros-malware-mexico}
 Bloquea sitios peligrosos.
 
 

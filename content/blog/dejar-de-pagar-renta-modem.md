@@ -81,7 +81,7 @@ La idea es simple: dejas el módem/ONT del proveedor exactamente donde está (no
 2. Entra a la configuración del módem del proveedor (normalmente `192.168.1.1`) y desactiva su WiFi.
 3. Pon tu router en modo router (no modo bridge, salvo que sepas lo que haces) y listo.
 
-El detalle fino de DHCP, doble NAT y WiFi está cubierto en [cómo configurar tu router en México](/blog/como-configurar-router-mexico-2026.html). Si lo que quieres es entender por qué importa tener un buen router en lugar del del proveedor, revisa [router vs módem: la diferencia real](/blog/router-vs-modem-diferencia-mexico.html).
+El detalle fino de DHCP, doble NAT y WiFi está cubierto en [cómo configurar tu router en México](/blog/como-configurar-router-mexico-2026.html). Si lo que quieres es entender por qué importa tener un buen router en lugar del del proveedor, revisa [router vs módem: la diferencia real](/blog/router-vs-modem-diferencia.html).
 
 ## Cómo Elegir Tu Propio Equipo (Sin Caer en "Los 10 Mejores")
 
