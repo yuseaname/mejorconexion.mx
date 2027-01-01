@@ -21,7 +21,7 @@ keywords:
 **Si tu internet se siente lento al abrir páginas (aunque el speedtest marque buena velocidad), el problema suele ser el DNS del proveedor. En México, los DNS de Telmex, Izzi y Megacable son lentos y poco fiables. Cambiar a Cloudflare (1.1.1.1) o Google (8.8.8.8) reduce el tiempo de resolución de dominios de 50-100 ms a 5-15 ms, acelerando la carga de páginas y apps. El cambio es gratis, toma 3 minutos y no afecta tu velocidad de descarga.**
 
 - **El DNS NO cambia tu velocidad de descarga (Mbps), pero sí cuán rápido se cargan las páginas nuevas.**
-- **Cloudflare 1.1.1.1 es el DNS más rápido en México, con latencia de 5-10 ms desde la mayoría de ciudades.**
+- **Cloudflare 1.1.1.1 suele estar entre los DNS más rápidos en México; compruébalo desde tu conexión con una prueba de ping antes de cambiarlo.**
 - **Cambiar DNS es la optimización más rápida y gratuita que puedes hacer.**
 
 Relacionado: [DNS seguro con filtros de malware](/blog/dns-seguro-filtros-malware-mexico.html).
@@ -34,8 +34,8 @@ DNS (Domain Name System) es la "agenda telefónica" de internet. Cuando escribes
 
 | Escenario | DNS lento (proveedor) | DNS rápido (Cloudflare) |
 |-----------|----------------------|------------------------|
-| Abrir una página nueva | 80-150 ms de espera | 10-20 ms de espera |
-| Abrir una app (WhatsApp, Zoom) | 200-300 ms inicial | 50-80 ms inicial |
+| Abrir una página nueva | Espera notoria la primera vez | Casi inmediato una vez resuelto |
+| Abrir una app (WhatsApp, Zoom) | Arranque lento la primera vez | Arranque ágil tras la primera resolución |
 | Primera carga de Netflix | 2-4 segundos extra | Instantáneo |
 | Speedtest | 200 Mbps | 200 Mbps (sin cambio) |
 
@@ -196,5 +196,5 @@ Algunos proveedores (especialmente Megacable e Izzi) reescriben el DNS desde su 
 {{< /faq >}}
 
 {{< faq "¿El DNS 8.8.8.8 me hace más lento si estoy en México?" >}}
-No necesariamente. Google tiene servidores en CDMX y Monterrey, por lo que la latencia es 8-15 ms. Cloudflare (1.1.1.1) es ligeramente más rápido en la mayoría de ciudades mexicanas. La diferencia es de pocos milisegundos: usa el que prefieras.
+No necesariamente. Google y Cloudflare tienen infraestructura cercana al país, así que la latencia suele ser baja con cualquiera de los dos; cuál es más rápido depende de tu ciudad y de tu proveedor. Cloudflare (1.1.1.1) suele ser ligeramente más rápido en la mayoría de ciudades mexicanas. La diferencia es de pocos milisegundos: usa el que prefieras.
 {{< /faq >}}

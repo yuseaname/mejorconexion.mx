@@ -20,7 +20,7 @@ keywords:
 
 **El ping alto en juegos online en México se debe principalmente a: conexión por WiFi en lugar de cable Ethernet, proveedor con rutas internacionales lentas (Telmex suele ser peor que Totalplay para gaming internacional), DNS del proveedor ineficiente, y saturación de la red local. Para bajarlo: usa cable Ethernet, cambia a DNS de Cloudflare (1.1.1.1) o Google (8.8.8.8), activa QoS en tu router para priorizar tu consola/PC, y elige servidores de juego en México, EU o Brasil. Espera un ping de 20-50 ms a servidores mexicanos y 80-120 ms a servidores de EU.**
 
-- **Cambiar de WiFi a cable Ethernet baja el ping de 50-80 ms a 15-25 ms en servidores nacionales.**
+- **Cambiar de WiFi a cable Ethernet baja el ping de forma notable en servidores nacionales.**
 - **El DNS NO cambia tu ping en juego, pero sí acelera la conexión inicial al servidor del juego.**
 - **Totalplay y Telmex Infinitum fibra tienen mejores rutas internacionales que Izzi/Megacable coaxial.**
 
