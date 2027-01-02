@@ -2,7 +2,7 @@
 title: "Contacto"
 slug: "contacto"
 aliases: ["/contacto/", "/contact.html"]
-description: "Contacta al equipo de Mejor Conexión: correcciones, preguntas y sugerencias sobre nuestras guías de internet y datos en México."
+description: "Contacta a Mejor Conexión (un solo editor): correcciones, preguntas y sugerencias sobre nuestras guías de internet y datos en México."
 date: 2026-08-14
 lastmod: 2027-01-01
 draft: false
