@@ -106,3 +106,21 @@ Audited against Google's published requirements, fetched the same day: Eligibili
 ## KPIs to track after submission
 
 AdSense site status transitions (Getting ready → Ready) · page RPM and impressions (account) · sessions and bounce (Rybbit, once accessible) · indexed pages and "Crawled – not indexed" (GSC) · CI gate green on every push.
+
+---
+
+## Readiness status — 2027-01-01 (end of session), verified live
+
+| Google requirement (answer id) | Status | Evidence |
+|---|---|---|
+| Eligibility (9724): own site, HTML access, unique content, policy compliance | ✅ | 228-URL sitemap, CI-gated build (246 pages, 0 broken links/imgs/h1), no scraped content |
+| Pages ready (7299563): original/relevant content, navigation, own contribution | ⚠️ | Sources on 143 pages, CRT 2Q-2026 dataset on 18 city/state pages, corrections log; **no first-hand measurements yet (owner log pending)** |
+| Ad placement (1346295): label "Anuncios"; no ad code on trust/search/404/stub pages | ✅ | label ×4 "Anuncios"; 0 ad code on privacy/about/contacto/corrections/metodología/editorial/transparencia/buscar/404 + all 90 alias stubs |
+| Required content (1348695): privacy discloses Google, prior-visit cookies, Ads Settings opt-out | ✅ | live privacy page: Google named, "visitas anteriores", adssettings + policies.google.com/technologies/ads |
+| Publisher Policies (9335564): no misrepresentative content, real publisher identity | ✅ | single real author (Edgar Rangel, Person schema), invented personas/studies removed and logged in corrections |
+| Program policies (48182): no pop-ups / invalid-click encouragement | ✅ | none present |
+| CMP for EEA/UK/CH personalized ads (13554116) | n/a for now | Mexico-first traffic; revisit if EEA traffic becomes material |
+| Discovery: robots, sitemap (fresh lastmod), canonicals, ads.txt + meta, GSC verified, mobile | ✅ | robots allows all + sitemap; lastmod 2027-01-01 on 226 URLs; canonicals; ads.txt + ca-pub-5566942094411042; mobile QA done |
+| Content profile | ✅ (hard metrics) / ⚠️ (residual) | 0 thin, 0 orphans, 0 unsourced-claim pages, median 8 inlinks, 1 h1 each. Residual: 6 small-city pages template-similar (J 0.20–0.35); boilerplate >30 % on 5 pages |
+
+**Not ready yet — in order:** (1) Google has not recrawled the remediated pages: 94 live URLs were last crawled on pre-remediation content (GSC-RECRAWL-PLAN). Resubmitting before recrawl risks a verdict on stale signals. Owner: resubmit sitemap in GSC + Request indexing for Tier 1 (~10–12/day) + wait ≈2 weeks. (2) Owner first-hand measurement log ("Lo que medimos en casa") — the strongest E-E-A-T lever; publish as a dated page linked from metodología. (3) Owner-only: AdSense account → site status must not be "review in progress" when resubmitting. Expectation: "low value content" commonly takes 2–3 cycles; resubmit only after (1) and (2).
